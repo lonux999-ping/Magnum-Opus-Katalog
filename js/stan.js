@@ -1,0 +1,388 @@
+/**
+ * stan.js - Logika halaman detail stan (stan.html?id=...).
+ * Membaca parameter ?id dari URL, mencari data di projects.json,
+ * merender konten, poster karya, lightbox galeri, video lazy-load, dan tombol bagikan.
+ */
+(function () {
+  'use strict';
+
+  var utils = window.CatalogUtils;
+
+  var eventNameEl = document.getElementById('event-name');
+  var eventTaglineEl = document.getElementById('event-tagline');
+  var detailEl = document.getElementById('project-detail');
+  var notFoundEl = document.getElementById('not-found-state');
+  var errorEl = document.getElementById('error-state');
+  var shareBtn = document.getElementById('share-btn');
+  var toastEl = document.getElementById('toast');
+
+  var lightboxEl = document.getElementById('lightbox');
+  var lightboxImg = document.getElementById('lightbox-img');
+  var lightboxCaption = document.getElementById('lightbox-caption');
+  var lightboxCloseBtn = document.getElementById('lightbox-close');
+
+  var toastTimer = null;
+
+  function showToast(message) {
+    toastEl.textContent = message;
+    toastEl.hidden = false;
+    if (toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function () {
+      toastEl.hidden = true;
+    }, 2600);
+  }
+
+  function renderEventHeader(event) {
+    if (event.name) eventNameEl.textContent = event.name;
+    if (event.tagline) eventTaglineEl.textContent = event.tagline;
+  }
+
+  /**
+   * Membangun bagian video trailer (lazy-load YouTube atau file mp4 lokal).
+   * @param {Object} project
+   * @returns {string}
+   */
+  function buildMediaHTML(project) {
+    var video = project.video;
+    if (video && video.type === 'youtube' && video.id) {
+      var ytId = String(video.id).trim();
+      var videoTitle = video.title || ('Video Trailer ' + project.title);
+      var thumbUrl = 'https://i.ytimg.com/vi/' + encodeURIComponent(ytId) + '/hqdefault.jpg';
+      var fallbackThumb = project.cover ? utils.sanitizeUrl(project.cover) : '';
+      var onerrorAttr = fallbackThumb
+        ? ' onerror="this.onerror=null;this.src=\'' + utils.escapeHTML(fallbackThumb) + '\';"'
+        : '';
+
+      return (
+        '<section class="detail-section" aria-label="Video trailer">' +
+          '<h2>Video Trailer</h2>' +
+          '<div class="video-wrapper" data-youtube-id="' + utils.escapeHTML(ytId) + '" data-video-title="' + utils.escapeHTML(videoTitle) + '">' +
+            '<button type="button" class="video-facade" aria-label="Putar ' + utils.escapeHTML(videoTitle) + '">' +
+              '<img src="' + thumbUrl + '" alt="Thumbnail ' + utils.escapeHTML(videoTitle) + '" loading="lazy"' + onerrorAttr + '>' +
+              '<span class="video-play-btn" aria-hidden="true">' +
+                '<svg width="28" height="28" viewBox="0 0 24 24" fill="#ffffff"><polygon points="6,4 20,12 6,20"></polygon></svg>' +
+              '</span>' +
+            '</button>' +
+          '</div>' +
+        '</section>'
+      );
+    }
+
+    if (video && video.type === 'file' && video.src) {
+      var posterAttr = project.cover ? ' poster="' + utils.escapeHTML(utils.sanitizeUrl(project.cover)) + '"' : '';
+      return (
+        '<section class="detail-section" aria-label="Video trailer">' +
+          '<h2>Video Trailer</h2>' +
+          '<div class="video-wrapper">' +
+            '<video controls preload="none"' + posterAttr + '>' +
+              '<source src="' + utils.escapeHTML(utils.sanitizeUrl(video.src)) + '" type="video/mp4">' +
+              'Browser Anda tidak mendukung pemutar video.' +
+            '</video>' +
+          '</div>' +
+        '</section>'
+      );
+    }
+
+    if (project.cover) {
+      return (
+        '<section class="detail-section" aria-label="Gambar sampul karya">' +
+          '<img class="detail-cover" src="' + utils.escapeHTML(utils.sanitizeUrl(project.cover)) + '"' +
+          ' alt="Sampul ' + utils.escapeHTML(project.title) + '" loading="lazy">' +
+        '</section>'
+      );
+    }
+
+    return '';
+  }
+
+  function buildDescriptionHTML(project) {
+    var paragraphs = [];
+    if (Array.isArray(project.description) && project.description.length > 0) {
+      paragraphs = project.description;
+    } else if (typeof project.description === 'string' && project.description.trim()) {
+      paragraphs = [project.description];
+    } else if (project.summary) {
+      paragraphs = [project.summary];
+    }
+
+    if (paragraphs.length === 0) return '';
+
+    return (
+      '<section class="detail-section">' +
+        '<h2>Tentang Karya</h2>' +
+        paragraphs
+          .map(function (p) {
+            return '<p>' + utils.escapeHTML(p) + '</p>';
+          })
+          .join('') +
+      '</section>'
+    );
+  }
+
+  /**
+   * Membangun bagian Poster Karya (rasio portrait A4, klik untuk perbesar).
+   * @param {Object} project
+   * @returns {string}
+   */
+  function buildPosterHTML(project) {
+    if (!project.poster) return '';
+    var src = utils.sanitizeUrl(project.poster);
+    var alt = 'Poster ' + project.title;
+
+    return (
+      '<section class="detail-section">' +
+        '<h2>Poster Karya</h2>' +
+        '<div class="poster-showcase">' +
+          '<button type="button" class="poster-frame js-lightbox-trigger"' +
+          ' data-src="' + utils.escapeHTML(src) + '"' +
+          ' data-alt="' + utils.escapeHTML(alt) + '"' +
+          ' aria-label="Perbesar ' + utils.escapeHTML(alt) + '">' +
+            '<img src="' + utils.escapeHTML(src) + '" alt="' + utils.escapeHTML(alt) + '" loading="lazy">' +
+          '</button>' +
+          '<p class="poster-hint">Ketuk poster untuk memperbesar dan membaca detail informasi.</p>' +
+        '</div>' +
+      '</section>'
+    );
+  }
+
+  function buildGalleryHTML(project) {
+    if (!Array.isArray(project.images) || project.images.length === 0) {
+      return '';
+    }
+
+    var itemsHTML = project.images
+      .filter(function (img) {
+        return img && img.src;
+      })
+      .map(function (img, idx) {
+        var src = utils.sanitizeUrl(img.src);
+        var alt = img.alt || (project.title + ' - Gambar ' + (idx + 1));
+        return (
+          '<button type="button" class="gallery-item js-lightbox-trigger"' +
+          ' data-src="' + utils.escapeHTML(src) + '"' +
+          ' data-alt="' + utils.escapeHTML(alt) + '"' +
+          ' aria-label="Perbesar ' + utils.escapeHTML(alt) + '">' +
+            '<img src="' + utils.escapeHTML(src) + '" alt="' + utils.escapeHTML(alt) + '" loading="lazy">' +
+          '</button>'
+        );
+      })
+      .join('');
+
+    if (!itemsHTML) return '';
+
+    return (
+      '<section class="detail-section">' +
+        '<h2>Galeri Gambar</h2>' +
+        '<div class="gallery-grid">' + itemsHTML + '</div>' +
+      '</section>'
+    );
+  }
+
+  function buildLinksHTML(project) {
+    if (!Array.isArray(project.links) || project.links.length === 0) {
+      return '';
+    }
+
+    var itemsHTML = project.links
+      .filter(function (link) {
+        return link && link.url && link.label;
+      })
+      .map(function (link) {
+        var safeUrl = utils.sanitizeUrl(link.url);
+        var isExternal = /^https?:/i.test(safeUrl);
+        var targetAttrs = isExternal ? ' target="_blank" rel="noopener noreferrer"' : '';
+        return (
+          '<a class="btn btn-outline" href="' + utils.escapeHTML(safeUrl) + '"' + targetAttrs + '>' +
+            utils.escapeHTML(link.label) + ' &nearr;' +
+          '</a>'
+        );
+      })
+      .join('');
+
+    if (!itemsHTML) return '';
+
+    return (
+      '<section class="detail-section">' +
+        '<h2>Tautan Tambahan</h2>' +
+        '<div class="links-list">' + itemsHTML + '</div>' +
+      '</section>'
+    );
+  }
+
+  function renderProject(project, event) {
+    document.title = project.title + ' - ' + (event.name || 'Magnum Opus');
+
+    var boothBadge = project.booth
+      ? '<span class="booth-pill">Stan ' + utils.escapeHTML(project.booth) + '</span>'
+      : '';
+    var categoryBadge = project.category
+      ? '<span class="card-category">' + utils.escapeHTML(project.category) + '</span>'
+      : '';
+    var zoneBadge = project.zone
+      ? '<span class="card-zone">' + utils.escapeHTML(project.zone) + '</span>'
+      : '';
+
+    var teamParts = [];
+    if (project.team) teamParts.push(project.team);
+    if (Array.isArray(project.members) && project.members.length > 0) {
+      teamParts.push('Anggota: ' + project.members.join(', '));
+    }
+    var teamHTML = teamParts.length > 0
+      ? '<p class="detail-team">' + utils.escapeHTML(teamParts.join(' • ')) + '</p>'
+      : '';
+
+    var tagsHTML = Array.isArray(project.tags) && project.tags.length > 0
+      ? '<div class="tag-list">' +
+        project.tags
+          .map(function (t) {
+            return '<span class="tag">#' + utils.escapeHTML(t) + '</span>';
+          })
+          .join('') +
+        '</div>'
+      : '';
+
+    detailEl.innerHTML =
+      '<div class="detail-badges">' + boothBadge + categoryBadge + zoneBadge + '</div>' +
+      '<h1 class="detail-title">' + utils.escapeHTML(project.title) + '</h1>' +
+      teamHTML +
+      tagsHTML +
+      buildMediaHTML(project) +
+      buildDescriptionHTML(project) +
+      buildPosterHTML(project) +
+      buildGalleryHTML(project) +
+      buildLinksHTML(project) +
+      '<div class="detail-footer-actions">' +
+        '<a href="./index.html" class="btn btn-outline">&larr; Kembali ke Katalog</a>' +
+        '<button type="button" class="btn btn-primary js-share-trigger">Bagikan Karya</button>' +
+      '</div>';
+
+    detailEl.hidden = false;
+    shareBtn.hidden = false;
+  }
+
+  function openLightbox(src, alt) {
+    lightboxImg.src = src;
+    lightboxImg.alt = alt;
+    lightboxCaption.textContent = alt;
+    lightboxEl.hidden = false;
+    lightboxCloseBtn.focus();
+  }
+
+  function closeLightbox() {
+    lightboxEl.hidden = true;
+    lightboxImg.src = '';
+  }
+
+  async function handleShare(project) {
+    var shareUrl = window.location.href;
+    var shareTitle = project.title || 'Karya Pameran Magnum Opus';
+    var shareText = project.summary || ('Lihat karya ' + shareTitle);
+
+    if (navigator.share) {
+      try {
+        await navigator.share({ title: shareTitle, text: shareText, url: shareUrl });
+        return;
+      } catch (err) {
+        if (err && err.name === 'AbortError') return;
+      }
+    }
+
+    if (navigator.clipboard && navigator.clipboard.writeText) {
+      try {
+        await navigator.clipboard.writeText(shareUrl);
+        showToast('Tautan berhasil disalin!');
+        return;
+      } catch (err2) {
+        // Lanjut ke fallback textarea
+      }
+    }
+
+    var temp = document.createElement('textarea');
+    temp.value = shareUrl;
+    temp.setAttribute('readonly', '');
+    temp.style.position = 'absolute';
+    temp.style.left = '-9999px';
+    document.body.appendChild(temp);
+    temp.select();
+    document.execCommand('copy');
+    document.body.removeChild(temp);
+    showToast('Tautan berhasil disalin!');
+  }
+
+  function bindDetailInteractions(project) {
+    detailEl.addEventListener('click', function (e) {
+      // Lazy-load YouTube iframe saat tombol play diklik
+      var facade = e.target.closest('.video-facade');
+      if (facade) {
+        var wrapper = facade.closest('.video-wrapper');
+        var ytId = wrapper.getAttribute('data-youtube-id');
+        var ytTitle = wrapper.getAttribute('data-video-title') || 'Video Trailer';
+        var iframe = document.createElement('iframe');
+        iframe.src = 'https://www.youtube-nocookie.com/embed/' + encodeURIComponent(ytId) + '?autoplay=1&rel=0';
+        iframe.title = ytTitle;
+        iframe.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture';
+        iframe.allowFullscreen = true;
+        wrapper.innerHTML = '';
+        wrapper.appendChild(iframe);
+        return;
+      }
+
+      // Lightbox poster & galeri
+      var zoomBtn = e.target.closest('.js-lightbox-trigger');
+      if (zoomBtn) {
+        openLightbox(zoomBtn.getAttribute('data-src'), zoomBtn.getAttribute('data-alt'));
+        return;
+      }
+
+      // Tombol bagikan di footer detail
+      if (e.target.closest('.js-share-trigger')) {
+        handleShare(project);
+      }
+    });
+
+    shareBtn.addEventListener('click', function () {
+      handleShare(project);
+    });
+
+    lightboxCloseBtn.addEventListener('click', closeLightbox);
+    lightboxEl.addEventListener('click', function (e) {
+      if (e.target === lightboxEl) closeLightbox();
+    });
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape' && !lightboxEl.hidden) {
+        closeLightbox();
+      }
+    });
+  }
+
+  async function init() {
+    var projectId = utils.getQueryParam('id');
+    try {
+      var data = await utils.loadProjectsData();
+      renderEventHeader(data.event);
+      utils.renderFooter(data.event);
+
+      if (!projectId) {
+        notFoundEl.hidden = false;
+        return;
+      }
+
+      var project = data.projects.find(function (item) {
+        return item.id === projectId;
+      });
+
+      if (!project) {
+        notFoundEl.hidden = false;
+        return;
+      }
+
+      renderProject(project, data.event);
+      bindDetailInteractions(project);
+    } catch (err) {
+      console.error(err);
+      errorEl.hidden = false;
+    }
+  }
+
+  init();
+})();

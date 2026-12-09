@@ -1,0 +1,163 @@
+{
+  "event": {
+    "name": "Magnum Opus",
+    "tagline": "UNFILTERED: Reality of Tech and Design",
+    "organizer": "BEM Fakultas Komputer dan Desain, Universitas Selamat Sri (UNISS) Kendal",
+    "date": "2026-12-13",
+    "dateRange": "13 – 14 Desember 2026 (08.00 – 16.00 WIB)",
+    "location": "Ruang Pameran & Ruang Bioskop, FKD UNISS Kendal",
+    "social": {
+      "instagram": {
+        "handle": "@magnumopus.exh",
+        "url": "https://www.instagram.com/magnumopus.exh/",
+        "qrImage": "assets/img/magnumopus-exh-qr.png"
+      }
+    }
+  },
+  "projects": [
+    {
+      "id": "stan-01",
+      "booth": "01",
+      "zone": "Ruang Pameran",
+      "title": "Perbaikan UX Sistem Pendaftaran Ulang",
+      "team": "Kolaborasi TI & DKV 01",
+      "members": ["Andi Pratama (TI)", "Siti Rahma (DKV)", "Budi Santoso (TI)"],
+      "category": "UI/UX",
+      "tags": ["ui-ux", "design-thinking", "usability", "web"],
+      "summary": "Rekomendasi desain antarmuka sistem pendaftaran kembali mahasiswa menggunakan metode Design Thinking.",
+      "description": [
+        "Karya ini mengangkat studi perbaikan pengalaman pengguna pada sistem pendaftaran kembali mahasiswa baru dengan pendekatan Design Thinking (Empathize, Define, Ideate, Prototype, dan Test).",
+        "Pengujian usability awal hingga akhir menunjukkan peningkatan signifikan pada aspek efektivitas, efisiensi, dan kepuasan pengguna, lengkap dengan prototipe antarmuka responsif dan poster ringkasan riset."
+      ],
+      "cover": "assets/img/stan-01/cover.svg",
+      "poster": "assets/img/stan-01/poster.png",
+      "images": [
+        { "src": "assets/img/stan-01/1.svg", "alt": "Empathy map dan perumusan masalah pengguna" },
+        { "src": "assets/img/stan-01/2.svg", "alt": "Perbandingan skor usability sebelum dan sesudah perbaikan" }
+      ],
+      "video": {
+        "type": "youtube",
+        "id": "dQw4w9WgXcQ",
+        "title": "Demo Prototipe & Presentasi UX"
+      },
+      "links": [
+        { "label": "Demo Prototipe", "url": "https://example.com/ux-pendaftaran" },
+        { "label": "Repository", "url": "https://github.com/example/ux-pendaftaran" }
+      ]
+    },
+    {
+      "id": "stan-02",
+      "booth": "02",
+      "zone": "Ruang Pameran",
+      "title": "KendalSmart: Peta UMKM & Wisata",
+      "team": "Tim Jelajah Kendal",
+      "members": ["Dewi Lestari (TI)", "Rizky Fauzan (TI)", "Nadia Putri (DKV)"],
+      "category": "Aplikasi",
+      "tags": ["aplikasi", "umkm", "kendal", "peta-interaktif"],
+      "summary": "Aplikasi web direktori UMKM lokal dan destinasi wisata Kabupaten Kendal berbasis lokasi.",
+      "description": [
+        "KendalSmart memadukan sistem informasi geografis ringan dengan identitas visual khas daerah untuk mempermudah pelajar dan masyarakat menemukan produk UMKM serta rute wisata di Kendal.",
+        "Pengunjung dapat mencoba simulasi langsung pencarian rute dan filter kategori usaha di stan pameran."
+      ],
+      "cover": "assets/img/stan-02/cover.svg",
+      "poster": "assets/img/stan-02/poster.svg",
+      "images": [
+        { "src": "assets/img/stan-02/1.svg", "alt": "Antarmuka peta interaktif KendalSmart" },
+        { "src": "assets/img/stan-02/2.svg", "alt": "Halaman profil produk UMKM lokal" }
+      ],
+      "video": {
+        "type": "youtube",
+        "id": "ysz5S6PUM-U",
+        "title": "Trailer Aplikasi KendalSmart"
+      },
+      "links": [
+        { "label": "Coba Live Demo", "url": "https://example.com/kendalsmart" }
+      ]
+    },
+    {
+      "id": "stan-03",
+      "booth": "03",
+      "zone": "Ruang Bioskop",
+      "title": "Unfiltered: Di Balik Layar Karya Kreatif",
+      "team": "Lensa FKD",
+      "members": ["Fajar Nugroho (DKV)", "Ilham Akbar (DKV)", "Tania Wijaya (TI)"],
+      "category": "Sinematografi",
+      "tags": ["sinematografi", "dokumenter", "bioskop", "dkv"],
+      "summary": "Film dokumenter pendek tentang proses jujur mahasiswa TI dan DKV membangun karya dari nol hingga pameran.",
+      "description": [
+        "Ditayangkan khusus di Ruang Bioskop Magnum Opus, film ini merekam proses nyata di balik layar: mulai dari perdebatan konsep, revisi desain, hingga debugging kode larut malam.",
+        "Penayangan berlangsung pada sesi pagi dan siang selama dua hari pameran (13–14 Desember 2026)."
+      ],
+      "cover": "assets/img/stan-03/cover.svg",
+      "poster": "assets/img/stan-03/poster.svg",
+      "images": [
+        { "src": "assets/img/stan-03/1.svg", "alt": "Cuplikan adegan proses produksi dokumenter" }
+      ],
+      "video": {
+        "type": "youtube",
+        "id": "jNQXAC9IVRw",
+        "title": "Teaser Dokumenter Unfiltered"
+      },
+      "links": [
+        { "label": "Jadwal Screening Bioskop", "url": "assets/pdf/contoh-poster.txt" }
+      ]
+    },
+    {
+      "id": "stan-04",
+      "booth": "04",
+      "zone": "Ruang Pameran",
+      "title": "Rebranding Identitas Batik Kaliwungu",
+      "team": "Kolektif Rupa DKV",
+      "members": ["Putri Aulia (DKV)", "Bagas Kara (DKV)"],
+      "category": "Grafis & Ilustrasi",
+      "tags": ["grafis", "branding", "ilustrasi", "umkm"],
+      "summary": "Eksplorasi identitas visual modern, kemasan ramah lingkungan, dan katalog digital untuk perajin batik lokal.",
+      "description": [
+        "Proyek ini memadukan ilustrasi motif tradisional Kaliwungu dengan tipografi kontemporer agar lebih dekat dengan generasi muda.",
+        "Setiap kemasan dilengkapi kartu cerita motif serta kode QR menuju katalog digital perajin."
+      ],
+      "cover": "assets/img/stan-04/cover.svg",
+      "poster": "assets/img/stan-04/poster.svg",
+      "images": [],
+      "links": [
+        { "label": "Lihat Brand Guidelines", "url": "https://example.com/batik-kaliwungu" }
+      ]
+    },
+    {
+      "id": "stan-05",
+      "booth": "05",
+      "zone": "Ruang Bioskop",
+      "title": "Laksamana Muda: Animasi 2D Sejarah Pesisir",
+      "team": "Studio Karsa",
+      "members": ["Hendra Wijaya (DKV)", "Maya Sari (DKV)", "Yusuf Maulana (TI)"],
+      "category": "Animasi",
+      "tags": ["animasi", "2d", "edukasi", "bioskop"],
+      "summary": "Animasi 2D berdurasi 7 menit yang mengangkat kisah maritim pesisir utara Jawa untuk pelajar SMA/SMK.",
+      "description": [
+        "Laksamana Muda diproduksi menggunakan teknik frame-by-frame 2D yang dipadukan dengan efek pencahayaan digital.",
+        "Pengunjung dapat menyaksikan penayangan penuh di Ruang Bioskop sekaligus melihat lembar konsep karakter di stan."
+      ],
+      "cover": "assets/img/stan-05/cover.svg",
+      "images": [
+        { "src": "assets/img/stan-05/1.svg", "alt": "Concept art karakter utama" },
+        { "src": "assets/img/stan-05/2.svg", "alt": "Storyboard adegan pembuka" }
+      ]
+    },
+    {
+      "id": "stan-06",
+      "booth": "06",
+      "zone": "Ruang Pameran",
+      "title": "Kit Edukasi Aksara Jawa Interaktif",
+      "team": "Sinergi Kreatif",
+      "members": ["Clara Monica (DKV)", "Dimas Prasetyo (TI)"],
+      "category": "Produk Kreatif",
+      "tags": ["produk-kreatif", "edukasi", "ar", "budaya"],
+      "summary": "Kartu flash fisik bergambar ilustrasi aksara Jawa yang terhubung ke pelafalan audio berbasis web.",
+      "description": [
+        "Menggabungkan produk cetak kartu ilustrasi dengan pemindai web ringan tanpa perlu menginstal aplikasi tambahan.",
+        "Dirancang khusus agar siswa-siswi SMA/SMK/MA dapat mencoba langsung di stan pameran secara interaktif."
+      ],
+      "cover": "assets/img/stan-06/cover.svg"
+    }
+  ]
+}

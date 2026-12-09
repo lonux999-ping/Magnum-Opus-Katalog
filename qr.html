@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cetak QR Code Stan - Magnum Opus</title>
+  <meta name="description" content="Halaman bantu panitia Magnum Opus untuk membuat, mengunduh, dan mencetak QR Code setiap stan pameran.">
+  <link rel="icon" type="image/png" href="./assets/logo/magnum-opus.png">
+  <link rel="stylesheet" href="./css/style.css">
+  <link rel="stylesheet" href="./css/print.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="./index.html" class="brand">
+        <img src="./assets/logo/magnum-opus.png" alt="Logo Magnum Opus" class="brand-logo" width="76" height="68">
+        <div>
+          <h1 id="event-name" class="brand-title">Generator &amp; Cetak QR Stan</h1>
+          <p class="brand-tagline">Panitia Pameran Magnum Opus • FKD UNISS Kendal</p>
+        </div>
+      </a>
+      <div class="header-actions">
+        <a href="./index.html" class="btn btn-outline btn-sm">&larr; Kembali ke Katalog</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container">
+      <section class="qr-toolbar" aria-label="Pengaturan URL dan cetak QR">
+        <div class="qr-toolbar-row">
+          <div class="field-group">
+            <label for="base-url-input" class="field-label">Base URL Situs (ubah sesuai URL final GitHub Pages)</label>
+            <input
+              type="url"
+              id="base-url-input"
+              class="text-input"
+              placeholder="https://username.github.io/web-katalog-pameran/"
+            >
+          </div>
+          <button type="button" id="apply-url-btn" class="btn btn-outline">Perbarui QR</button>
+          <button type="button" id="print-btn" class="btn btn-primary">Cetak Semua (A4)</button>
+        </div>
+        <p class="results-meta" id="qr-status">Memuat daftar stan...</p>
+      </section>
+
+      <div id="qr-grid" class="qr-grid"></div>
+
+      <div id="error-state" class="state-box" hidden>
+        <h2>Gagal memuat data stan</h2>
+        <p>Pastikan situs dibuka melalui server web dan file data/projects.json tersedia.</p>
+      </div>
+    </div>
+  </main>
+
+  <footer id="site-footer" class="site-footer"></footer>
+
+  <script src="./lib/qrcode.min.js"></script>
+  <script src="./js/utils.js"></script>
+  <script src="./js/qr.js"></script>
+</body>
+</html>
