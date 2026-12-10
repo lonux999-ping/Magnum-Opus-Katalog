@@ -14,21 +14,21 @@ berubah, perbarui README ini pada bagian yang terkait.
 asset informasi karya pameran/
 ├── README.md
 ├── _logo/
-│   └── logo-magnum-opus.png
+│   └── logo-magnum-opus.webp
 ├── beach-rash-quiz-kart/
 │   ├── dokumen/
 │   │   └── biodata-project-beach-quiz.md
 │   └── gambar/
-│       ├── poster.jpg
-│       ├── screenshot-1.png
-│       ├── screenshot-2.png
-│       └── screenshot-3.png
+│       ├── poster.webp
+│       ├── screenshot1.webp
+│       ├── screenshot2.webp
+│       └── screenshot3.webp
 ├── e-lawhub/
 │   ├── dokumen/
 │   │   ├── e-lawhub-ringkasan-poster.md
 │   │   └── e-lawhub-sistem-pusat-integrasi-dokumen-hukum-pemilu.md
 │   └── gambar/
-│       ├── poster.jpg
+│       ├── poster.webp
 │       └── poster-alternatif.webp
 ├── kost-hunting/
 │   ├── dokumen/
@@ -44,15 +44,15 @@ asset informasi karya pameran/
 │   │   ├── penjelasan-permainan-suit-gestur-tangan.md
 │   │   └── rancang-bangun-permainan-suit-jepang-mediapipe-opencv.md
 │   └── gambar/
-│       └── poster.png
+│       └── poster.webp
 └── pixel-galaxy-war/
     ├── dokumen/
     │   └── rangkuman-game-pixel-galaxy-war.md
     └── gambar/
-        ├── poster.png
-        ├── screenshot-1.jpg
-        ├── screenshot-2.jpg
-        └── screenshot-3.jpg
+        ├── poster.webp
+        ├── screenshot-1.webp
+        ├── screenshot-2.webp
+        └── screenshot-3.webp
 ```
 
 ---
@@ -103,10 +103,10 @@ sumber kebenaran ada di berkas tersebut, bukan di README ini).
 
 | Gambar arsip | Nama asli | Dimensi | Aset web |
 | --- | --- | --- | --- |
-| `gambar/poster.jpg` | `gambar poster - Woddy.jpeg` | 864×1152 | `assets/img/beach-rash-quiz-kart/poster.jpg` |
-| `gambar/screenshot-1.png` | `Screenshot 2026-12-09 215852 - Woddy.png` | 1680×884 | `assets/img/beach-rash-quiz-kart/1.png` |
-| `gambar/screenshot-2.png` | `Screenshot 2026-12-09 220007 - Woddy.png` | 1827×882 | `assets/img/beach-rash-quiz-kart/2.png` |
-| `gambar/screenshot-3.png` | `Screenshot 2026-12-09 220059 - Woddy.png` | 1897×726 | `assets/img/beach-rash-quiz-kart/3.png` |
+| `gambar/poster.webp` | `gambar poster - Woddy.jpeg` | 864×1152 | `assets/img/beach-rash-quiz-kart/poster.webp` |
+| `gambar/screenshot1.webp` | `Screenshot 2026-12-09 215852 - Woddy.png` | 1680×884 | `assets/img/beach-rash-quiz-kart/1.webp` |
+| `gambar/screenshot2.webp` | `Screenshot 2026-12-09 220007 - Woddy.png` | 1827×882 | `assets/img/beach-rash-quiz-kart/2.webp` |
+| `gambar/screenshot3.webp` | `Screenshot 2026-12-09 220059 - Woddy.png` | 1897×726 | `assets/img/beach-rash-quiz-kart/3.webp` |
 
 ### 2. Pixel Galaxy War
 
@@ -120,10 +120,10 @@ sumber kebenaran ada di berkas tersebut, bukan di README ini).
 
 | Gambar arsip | Nama asli | Dimensi | Aset web |
 | --- | --- | --- | --- |
-| `gambar/poster.png` | `poster-pixel-galaxy-war.png` | 1587×2244 | `assets/img/pixel-galaxy-war/poster.jpg` |
-| `gambar/screenshot-1.jpg` | `pixel-galaxy war screenshot 1.jpg` | 1600×1000 | `assets/img/pixel-galaxy-war/1.jpg` |
-| `gambar/screenshot-2.jpg` | `pixel-galaxy war screenshot 2.jpg` | 1600×1000 | `assets/img/pixel-galaxy-war/2.jpg` |
-| `gambar/screenshot-3.jpg` | `pixel-galaxy war screenshot 3.jpg` | 1600×1000 | `assets/img/pixel-galaxy-war/3.jpg` |
+| `gambar/poster.webp` | `poster-pixel-galaxy-war.png` | 1587×2244 | `assets/img/pixel-galaxy-war/poster.webp` |
+| `gambar/screenshot-1.webp` | `pixel-galaxy war screenshot 1.jpg` | 1600×1000 | `assets/img/pixel-galaxy-war/1.webp` |
+| `gambar/screenshot-2.webp` | `pixel-galaxy war screenshot 2.jpg` | 1600×1000 | `assets/img/pixel-galaxy-war/2.webp` |
+| `gambar/screenshot-3.webp` | `pixel-galaxy war screenshot 3.jpg` | 1600×1000 | `assets/img/pixel-galaxy-war/3.webp` |
 
 > Cover yang dipakai web (`assets/img/pixel-galaxy-war/cover.svg`) dibuat
 > terpisah dan tidak berasal dari dokumen sumber.
@@ -145,7 +145,7 @@ sumber kebenaran ada di berkas tersebut, bukan di README ini).
 
 | Gambar arsip | Nama asli | Dimensi | Aset web |
 | --- | --- | --- | --- |
-| `gambar/poster.png` | `Poster Permainan Suit Gestur Tangan.png` | 783×1044 | `assets/img/permainan-suit-gestur-tangan/poster.jpg` |
+| `gambar/poster.webp` | `Poster Permainan Suit Gestur Tangan.png` | 783×1044 | `assets/img/permainan-suit-gestur-tangan/poster.webp` |
 
 ### 4. E-LAWHUB
 
@@ -164,7 +164,7 @@ sumber kebenaran ada di berkas tersebut, bukan di README ini).
 
 | Gambar arsip | Nama asli | Dimensi | Aset web |
 | --- | --- | --- | --- |
-| `gambar/poster.jpg` | `IMG-20261210-WA0002.jpg` | 1200×1600 | `assets/img/e-lawhub/poster.jpg` |
+| `gambar/poster.webp` | `IMG-20261210-WA0002.jpg` | 1200×1600 | `assets/img/e-lawhub/poster.webp` |
 | `gambar/poster-alternatif.webp` | `Elawsuitposter.webp` | 1080×1350 | `assets/img/e-lawhub/poster-alternatif.webp` |
 
 ### 5. Kost Hunting

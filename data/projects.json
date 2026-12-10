@@ -30,12 +30,12 @@
         "Skor, power-up, dan penalti kecepatan menghubungkan hasil kuis dengan jalannya balapan. Proyek ini dirancang sebagai media pembelajaran berbasis gamifikasi yang bank soalnya dapat disesuaikan untuk berbagai topik dan jenjang usia.",
         "Pengembangan mencakup kontrol kendaraan yang intuitif, antarmuka kuis yang jelas, keseimbangan game loop antara aksi balapan dan sesi pertanyaan, serta pengujian kestabilan logika permainan dan akurasi penilaian."
       ],
-      "cover": "assets/img/beach-rash-quiz-kart/1.png",
-      "poster": "assets/img/beach-rash-quiz-kart/poster.jpg",
+      "cover": "assets/img/beach-rash-quiz-kart/1.webp",
+      "poster": "assets/img/beach-rash-quiz-kart/poster.webp",
       "images": [
-        { "src": "assets/img/beach-rash-quiz-kart/1.png", "alt": "Tampilan permainan Beach Rash Quiz Kart" },
-        { "src": "assets/img/beach-rash-quiz-kart/2.png", "alt": "Sesi kuis di tengah balapan" },
-        { "src": "assets/img/beach-rash-quiz-kart/3.png", "alt": "Antarmuka dan skor permainan" }
+        { "src": "assets/img/beach-rash-quiz-kart/1.webp", "alt": "Tampilan permainan Beach Rash Quiz Kart" },
+        { "src": "assets/img/beach-rash-quiz-kart/2.webp", "alt": "Sesi kuis di tengah balapan" },
+        { "src": "assets/img/beach-rash-quiz-kart/3.webp", "alt": "Antarmuka dan skor permainan" }
       ],
       "links": [
         { "label": "Instagram", "url": "https://www.instagram.com/syahalam335/" },
@@ -58,11 +58,11 @@
         "Dikembangkan dengan Python dan Pygame, game ini dilengkapi animasi ledakan, efek suara dan musik, latar bintang bergerak, serta mode layar penuh. Spasi menjeda permainan, Escape keluar, dan Enter memulai atau kembali ke layar awal."
       ],
       "cover": "assets/img/pixel-galaxy-war/cover.svg",
-      "poster": "assets/img/pixel-galaxy-war/poster.jpg",
+      "poster": "assets/img/pixel-galaxy-war/poster.webp",
       "images": [
-        { "src": "assets/img/pixel-galaxy-war/1.jpg", "alt": "Tampilan permainan Pixel Galaxy War" },
-        { "src": "assets/img/pixel-galaxy-war/2.jpg", "alt": "Pertempuran melawan pesawat musuh di luar angkasa" },
-        { "src": "assets/img/pixel-galaxy-war/3.jpg", "alt": "Aksi tembak-menembak dan efek ledakan Pixel Galaxy War" }
+        { "src": "assets/img/pixel-galaxy-war/1.webp", "alt": "Tampilan permainan Pixel Galaxy War" },
+        { "src": "assets/img/pixel-galaxy-war/2.webp", "alt": "Pertempuran melawan pesawat musuh di luar angkasa" },
+        { "src": "assets/img/pixel-galaxy-war/3.webp", "alt": "Aksi tembak-menembak dan efek ledakan Pixel Galaxy War" }
       ]
     },
     {
@@ -80,8 +80,8 @@
         "Setiap ronde dimulai dengan gestur pemicu berupa ibu jari dan kelingking terbuka, diikuti hitung mundur sebelum posisi ujung jari kedua pemain (Player 1 di sisi kiri dan Player 2 di sisi kanan) dibaca dan dinilai.",
         "Hasil pertandingan (menang atau seri) ditampilkan langsung di layar bersama label gestur dan umpan balik suara (batu, gunting, kertas) yang diputar pada thread terpisah agar tampilan video tetap lancar."
       ],
-      "cover": "assets/img/permainan-suit-gestur-tangan/poster.jpg",
-      "poster": "assets/img/permainan-suit-gestur-tangan/poster.jpg",
+      "cover": "assets/img/permainan-suit-gestur-tangan/poster.webp",
+      "poster": "assets/img/permainan-suit-gestur-tangan/poster.webp",
       "images": []
     },
     {
@@ -100,7 +100,7 @@
         "Dibangun dengan PHP 8 native, MySQL/MariaDB (PDO), Bootstrap 5, JavaScript, dan Google Drive API, sistem ini menyediakan layanan publik, survei layanan, serta panel admin untuk mengelola konten."
       ],
       "cover": "assets/img/e-lawhub/poster-alternatif.webp",
-      "poster": "assets/img/e-lawhub/poster.jpg",
+      "poster": "assets/img/e-lawhub/poster.webp",
       "images": [
         { "src": "assets/img/e-lawhub/poster-alternatif.webp", "alt": "Poster alternatif E-LAWHUB" }
       ],
