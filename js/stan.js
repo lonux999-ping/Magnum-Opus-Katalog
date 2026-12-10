@@ -87,7 +87,7 @@
       return (
         '<section class="detail-section" aria-label="Gambar sampul karya">' +
           '<img class="detail-cover" src="' + utils.escapeHTML(utils.sanitizeUrl(project.cover)) + '"' +
-          ' alt="Sampul ' + utils.escapeHTML(project.title) + '" loading="lazy">' +
+          ' alt="Sampul ' + utils.escapeHTML(project.title) + '" loading="lazy" decoding="async">' +
         '</section>'
       );
     }
@@ -137,7 +137,7 @@
           ' data-src="' + utils.escapeHTML(src) + '"' +
           ' data-alt="' + utils.escapeHTML(alt) + '"' +
           ' aria-label="Perbesar ' + utils.escapeHTML(alt) + '">' +
-            '<img src="' + utils.escapeHTML(src) + '" alt="' + utils.escapeHTML(alt) + '" loading="lazy">' +
+            '<img src="' + utils.escapeHTML(src) + '" alt="' + utils.escapeHTML(alt) + '" loading="lazy" decoding="async">' +
           '</button>' +
           '<p class="poster-hint">Ketuk poster untuk memperbesar dan membaca detail informasi.</p>' +
         '</div>' +
@@ -162,7 +162,7 @@
           ' data-src="' + utils.escapeHTML(src) + '"' +
           ' data-alt="' + utils.escapeHTML(alt) + '"' +
           ' aria-label="Perbesar ' + utils.escapeHTML(alt) + '">' +
-            '<img src="' + utils.escapeHTML(src) + '" alt="' + utils.escapeHTML(alt) + '" loading="lazy">' +
+            '<img src="' + utils.escapeHTML(src) + '" alt="' + utils.escapeHTML(alt) + '" loading="lazy" decoding="async">' +
           '</button>'
         );
       })

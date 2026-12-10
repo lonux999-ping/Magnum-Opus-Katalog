@@ -97,7 +97,7 @@
       var igUrl = sanitizeUrl(ig.url || '#');
       var igHandle = ig.handle || '@magnumopus.exh';
       var qrHtml = ig.qrImage
-        ? '<span class="footer-social-qr-wrap"><img src="' + escapeHTML(sanitizeUrl(ig.qrImage)) + '" alt="QR Code Instagram ' + escapeHTML(igHandle) + '" class="footer-social-qr" loading="lazy"></span>'
+        ? '<span class="footer-social-qr-wrap"><img src="' + escapeHTML(sanitizeUrl(ig.qrImage)) + '" alt="QR Code Instagram ' + escapeHTML(igHandle) + '" class="footer-social-qr" loading="lazy" decoding="async"></span>'
         : '';
       socialHtml =
         '<div class="footer-social">' +

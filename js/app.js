@@ -103,7 +103,7 @@
   function createCardHTML(item) {
     var href = './stan.html?id=' + encodeURIComponent(item.id);
     var hasCover = Boolean(item.cover);
-    var coverSrc = hasCover ? utils.sanitizeUrl(item.cover) : './assets/logo/magnum-opus.png';
+    var coverSrc = hasCover ? utils.sanitizeUrl(item.cover) : './assets/logo/magnum-opus.webp';
     var thumbClass = 'card-thumb' + (hasCover ? '' : ' is-placeholder');
     var thumbAlt = hasCover ? 'Sampul ' + item.title : 'Logo Magnum Opus';
     var boothBadge = item.booth
