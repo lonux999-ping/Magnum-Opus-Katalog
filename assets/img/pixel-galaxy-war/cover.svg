@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Pixel Galaxy War - game arcade 2D bertema luar angkasa">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0b1026"/>
+      <stop offset="55%" stop-color="#1b1440"/>
+      <stop offset="100%" stop-color="#3b0f4d"/>
+    </linearGradient>
+    <radialGradient id="planet" cx="35%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#f472b6"/>
+      <stop offset="55%" stop-color="#a855f7"/>
+      <stop offset="100%" stop-color="#4c1d95"/>
+    </radialGradient>
+    <linearGradient id="ship-hull" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#a5f3fc"/>
+      <stop offset="100%" stop-color="#0891b2"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="800" height="500" fill="url(#bg)"/>
+
+  <!-- Bintang latar -->
+  <g fill="#ffffff">
+    <rect x="42" y="64" width="3" height="3" opacity="0.85"/>
+    <rect x="128" y="38" width="2" height="2" opacity="0.6"/>
+    <rect x="196" y="96" width="2" height="2" opacity="0.5"/>
+    <rect x="268" y="52" width="3" height="3" opacity="0.7"/>
+    <rect x="352" y="120" width="2" height="2" opacity="0.5"/>
+    <rect x="430" y="46" width="2" height="2" opacity="0.8"/>
+    <rect x="522" y="90" width="3" height="3" opacity="0.6"/>
+    <rect x="618" y="42" width="2" height="2" opacity="0.7"/>
+    <rect x="704" y="76" width="2" height="2" opacity="0.55"/>
+    <rect x="748" y="152" width="3" height="3" opacity="0.8"/>
+    <rect x="82" y="188" width="2" height="2" opacity="0.5"/>
+    <rect x="154" y="244" width="2" height="2" opacity="0.65"/>
+    <rect x="96" y="330" width="3" height="3" opacity="0.6"/>
+    <rect x="212" y="392" width="2" height="2" opacity="0.5"/>
+    <rect x="318" y="342" width="2" height="2" opacity="0.7"/>
+    <rect x="404" y="410" width="3" height="3" opacity="0.55"/>
+    <rect x="486" y="360" width="2" height="2" opacity="0.65"/>
+    <rect x="566" y="430" width="2" height="2" opacity="0.5"/>
+    <rect x="662" y="388" width="3" height="3" opacity="0.75"/>
+    <rect x="738" y="452" width="2" height="2" opacity="0.6"/>
+    <rect x="768" y="252" width="2" height="2" opacity="0.5"/>
+  </g>
+
+  <!-- Planet piksel di pojok kanan bawah -->
+  <g shape-rendering="crispEdges">
+    <circle cx="700" cy="430" r="120" fill="url(#planet)" opacity="0.9"/>
+    <circle cx="700" cy="430" r="120" fill="none" stroke="#f9a8d4" stroke-opacity="0.35" stroke-width="2"/>
+    <ellipse cx="700" cy="430" rx="176" ry="40" fill="none" stroke="#f9a8d4" stroke-opacity="0.45" stroke-width="3" transform="rotate(-18 700 430)"/>
+    <rect x="612" y="368" width="12" height="12" fill="#fbcfe8" opacity="0.5"/>
+    <rect x="640" y="340" width="8" height="8" fill="#fbcfe8" opacity="0.4"/>
+    <rect x="672" y="330" width="10" height="10" fill="#fbcfe8" opacity="0.45"/>
+    <rect x="748" y="392" width="10" height="10" fill="#4c1d95" opacity="0.6"/>
+    <rect x="770" y="424" width="8" height="8" fill="#4c1d95" opacity="0.6"/>
+  </g>
+
+  <!-- Pesawat pemain (pixel art) -->
+  <g shape-rendering="crispEdges" transform="translate(596 150)">
+    <!-- ekor -->
+    <rect x="40" y="96" width="16" height="8" fill="#22d3ee"/>
+    <rect x="32" y="104" width="24" height="8" fill="#0891b2"/>
+    <!-- sayap -->
+    <rect x="0" y="64" width="32" height="16" fill="#0e7490"/>
+    <rect x="8" y="56" width="32" height="8" fill="#22d3ee"/>
+    <rect x="56" y="64" width="32" height="16" fill="#0e7490"/>
+    <rect x="48" y="56" width="32" height="8" fill="#22d3ee"/>
+    <!-- badan -->
+    <rect x="32" y="32" width="32" height="64" fill="url(#ship-hull)"/>
+    <rect x="40" y="16" width="16" height="16" fill="#a5f3fc"/>
+    <rect x="40" y="8" width="16" height="8" fill="#ec4899"/>
+    <rect x="32" y="40" width="8" height="16" fill="#e0f2fe"/>
+    <rect x="56" y="40" width="8" height="16" fill="#e0f2fe"/>
+    <!-- jendela kokpit -->
+    <rect x="44" y="48" width="8" height="16" fill="#f0abfc"/>
+    <!-- api mesin -->
+    <rect x="40" y="112" width="16" height="8" fill="#fbbf24"/>
+    <rect x="44" y="120" width="8" height="8" fill="#f97316"/>
+  </g>
+
+  <!-- UFO musuh -->
+  <g shape-rendering="crispEdges" transform="translate(672 84)">
+    <rect x="16" y="0" width="24" height="8" fill="#a5f3fc"/>
+    <rect x="8" y="8" width="40" height="8" fill="#22d3ee"/>
+    <rect x="0" y="16" width="56" height="12" fill="#ec4899"/>
+    <rect x="8" y="28" width="8" height="6" fill="#f9a8d4"/>
+    <rect x="24" y="28" width="8" height="6" fill="#f9a8d4"/>
+    <rect x="40" y="28" width="8" height="6" fill="#f9a8d4"/>
+  </g>
+
+  <!-- Peluru -->
+  <g shape-rendering="crispEdges">
+    <rect x="566" y="122" width="6" height="18" fill="#fef08a"/>
+    <rect x="500" y="160" width="6" height="18" fill="#fef08a"/>
+    <rect x="438" y="110" width="6" height="18" fill="#fef08a" opacity="0.8"/>
+    <rect x="392" y="196" width="6" height="18" fill="#fda4af"/>
+    <rect x="470" y="236" width="6" height="18" fill="#fda4af" opacity="0.85"/>
+  </g>
+
+  <!-- Badge stan -->
+  <g>
+    <rect x="48" y="48" width="252" height="36" rx="18" fill="#ffffff" fill-opacity="0.14"/>
+    <text x="174" y="72" font-family="system-ui, -apple-system, sans-serif" font-size="15" font-weight="700" fill="#ffffff" text-anchor="middle">Stan 08 • Game Arcade</text>
+  </g>
+
+  <!-- Judul & keterangan -->
+  <text x="48" y="222" font-family="system-ui, -apple-system, sans-serif" font-size="44" font-weight="800" fill="#ffffff">Pixel Galaxy War</text>
+  <text x="48" y="262" font-family="system-ui, -apple-system, sans-serif" font-size="20" fill="#e2e8f0">Tembak musuh, hindari serangan, raih skor tertinggi.</text>
+  <text x="48" y="292" font-family="system-ui, -apple-system, sans-serif" font-size="18" font-weight="600" fill="#67e8f9">Arcade 2D • Python + Pygame</text>
+
+  <text x="48" y="452" font-family="system-ui, -apple-system, sans-serif" font-size="16" font-weight="700" fill="#cbd5e1" letter-spacing="1.5">MAGNUM OPUS • FKD UNISS KENDAL</text>
+</svg>

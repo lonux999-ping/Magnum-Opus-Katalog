@@ -83,7 +83,7 @@
       );
     }
 
-    if (project.cover) {
+    if (project.cover && !project.poster) {
       return (
         '<section class="detail-section" aria-label="Gambar sampul karya">' +
           '<img class="detail-cover" src="' + utils.escapeHTML(utils.sanitizeUrl(project.cover)) + '"' +

@@ -81,6 +81,7 @@
       var searchable = [
         item.title || '',
         item.team || '',
+        Array.isArray(item.members) ? item.members.join(' ') : '',
         item.booth ? 'stan ' + item.booth : '',
         item.zone || '',
         item.category || '',
@@ -101,7 +102,10 @@
    */
   function createCardHTML(item) {
     var href = './stan.html?id=' + encodeURIComponent(item.id);
-    var coverSrc = item.cover ? utils.sanitizeUrl(item.cover) : './assets/logo/magnum-opus.png';
+    var hasCover = Boolean(item.cover);
+    var coverSrc = hasCover ? utils.sanitizeUrl(item.cover) : './assets/logo/magnum-opus.png';
+    var thumbClass = 'card-thumb' + (hasCover ? '' : ' is-placeholder');
+    var thumbAlt = hasCover ? 'Sampul ' + item.title : 'Logo Magnum Opus';
     var boothBadge = item.booth
       ? '<span class="card-booth">Stan ' + utils.escapeHTML(item.booth) + '</span>'
       : '';
@@ -132,8 +136,8 @@
     return (
       '<a class="project-card" href="' + href + '">' +
         '<div class="card-thumb-wrap">' +
-          '<img class="card-thumb" src="' + utils.escapeHTML(coverSrc) + '"' +
-          ' alt="Sampul ' + utils.escapeHTML(item.title) + '" loading="lazy">' +
+          '<img class="' + thumbClass + '" src="' + utils.escapeHTML(coverSrc) + '"' +
+          ' alt="' + utils.escapeHTML(thumbAlt) + '" loading="lazy" decoding="async">' +
           boothBadge +
         '</div>' +
         '<div class="card-body">' +

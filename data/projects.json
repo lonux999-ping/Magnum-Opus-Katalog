@@ -19,145 +19,119 @@
       "id": "stan-01",
       "booth": "01",
       "zone": "Ruang Pameran",
-      "title": "Perbaikan UX Sistem Pendaftaran Ulang",
-      "team": "Kolaborasi TI & DKV 01",
-      "members": ["Andi Pratama (TI)", "Siti Rahma (DKV)", "Budi Santoso (TI)"],
-      "category": "UI/UX",
-      "tags": ["ui-ux", "design-thinking", "usability", "web"],
-      "summary": "Rekomendasi desain antarmuka sistem pendaftaran kembali mahasiswa menggunakan metode Design Thinking.",
+      "title": "Beach Rash Quiz Kart",
+      "team": "Alamsyah Putra",
+      "members": ["Alamsyah Putra"],
+      "category": "Game",
+      "tags": ["game", "edutainment", "kuis", "kart", "gamifikasi"],
+      "summary": "Game balap kart berlatar pantai yang dipadukan dengan kuis interaktif sebagai media edutainment.",
       "description": [
-        "Karya ini mengangkat studi perbaikan pengalaman pengguna pada sistem pendaftaran kembali mahasiswa baru dengan pendekatan Design Thinking (Empathize, Define, Ideate, Prototype, dan Test).",
-        "Pengujian usability awal hingga akhir menunjukkan peningkatan signifikan pada aspek efektivitas, efisiensi, dan kepuasan pengguna, lengkap dengan prototipe antarmuka responsif dan poster ringkasan riset."
+        "Beach Rash Quiz Kart menggabungkan mekanisme balap kart berlatar pantai dengan tantangan kuis interaktif. Kecepatan, strategi berkendara, dan ketepatan menjawab pertanyaan dipadukan agar proses evaluasi pengetahuan terasa seperti bermain gim, bukan ujian formal.",
+        "Skor, power-up, dan penalti kecepatan menghubungkan hasil kuis dengan jalannya balapan. Proyek ini dirancang sebagai media pembelajaran berbasis gamifikasi yang bank soalnya dapat disesuaikan untuk berbagai topik dan jenjang usia.",
+        "Pengembangan mencakup kontrol kendaraan yang intuitif, antarmuka kuis yang jelas, keseimbangan game loop antara aksi balapan dan sesi pertanyaan, serta pengujian kestabilan logika permainan dan akurasi penilaian."
       ],
-      "cover": "assets/img/stan-01/cover.svg",
-      "poster": "assets/img/stan-01/poster.png",
+      "cover": "assets/img/beach-rash-quiz-kart/1.png",
+      "poster": "assets/img/beach-rash-quiz-kart/poster.jpg",
       "images": [
-        { "src": "assets/img/stan-01/1.svg", "alt": "Empathy map dan perumusan masalah pengguna" },
-        { "src": "assets/img/stan-01/2.svg", "alt": "Perbandingan skor usability sebelum dan sesudah perbaikan" }
+        { "src": "assets/img/beach-rash-quiz-kart/1.png", "alt": "Tampilan permainan Beach Rash Quiz Kart" },
+        { "src": "assets/img/beach-rash-quiz-kart/2.png", "alt": "Sesi kuis di tengah balapan" },
+        { "src": "assets/img/beach-rash-quiz-kart/3.png", "alt": "Antarmuka dan skor permainan" }
       ],
-      "video": {
-        "type": "youtube",
-        "id": "dQw4w9WgXcQ",
-        "title": "Demo Prototipe & Presentasi UX"
-      },
       "links": [
-        { "label": "Demo Prototipe", "url": "https://example.com/ux-pendaftaran" },
-        { "label": "Repository", "url": "https://github.com/example/ux-pendaftaran" }
+        { "label": "Instagram", "url": "https://www.instagram.com/syahalam335/" },
+        { "label": "Email", "url": "mailto:alamsyahp551@gmail.com" }
       ]
     },
     {
       "id": "stan-02",
       "booth": "02",
       "zone": "Ruang Pameran",
-      "title": "KendalSmart: Peta UMKM & Wisata",
-      "team": "Tim Jelajah Kendal",
-      "members": ["Dewi Lestari (TI)", "Rizky Fauzan (TI)", "Nadia Putri (DKV)"],
-      "category": "Aplikasi",
-      "tags": ["aplikasi", "umkm", "kendal", "peta-interaktif"],
-      "summary": "Aplikasi web direktori UMKM lokal dan destinasi wisata Kabupaten Kendal berbasis lokasi.",
+      "title": "Pixel Galaxy War",
+      "team": "Ahmad Irsyad",
+      "members": ["Ahmad Irsyad"],
+      "category": "Game",
+      "tags": ["game", "arcade", "pygame", "python", "2d"],
+      "summary": "Game arcade tembak-menembak 2D bertema luar angkasa dengan kontrol mouse dan keyboard.",
       "description": [
-        "KendalSmart memadukan sistem informasi geografis ringan dengan identitas visual khas daerah untuk mempermudah pelajar dan masyarakat menemukan produk UMKM serta rute wisata di Kendal.",
-        "Pengunjung dapat mencoba simulasi langsung pencarian rute dan filter kategori usaha di stan pameran."
+        "Pixel Galaxy War adalah game arcade tembak-menembak 2D bertema luar angkasa. Pemain mengendalikan pesawat untuk menghindari pesawat musuh, UFO, dan proyektil sambil menembak untuk memperoleh skor.",
+        "Permainan dimulai dengan 4 nyawa. Setiap tabrakan atau peluru musuh mengurangi nyawa, dan permainan berakhir saat nyawa habis. Kontrol berganti otomatis antara mouse dan keyboard: tombol panah mengaktifkan keyboard, sedangkan gerakan mouse mengembalikan kontrol ke mouse.",
+        "Dikembangkan dengan Python dan Pygame, game ini dilengkapi animasi ledakan, efek suara dan musik, latar bintang bergerak, serta mode layar penuh. Spasi menjeda permainan, Escape keluar, dan Enter memulai atau kembali ke layar awal."
       ],
-      "cover": "assets/img/stan-02/cover.svg",
-      "poster": "assets/img/stan-02/poster.svg",
+      "cover": "assets/img/pixel-galaxy-war/cover.svg",
+      "poster": "assets/img/pixel-galaxy-war/poster.jpg",
       "images": [
-        { "src": "assets/img/stan-02/1.svg", "alt": "Antarmuka peta interaktif KendalSmart" },
-        { "src": "assets/img/stan-02/2.svg", "alt": "Halaman profil produk UMKM lokal" }
-      ],
-      "video": {
-        "type": "youtube",
-        "id": "ysz5S6PUM-U",
-        "title": "Trailer Aplikasi KendalSmart"
-      },
-      "links": [
-        { "label": "Coba Live Demo", "url": "https://example.com/kendalsmart" }
+        { "src": "assets/img/pixel-galaxy-war/1.jpg", "alt": "Tampilan permainan Pixel Galaxy War" },
+        { "src": "assets/img/pixel-galaxy-war/2.jpg", "alt": "Pertempuran melawan pesawat musuh di luar angkasa" },
+        { "src": "assets/img/pixel-galaxy-war/3.jpg", "alt": "Aksi tembak-menembak dan efek ledakan Pixel Galaxy War" }
       ]
     },
     {
       "id": "stan-03",
       "booth": "03",
-      "zone": "Ruang Bioskop",
-      "title": "Unfiltered: Di Balik Layar Karya Kreatif",
-      "team": "Lensa FKD",
-      "members": ["Fajar Nugroho (DKV)", "Ilham Akbar (DKV)", "Tania Wijaya (TI)"],
-      "category": "Sinematografi",
-      "tags": ["sinematografi", "dokumenter", "bioskop", "dkv"],
-      "summary": "Film dokumenter pendek tentang proses jujur mahasiswa TI dan DKV membangun karya dari nol hingga pameran.",
+      "zone": "Ruang Pameran",
+      "title": "Permainan Suit Jepang (Gestur Tangan)",
+      "team": "Muhammad Wafiqul Huda",
+      "members": ["Muhammad Wafiqul Huda"],
+      "category": "AI & Computer Vision",
+      "tags": ["computer-vision", "mediapipe", "opencv", "python", "gestur-tangan", "touchless"],
+      "summary": "Permainan suit Jepang (batu-gunting-kertas) dua pemain tanpa sentuhan secara real-time menggunakan Python, OpenCV, dan MediaPipe Hands.",
       "description": [
-        "Ditayangkan khusus di Ruang Bioskop Magnum Opus, film ini merekam proses nyata di balik layar: mulai dari perdebatan konsep, revisi desain, hingga debugging kode larut malam.",
-        "Penayangan berlangsung pada sesi pagi dan siang selama dua hari pameran (13–14 Desember 2026)."
+        "Sistem ini menghadirkan permainan suit Jepang (batu–gunting–kertas) dua pemain tanpa sentuhan (touchless) secara real-time menggunakan kamera biasa, Python, OpenCV, dan MediaPipe Hands yang mendeteksi 21 titik landmark pada tiap tangan.",
+        "Setiap ronde dimulai dengan gestur pemicu berupa ibu jari dan kelingking terbuka, diikuti hitung mundur sebelum posisi ujung jari kedua pemain (Player 1 di sisi kiri dan Player 2 di sisi kanan) dibaca dan dinilai.",
+        "Hasil pertandingan (menang atau seri) ditampilkan langsung di layar bersama label gestur dan umpan balik suara (batu, gunting, kertas) yang diputar pada thread terpisah agar tampilan video tetap lancar."
       ],
-      "cover": "assets/img/stan-03/cover.svg",
-      "poster": "assets/img/stan-03/poster.svg",
-      "images": [
-        { "src": "assets/img/stan-03/1.svg", "alt": "Cuplikan adegan proses produksi dokumenter" }
-      ],
-      "video": {
-        "type": "youtube",
-        "id": "jNQXAC9IVRw",
-        "title": "Teaser Dokumenter Unfiltered"
-      },
-      "links": [
-        { "label": "Jadwal Screening Bioskop", "url": "assets/pdf/contoh-poster.txt" }
-      ]
+      "cover": "assets/img/permainan-suit-gestur-tangan/poster.jpg",
+      "poster": "assets/img/permainan-suit-gestur-tangan/poster.jpg",
+      "images": []
     },
     {
       "id": "stan-04",
       "booth": "04",
       "zone": "Ruang Pameran",
-      "title": "Rebranding Identitas Batik Kaliwungu",
-      "team": "Kolektif Rupa DKV",
-      "members": ["Putri Aulia (DKV)", "Bagas Kara (DKV)"],
-      "category": "Grafis & Ilustrasi",
-      "tags": ["grafis", "branding", "ilustrasi", "umkm"],
-      "summary": "Eksplorasi identitas visual modern, kemasan ramah lingkungan, dan katalog digital untuk perajin batik lokal.",
+      "title": "E-LAWHUB: Pusat Integrasi Dokumen Hukum Pemilu",
+      "team": "M. Andhika Tegar Firmansyah",
+      "members": ["M. Andhika Tegar Firmansyah"],
+      "category": "Aplikasi Web",
+      "tags": ["aplikasi-web", "php", "mysql", "bawaslu", "hukum-pemilu", "bootstrap"],
+      "summary": "Aplikasi web pusat referensi dokumen hukum kepemiluan Bawaslu Kabupaten Kendal yang mengelompokkan 146 dokumen ke dalam 17 tahapan Pemilu dan 13 tahapan Pemilihan.",
       "description": [
-        "Proyek ini memadukan ilustrasi motif tradisional Kaliwungu dengan tipografi kontemporer agar lebih dekat dengan generasi muda.",
-        "Setiap kemasan dilengkapi kartu cerita motif serta kode QR menuju katalog digital perajin."
+        "E-LAWHUB adalah pusat referensi digital dokumen hukum kepemiluan pada Bawaslu Kabupaten Kendal untuk mendukung keterbukaan informasi publik sesuai Undang-Undang Nomor 14 Tahun 2008.",
+        "Aplikasi ini mengelompokkan dokumen menurut 17 tahapan Pemilu dan 13 tahapan Pemilihan serta mengarahkan pengguna ke sumber resmi JDIH atau arsip PDF Bawaslu Kabupaten Kendal tanpa perlu registrasi.",
+        "Dibangun dengan PHP 8 native, MySQL/MariaDB (PDO), Bootstrap 5, JavaScript, dan Google Drive API, sistem ini menyediakan layanan publik, survei layanan, serta panel admin untuk mengelola konten."
       ],
-      "cover": "assets/img/stan-04/cover.svg",
-      "poster": "assets/img/stan-04/poster.svg",
-      "images": [],
+      "cover": "assets/img/e-lawhub/poster-alternatif.webp",
+      "poster": "assets/img/e-lawhub/poster.jpg",
+      "images": [
+        { "src": "assets/img/e-lawhub/poster-alternatif.webp", "alt": "Poster alternatif E-LAWHUB" }
+      ],
       "links": [
-        { "label": "Lihat Brand Guidelines", "url": "https://example.com/batik-kaliwungu" }
+        { "label": "Akses Situs E-LAWHUB", "url": "https://e-lawhub.site.je" },
+        { "label": "Email", "url": "mailto:maspineapple2@gmail.com" }
       ]
     },
     {
       "id": "stan-05",
       "booth": "05",
-      "zone": "Ruang Bioskop",
-      "title": "Laksamana Muda: Animasi 2D Sejarah Pesisir",
-      "team": "Studio Karsa",
-      "members": ["Hendra Wijaya (DKV)", "Maya Sari (DKV)", "Yusuf Maulana (TI)"],
-      "category": "Animasi",
-      "tags": ["animasi", "2d", "edukasi", "bioskop"],
-      "summary": "Animasi 2D berdurasi 7 menit yang mengangkat kisah maritim pesisir utara Jawa untuk pelajar SMA/SMK.",
-      "description": [
-        "Laksamana Muda diproduksi menggunakan teknik frame-by-frame 2D yang dipadukan dengan efek pencahayaan digital.",
-        "Pengunjung dapat menyaksikan penayangan penuh di Ruang Bioskop sekaligus melihat lembar konsep karakter di stan."
-      ],
-      "cover": "assets/img/stan-05/cover.svg",
-      "images": [
-        { "src": "assets/img/stan-05/1.svg", "alt": "Concept art karakter utama" },
-        { "src": "assets/img/stan-05/2.svg", "alt": "Storyboard adegan pembuka" }
-      ]
-    },
-    {
-      "id": "stan-06",
-      "booth": "06",
       "zone": "Ruang Pameran",
-      "title": "Kit Edukasi Aksara Jawa Interaktif",
-      "team": "Sinergi Kreatif",
-      "members": ["Clara Monica (DKV)", "Dimas Prasetyo (TI)"],
-      "category": "Produk Kreatif",
-      "tags": ["produk-kreatif", "edukasi", "ar", "budaya"],
-      "summary": "Kartu flash fisik bergambar ilustrasi aksara Jawa yang terhubung ke pelafalan audio berbasis web.",
+      "title": "Kost Hunting: Aplikasi E-Bisnis Pencari Kos",
+      "team": "Tim Kost Hunting",
+      "members": ["Muhammad Wafiqul Huda", "Restu Wahyuning Utami", "Muhammad Fadlullah"],
+      "category": "Aplikasi Web",
+      "tags": ["e-bisnis", "web", "pencari-kos", "peta-interaktif", "responsif"],
+      "summary": "Platform e-bisnis web responsif untuk mencari dan menyewa kos maupun penginapan harian dengan pencarian autocomplete, peta interaktif, dan pembayaran terintegrasi.",
       "description": [
-        "Menggabungkan produk cetak kartu ilustrasi dengan pemindai web ringan tanpa perlu menginstal aplikasi tambahan.",
-        "Dirancang khusus agar siswa-siswi SMA/SMK/MA dapat mencoba langsung di stan pameran secara interaktif."
+        "Kost Hunting adalah platform daring berbasis web untuk mencari dan menyewa tempat tinggal sementara maupun penginapan harian bagi mahasiswa, pekerja, dan perantau.",
+        "Sistem dilengkapi pencarian nama kos dengan autocomplete, peta interaktif berbasis lokasi, filter cerdas, penawaran diskon, serta rating dan ulasan bintang 5 untuk kebersihan, kenyamanan, fasilitas, keamanan, dan pelayanan pemilik.",
+        "Pemilik kos melalui proses verifikasi identitas dan kepemilikan properti, sementara transaksi didukung pembayaran terintegrasi (transfer bank, e-wallet seperti OVO, GoPay, Dana, kartu kredit, dan cicilan) dengan tampilan responsif di desktop maupun ponsel."
       ],
-      "cover": "assets/img/stan-06/cover.svg"
+      "cover": "assets/img/kost-hunting/1.webp",
+      "poster": "assets/img/kost-hunting/poster.webp",
+      "images": [
+        { "src": "assets/img/kost-hunting/1.webp", "alt": "Tampilan beranda dan pencarian Kost Hunting" },
+        { "src": "assets/img/kost-hunting/2.webp", "alt": "Daftar pilihan kos dan fasilitas pada Kost Hunting" },
+        { "src": "assets/img/kost-hunting/3.webp", "alt": "Antarmuka informasi dan pemesanan kos Kost Hunting" },
+        { "src": "assets/img/kost-hunting/poster-alt.webp", "alt": "Poster alternatif Kost Hunting" }
+      ]
     }
   ]
 }

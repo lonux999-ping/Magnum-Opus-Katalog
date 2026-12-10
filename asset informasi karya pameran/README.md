@@ -1,0 +1,242 @@
+# Aset Informasi Karya Pameran
+
+Arsip sumber karya Pameran **Magnum Opus** (FKD UNISS Kendal): dokumen Markdown,
+poster, dan tangkapan layar dari lima karya mahasiswa, ditambah logo acara.
+
+README ini adalah **peta folder** untuk manusia maupun AI lain. Jika isi folder
+berubah, perbarui README ini pada bagian yang terkait.
+
+---
+
+## Struktur folder
+
+```text
+asset informasi karya pameran/
+├── README.md
+├── _logo/
+│   └── logo-magnum-opus.png
+├── beach-rash-quiz-kart/
+│   ├── dokumen/
+│   │   └── biodata-project-beach-quiz.md
+│   └── gambar/
+│       ├── poster.jpg
+│       ├── screenshot-1.png
+│       ├── screenshot-2.png
+│       └── screenshot-3.png
+├── e-lawhub/
+│   ├── dokumen/
+│   │   ├── e-lawhub-ringkasan-poster.md
+│   │   └── e-lawhub-sistem-pusat-integrasi-dokumen-hukum-pemilu.md
+│   └── gambar/
+│       ├── poster.jpg
+│       └── poster-alternatif.webp
+├── kost-hunting/
+│   ├── dokumen/
+│   │   └── kost-hunting-pengembangan-aplikasi-e-bisnis-web-pencari-kos.md
+│   └── gambar/
+│       ├── poster.webp
+│       ├── poster-alt.webp
+│       ├── screenshot-1.webp
+│       ├── screenshot-2.webp
+│       └── screenshot-3.webp
+├── permainan-suit-gestur-tangan/
+│   ├── dokumen/
+│   │   ├── penjelasan-permainan-suit-gestur-tangan.md
+│   │   └── rancang-bangun-permainan-suit-jepang-mediapipe-opencv.md
+│   └── gambar/
+│       └── poster.png
+└── pixel-galaxy-war/
+    ├── dokumen/
+    │   └── rangkuman-game-pixel-galaxy-war.md
+    └── gambar/
+        ├── poster.png
+        ├── screenshot-1.jpg
+        ├── screenshot-2.jpg
+        └── screenshot-3.jpg
+```
+
+---
+
+## Konvensi penamaan
+
+- **Folder karya** memakai *slug* huruf kecil dengan tanda hubung, sama dengan slug
+  aset web (`assets/img/<slug>/`) dan nama karya.
+- **`dokumen/`** berisi berkas teks (`.md`). Inilah yang harus dibaca AI lain.
+- **`gambar/`** berisi aset visual mentah: poster dan tangkapan layar.
+- Nama berkas memakai huruf kecil dan tanda hubung (`kebab-case`).
+- **Nama asli berkas** sebelum dirapikan dicatat pada tabel di setiap karya.
+  Jangan mengubah nama berkas hanya berdasarkan nama aslinya.
+
+> Tidak ada lagi berkas `.docx` sumber di repo ini. Versi `.md` di
+> `dokumen/` adalah salinan yang tersisa dan **jangan dihapus**.
+
+---
+
+## Ringkasan cepat
+
+| Folder | Karya | Penulis / tim | Dokumen | Gambar | Terdaftar di web? |
+| --- | --- | --- | --- | --- | --- |
+| `beach-rash-quiz-kart/` | Beach Rash Quiz Kart | Alamsyah Putra | 1 | 4 | Ya, `stan-01` |
+| `pixel-galaxy-war/` | Pixel Galaxy War | Ahmad Irsyad | 1 | 4 | Ya, `stan-02` |
+| `permainan-suit-gestur-tangan/` | Permainan Suit Jepang (gestur tangan) | Muhammad Wafiqul Huda | 2 | 1 | Ya, `stan-03` |
+| `e-lawhub/` | E-LAWHUB (dokumen hukum pemilu Bawaslu Kendal) | M. Andhika Tegar Firmansyah | 2 | 2 | Ya, `stan-04` |
+| `kost-hunting/` | Kost Hunting (e-bisnis web pencari kos) | M. Wafiqul Huda, R. Wahyuning Utami, M. Fadlullah | 1 | 5 | Ya, `stan-05` |
+
+“Terdaftar di web” berarti karya sudah punya entri di `data/projects.json`
+sumber kebenaran ada di berkas tersebut, bukan di README ini).
+
+---
+
+## Detail karya
+
+### 1. Beach Rash Quiz Kart
+
+- **Folder:** `beach-rash-quiz-kart/`
+- **Penulis:** Alamsyah Putra (NIM 20123004) · `@syahalam335` ·
+  `alamsyahp551@gmail.com`
+- **Ringkasan:** Game balap kart berlatar pantai yang dipadukan dengan kuis
+  pilihan ganda (A, B, C, D) di tengah balapan sebagai media *edutainment*.
+  Ada item kotak misteri (`?`), *power-up* energi, dan roket yang diluncurkan
+  ke arah lawan.
+- **Dokumen:** `dokumen/biodata-project-beach-quiz.md` (latar belakang, tujuan,
+  manfaat, kesimpulan).
+
+| Gambar arsip | Nama asli | Dimensi | Aset web |
+| --- | --- | --- | --- |
+| `gambar/poster.jpg` | `gambar poster - Woddy.jpeg` | 864×1152 | `assets/img/beach-rash-quiz-kart/poster.jpg` |
+| `gambar/screenshot-1.png` | `Screenshot 2026-12-09 215852 - Woddy.png` | 1680×884 | `assets/img/beach-rash-quiz-kart/1.png` |
+| `gambar/screenshot-2.png` | `Screenshot 2026-12-09 220007 - Woddy.png` | 1827×882 | `assets/img/beach-rash-quiz-kart/2.png` |
+| `gambar/screenshot-3.png` | `Screenshot 2026-12-09 220059 - Woddy.png` | 1897×726 | `assets/img/beach-rash-quiz-kart/3.png` |
+
+### 2. Pixel Galaxy War
+
+- **Folder:** `pixel-galaxy-war/`
+- **Penulis:** Ahmad Irsyad
+- **Ringkasan:** Game arcade tembak-menembak 2D bertema luar angkasa berbasis
+  Python dan Pygame. Kontrol mouse dan keyboard, sistem skor dan nyawa,
+  sepuluh pesawat musuh, satu UFO, animasi ledakan, efek suara, dan musik.
+- **Dokumen:** `dokumen/rangkuman-game-pixel-galaxy-war.md` (konsep, gameplay,
+  kontrol, fitur, teknologi, struktur berkas, cara menjalankan).
+
+| Gambar arsip | Nama asli | Dimensi | Aset web |
+| --- | --- | --- | --- |
+| `gambar/poster.png` | `poster-pixel-galaxy-war.png` | 1587×2244 | `assets/img/pixel-galaxy-war/poster.jpg` |
+| `gambar/screenshot-1.jpg` | `pixel-galaxy war screenshot 1.jpg` | 1600×1000 | `assets/img/pixel-galaxy-war/1.jpg` |
+| `gambar/screenshot-2.jpg` | `pixel-galaxy war screenshot 2.jpg` | 1600×1000 | `assets/img/pixel-galaxy-war/2.jpg` |
+| `gambar/screenshot-3.jpg` | `pixel-galaxy war screenshot 3.jpg` | 1600×1000 | `assets/img/pixel-galaxy-war/3.jpg` |
+
+> Cover yang dipakai web (`assets/img/pixel-galaxy-war/cover.svg`) dibuat
+> terpisah dan tidak berasal dari dokumen sumber.
+
+### 3. Permainan Suit Gestur Tangan
+
+- **Folder:** `permainan-suit-gestur-tangan/`
+- **Penulis:** Muhammad Wafiqul Huda (NIM 20123001)
+- **Ringkasan:** Permainan suit Jepang (batu–gunting–kertas) dua pemain tanpa
+  sentuhan (*touchless*) secara *real-time* menggunakan Python, OpenCV, dan
+  MediaPipe Hands (21 *landmark*). Setiap ronde dimulai dengan gestur pemicu
+  (ibu jari dan kelingking terbuka), hitung mundur, penilaian kedua tangan, serta
+  umpan balik label dan suara (`batu.mp3`, `gunting.mp3`, `kertas.mp3`).
+- **Dokumen:**
+  - `dokumen/penjelasan-permainan-suit-gestur-tangan.md` — penjelasan proyek
+    lengkap (latar belakang, rancangan, hasil).
+  - `dokumen/rancang-bangun-permainan-suit-jepang-mediapipe-opencv.md` —
+    ringkasan teknis dari poster.
+
+| Gambar arsip | Nama asli | Dimensi | Aset web |
+| --- | --- | --- | --- |
+| `gambar/poster.png` | `Poster Permainan Suit Gestur Tangan.png` | 783×1044 | `assets/img/permainan-suit-gestur-tangan/poster.jpg` |
+
+### 4. E-LAWHUB
+
+- **Folder:** `e-lawhub/`
+- **Penulis:** M. Andhika Tegar Firmansyah (NIM 20123010, Teknik Informatika)
+- **Ringkasan:** Aplikasi web pusat referensi dokumen hukum kepemiluan Bawaslu
+  Kabupaten Kendal (`https://e-lawhub.site.je`) yang mengelompokkan 146 dokumen
+  ke dalam 17 tahapan Pemilu dan 13 tahapan Pemilihan sesuai UU No. 14 Tahun
+  2008. Dibangun dengan PHP 8 native, MySQL/MariaDB, Bootstrap 5, dan Google
+  Drive API; menyediakan akses publik tanpa registrasi, panel admin, dan survei
+  layanan.
+- **Dokumen:**
+  - `dokumen/e-lawhub-ringkasan-poster.md` — ringkasan dari poster.
+  - `dokumen/e-lawhub-sistem-pusat-integrasi-dokumen-hukum-pemilu.md` —
+    penjelasan sistem.
+
+| Gambar arsip | Nama asli | Dimensi | Aset web |
+| --- | --- | --- | --- |
+| `gambar/poster.jpg` | `IMG-20261210-WA0002.jpg` | 1200×1600 | `assets/img/e-lawhub/poster.jpg` |
+| `gambar/poster-alternatif.webp` | `Elawsuitposter.webp` | 1080×1350 | `assets/img/e-lawhub/poster-alternatif.webp` |
+
+### 5. Kost Hunting
+
+- **Folder:** `kost-hunting/`
+- **Tim:** Muhammad Wafiqul Huda (20123001), Restu Wahyuning Utami (20123013),
+  Muhammad Fadlullah (20123012)
+- **Ringkasan:** Platform e-bisnis web responsif untuk mencari dan menyewa kos
+  maupun penginapan harian. Dilengkapi pencarian *autocomplete*, peta
+  interaktif berbasis lokasi, filter cerdas, verifikasi pemilik, diskon, rating
+  dan ulasan, serta pembayaran terintegrasi (transfer bank, e-wallet, kartu
+  kredit, cicilan).
+- **Dokumen:**
+  `dokumen/kost-hunting-pengembangan-aplikasi-e-bisnis-web-pencari-kos.md`
+
+| Gambar arsip | Nama asli | Dimensi | Aset web |
+| --- | --- | --- | --- |
+| `gambar/poster.webp` | `koshuntingposter.webp` | 1055×1491 | `assets/img/kost-hunting/poster.webp` |
+| `gambar/poster-alt.webp` | `posterkoshunting.webp` | 2000×3130 | `assets/img/kost-hunting/poster-alt.webp` |
+| `gambar/screenshot-1.webp` | `koshuntingss1.webp` | 1341×654 | `assets/img/kost-hunting/1.webp` |
+| `gambar/screenshot-2.webp` | `koshuntingss2.webp` | 1341×658 | `assets/img/kost-hunting/2.webp` |
+| `gambar/screenshot-3.webp` | `koshuntingss3.webp` | 1344×655 | `assets/img/kost-hunting/3.webp` |
+
+---
+
+## Logo acara
+
+| Berkas arsip | Nama asli | Dimensi |
+| --- | --- | --- |
+| `_logo/logo-magnum-opus.png` | `LOGO MAGNUM OPUS.png` | 830×722 |
+
+Logo ini hanya referensi. Aset yang dipakai situs berada di
+`assets/logo/magnum-opus.png` (dan varian gelap `magnum-opus-dark.png`).
+
+---
+
+## Hubungan dengan web katalog
+
+- **Data karya:** `data/projects.json` (sumber kebenaran untuk judul, tim,
+  deskripsi, dan path aset).
+- **Aset siap web:** `assets/img/<slug-karya>/`.
+- **Dokumen arsip ini:** bahan mentah dan dokumentasi; bukan yang dibaca
+  langsung oleh halaman web.
+
+Status sinkronisasi aset:
+
+| Karya | Aset web | Keterangan |
+| --- | --- | --- |
+| Beach Rash Quiz Kart | `assets/img/beach-rash-quiz-kart/` | 4 gambar sudah disalin dan di-*rename* (`stan-01`) |
+| Pixel Galaxy War | `assets/img/pixel-galaxy-war/` | cover SVG + poster & 3 screenshot sudah disalin (`stan-02`) |
+| Permainan Suit Gestur Tangan | `assets/img/permainan-suit-gestur-tangan/` | poster sudah disalin (`stan-03`) |
+| E-LAWHUB | `assets/img/e-lawhub/` | 2 poster sudah disalin (`stan-04`) |
+| Kost Hunting | `assets/img/kost-hunting/` | 2 poster & 3 screenshot sudah disalin (`stan-05`) |
+
+---
+
+## Catatan untuk AI lain
+
+1. **Baca `dokumen/*.md` lebih dulu.** Itu versi teks yang sudah rapi; tidak ada
+   `.docx` sumber lagi di repo ini.
+2. **Jangan menghapus atau menimpa** isi arsip ini. Ini koleksi sumber milik
+   panitia/mahasiswa.
+3. **Jangan menebak isi gambar.** Jika butuh info dari poster, baca berkas
+   Markdown yang bersangkutan atau minta konfirmasi manusia.
+4. **Nama berkas sudah dinormalkan.** Nama asli tersedia di tabel tiap karya;
+   jangan mengubah nama hanya karena ada nama lama di dokumentasi lama.
+5. **Saat menambah karya baru:** buat folder slug, isi `dokumen/` dan/atau
+   `gambar/`, lalu tambahkan baris pada “Ringkasan cepat”, tabel aset, dan
+   “Status sinkronisasi”.
+6. **Saat memasang karya ke web:** salin aset ke `assets/img/<slug-karya>/`,
+   daftarkan entri di `data/projects.json`, lalu perbarui status di README ini.
+7. **Duplikasi disengaja:** gambar di arsip dan gambar di `assets/img/` boleh
+   sama; yang pertama bahan mentah, yang kedua aset siap tampil.
+8. **Ukuran gambar asli cukup besar.** Untuk web, kompresi disarankan ke
+   ±100 KB untuk poster dan ±200 KB untuk tangkapan layar (lebar ±1200 px).
