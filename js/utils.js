@@ -12,7 +12,7 @@
    * @returns {Promise<{event: Object, projects: Array}>}
    */
   async function loadProjectsData() {
-    var response = await fetch(DATA_URL, { cache: 'no-cache' });
+    var response = await fetch(DATA_URL, { cache: 'default' });
     if (!response.ok) {
       throw new Error('Gagal memuat data karya (HTTP ' + response.status + ')');
     }

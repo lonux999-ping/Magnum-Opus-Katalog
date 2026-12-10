@@ -132,6 +132,31 @@
         { "src": "assets/img/kost-hunting/3.webp", "alt": "Antarmuka informasi dan pemesanan kos Kost Hunting" },
         { "src": "assets/img/kost-hunting/poster-alt.webp", "alt": "Poster alternatif Kost Hunting" }
       ]
+    },
+    {
+      "id": "stan-06",
+      "booth": "06",
+      "zone": "Ruang Pameran",
+      "title": "WHO AM I? — Horror Quiz",
+      "team": "Tim Who Am I?",
+      "members": [],
+      "category": "Game 3D",
+      "tags": ["game", "horror", "quiz", "3d", "three.js", "survival", "webgl"],
+      "summary": "Game horor survival quiz 3D first-person berbasis browser. Temukan 10 kertas soal di dalam rumah tua, jawab semua dengan benar, dan buka pintu keluar sebelum hantu pocong menangkapmu.",
+      "description": [
+        "WHO AM I? adalah game horor survival quiz 3D first-person yang berjalan sepenuhnya di browser (HTML5, Three.js, Web Audio API) tanpa backend. Pemain terbangun di sebuah rumah tua angker dan harus mencari 10 lembar kertas soal pengetahuan umum yang tersembunyi di berbagai ruangan, menjawabnya dengan benar untuk mengaktifkan gembok pintu keluar, dan bertahan dari perburuan hantu pocong.",
+        "Setiap jawaban salah atau waktu habis memicu perburuan pocong; jika tertangkap, terjadi jumpscare dan seluruh sesi direset. Game dilengkapi AI hantu dengan state machine, audio horor prosedural, dan opsi pengaturan kualitas grafis agar tetap stabil saat diakses melalui GitHub Pages."
+      ],
+      "cover": "assets/img/who-am-i-horror-quiz-game/poster.webp",
+      "poster": "assets/img/who-am-i-horror-quiz-game/poster.webp",
+      "images": [
+        { "src": "assets/img/who-am-i-horror-quiz-game/whoami.webp", "alt": "Tampilan permainan WHO AM I Horror Quiz" },
+        { "src": "assets/img/who-am-i-horror-quiz-game/ruangtengah.webp", "alt": "Ruang tengah rumah tua dalam permainan" },
+        { "src": "assets/img/who-am-i-horror-quiz-game/soal.webp", "alt": "Panel soal pengetahuan umum" },
+        { "src": "assets/img/who-am-i-horror-quiz-game/lorong.webp", "alt": "Lorong rumah tua yang gelap" },
+        { "src": "assets/img/who-am-i-horror-quiz-game/wclorong.webp", "alt": "Sudut koridor rumah tua" }
+      ],
+      "links": []
     }
   ]
 }

@@ -10,6 +10,7 @@
   var allProjects = [];
   var activeCategory = 'Semua';
   var searchQuery = '';
+  var searchTimer = null;
 
   var eventNameEl = document.getElementById('event-name');
   var eventTaglineEl = document.getElementById('event-tagline');
@@ -172,7 +173,8 @@
   function bindEvents() {
     searchInputEl.addEventListener('input', function (e) {
       searchQuery = e.target.value || '';
-      renderGrid();
+      if (searchTimer) clearTimeout(searchTimer);
+      searchTimer = setTimeout(renderGrid, 150);
     });
 
     categoryFiltersEl.addEventListener('click', function (e) {
