@@ -138,7 +138,7 @@
       "booth": "06",
       "zone": "Ruang Pameran",
       "title": "WHO AM I? — Horror Quiz",
-      "team": "Tim Who Am I?",
+      "team": "Tim SiHitamGames studio",
       "members": [],
       "category": "Game 3D",
       "tags": ["game", "horror", "quiz", "3d", "three.js", "survival", "webgl"],
@@ -156,7 +156,36 @@
         { "src": "assets/img/who-am-i-horror-quiz-game/lorong.webp", "alt": "Lorong rumah tua yang gelap" },
         { "src": "assets/img/who-am-i-horror-quiz-game/wclorong.webp", "alt": "Sudut koridor rumah tua" }
       ],
-      "links": []
+      "links": [
+        { "label": "Situs Tim SiHitamGames Studio", "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/" }
+      ]
+    },
+    {
+      "id": "stan-07",
+      "booth": "07",
+      "zone": "Ruang Pameran",
+      "title": "CineExplora: Katalog Film & Pencarian Informasi",
+      "team": "Moh Arif Kurnia Rahman",
+      "members": ["Moh Arif Kurnia Rahman"],
+      "category": "Aplikasi Web",
+      "tags": ["aplikasi-web", "film", "tmdb-api", "express-js", "katalog-film", "pencarian-film"],
+      "summary": "Platform informasi dan pencarian katalog film berbasis web yang terintegrasi dengan TMDB API. Cari judul film, lihat detail lengkap dengan sinopsis bahasa Indonesia, rating, genre, serta pemutar trailer resmi, tanpa perlu registrasi.",
+      "description": [
+        "CineExplora adalah sistem informasi katalog film berbasis web yang dibangun dengan frontend HTML, CSS, JavaScript dan backend Express.js yang terintegrasi ke The Movie Database (TMDB) API v3. Pengguna dapat menjelajahi film berdasarkan kategori Populer, Terbaru, dan Rating Tertinggi, mencari judul film secara real-time, serta membuka halaman detail yang menampilkan sinopsis bahasa Indonesia, skor rating, genre, budget produksi, status rilis, dan pemutar trailer YouTube resmi.",
+        "Aplikasi ini dikembangkan sebagai tugas Ujian Akhir Semester mata kuliah Pemrograman Web, dipublikasi melalui Vercel, dan diakses publik secara gratis tanpa registrasi akun."
+      ],
+      "cover": "assets/img/cineexplora/poster.webp",
+      "poster": "assets/img/cineexplora/poster.webp",
+      "images": [
+        { "src": "assets/img/cineexplora/poster.webp", "alt": "Tampilan beranda CineExplora katalog film" },
+        { "src": "assets/img/cineexplora/1.webp", "alt": "Halaman detail film dengan sinopsis dan metadata" },
+        { "src": "assets/img/cineexplora/2.webp", "alt": "Pemutar trailer resmi film di CineExplora" }
+      ],
+      "links": [
+        { "label": "Buka Situs CineExplora", "url": "https://uas-pem-web-eight.vercel.app/" },
+        { "label": "Repositori GitHub", "url": "https://github.com/KurniaRahman412/CineExplora" },
+        { "label": "Email", "url": "mailto:kmoharif@gmail.com" }
+      ]
     }
   ]
 }

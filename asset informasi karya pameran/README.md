@@ -1,7 +1,7 @@
 # Aset Informasi Karya Pameran
 
 Arsip sumber karya Pameran **Magnum Opus** (FKD UNISS Kendal): dokumen Markdown,
-poster, dan tangkapan layar dari lima karya mahasiswa, ditambah logo acara.
+poster, dan tangkapan layar dari tujuh karya mahasiswa, ditambah logo acara.
 
 README ini adalah **peta folder** untuk manusia maupun AI lain. Jika isi folder
 berubah, perbarui README ini pada bagian yang terkait.
@@ -81,6 +81,8 @@ asset informasi karya pameran/
 | `permainan-suit-gestur-tangan/` | Permainan Suit Jepang (gestur tangan) | Muhammad Wafiqul Huda | 2 | 1 | Ya, `stan-03` |
 | `e-lawhub/` | E-LAWHUB (dokumen hukum pemilu Bawaslu Kendal) | M. Andhika Tegar Firmansyah | 2 | 2 | Ya, `stan-04` |
 | `kost-hunting/` | Kost Hunting (e-bisnis web pencari kos) | M. Wafiqul Huda, R. Wahyuning Utami, M. Fadlullah | 1 | 5 | Ya, `stan-05` |
+| `who-am-i-horror-quiz-game/` | WHO AM I? — Horror Quiz | Tim SiHitamGames studio | 0 | 6 | Ya, `stan-06` |
+| `CineExplora/` | CineExplora: Katalog Film & Pencarian Informasi | Moh Arif Kurnia Rahman | 1 | 3 | Ya, `stan-07` |
 
 “Terdaftar di web” berarti karya sudah punya entri di `data/projects.json`
 sumber kebenaran ada di berkas tersebut, bukan di README ini).
@@ -188,6 +190,37 @@ sumber kebenaran ada di berkas tersebut, bukan di README ini).
 | `gambar/screenshot-2.webp` | `koshuntingss2.webp` | 1341×658 | `assets/img/kost-hunting/2.webp` |
 | `gambar/screenshot-3.webp` | `koshuntingss3.webp` | 1344×655 | `assets/img/kost-hunting/3.webp` |
 
+### 6. WHO AM I? — Horror Quiz
+
+- **Folder:** `who-am-i-horror-quiz-game/`
+- **Tim:** Tim SiHitamGames studio
+- **Ringkasan:** Game horor survival quiz 3D first-person berbasis browser (HTML5, Three.js, Web Audio API). Pemain mencari 10 lembar kertas soal di rumah tua, menjawab dengan benar, dan membuka pintu keluar sebelum hantu pocong menangkap.
+
+| Gambar arsip | Aset web |
+| --- | --- |
+| `WHOAMI.webp` | `assets/img/who-am-i-horror-quiz-game/whoami.webp` |
+| `ruangtengah.webp` | `assets/img/who-am-i-horror-quiz-game/ruangtengah.webp` |
+| `soal.webp` | `assets/img/who-am-i-horror-quiz-game/soal.webp` |
+| `lorong.webp` | `assets/img/who-am-i-horror-quiz-game/lorong.webp` |
+| `wclorong.webp` | `assets/img/who-am-i-horror-quiz-game/wclorong.webp` |
+| `posterwhoami.webp` | `assets/img/who-am-i-horror-quiz-game/poster.webp` |
+
+Link studio: `https://lonux999-ping.github.io/SiHitamGames-Studio/`
+
+### 7. CineExplora: Katalog Film & Pencarian Informasi
+
+- **Folder:** `CineExplora/`
+- **Penulis:** Moh Arif Kurnia Rahman (NIM 20124016)
+- **Ringkasan:** Sistem informasi katalog film berbasis web dengan backend Express.js dan TMDB API v3. Pencarian judul, detail lengkap dengan sinopsis bahasa Indonesia, rating, genre, dan pemutar trailer resmi. Dipublikasi di Vercel tanpa registrasi.
+
+| Gambar arsip | Aset web |
+| --- | --- |
+| `Poster_CineExplora.webp` | `assets/img/cineexplora/poster.webp` |
+| `Screenshot1CineExplora.webp` | `assets/img/cineexplora/1.webp` |
+| `Screenshot2DetailFilm.webp` | `assets/img/cineexplora/2.webp` |
+
+Link situs: `https://uas-pem-web-eight.vercel.app/` · Repositori: `https://github.com/KurniaRahman412/CineExplora`
+
 ---
 
 ## Logo acara
@@ -218,6 +251,8 @@ Status sinkronisasi aset:
 | Permainan Suit Gestur Tangan | `assets/img/permainan-suit-gestur-tangan/` | poster sudah disalin (`stan-03`) |
 | E-LAWHUB | `assets/img/e-lawhub/` | 2 poster sudah disalin (`stan-04`) |
 | Kost Hunting | `assets/img/kost-hunting/` | 2 poster & 3 screenshot sudah disalin (`stan-05`) |
+| WHO AM I? — Horror Quiz | `assets/img/who-am-i-horror-quiz-game/` | 5 screenshot + poster sudah disalin dan dikompresi (`stan-06`) |
+| CineExplora | `assets/img/cineexplora/` | poster & 2 screenshot sudah disalin dan dikompresi (`stan-07`) |
 
 ---
 
