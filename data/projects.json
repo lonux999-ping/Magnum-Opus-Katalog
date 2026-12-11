@@ -164,6 +164,7 @@
         { "src": "assets/img/who-am-i-horror-quiz-game/wclorong.webp", "alt": "Sudut koridor rumah tua" }
       ],
       "links": [
+        { "label": "Mainkan WHO AM I? Horror Quiz", "url": "https://lonux999-ping.github.io/WHO-AM-I-Horror-Quiz/" },
         { "label": "Situs Tim SiHitamGames Studio", "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/" }
       ]
     },
