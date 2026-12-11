@@ -1,7 +1,7 @@
 # Aset Informasi Karya Pameran
 
 Arsip sumber karya Pameran **Magnum Opus** (FKD UNISS Kendal): dokumen Markdown,
-poster, dan tangkapan layar dari tujuh karya mahasiswa, ditambah logo acara.
+poster, dan tangkapan layar dari delapan karya mahasiswa, ditambah logo acara.
 
 README ini adalah **peta folder** untuk manusia maupun AI lain. Jika isi folder
 berubah, perbarui README ini pada bagian yang terkait.
@@ -45,14 +45,28 @@ asset informasi karya pameran/
 │   │   └── rancang-bangun-permainan-suit-jepang-mediapipe-opencv.md
 │   └── gambar/
 │       └── poster.webp
-└── pixel-galaxy-war/
-    ├── dokumen/
-    │   └── rangkuman-game-pixel-galaxy-war.md
-    └── gambar/
-        ├── poster.webp
-        ├── screenshot-1.webp
-        ├── screenshot-2.webp
-        └── screenshot-3.webp
+├── pixel-galaxy-war/
+│   ├── dokumen/
+│   │   └── rangkuman-game-pixel-galaxy-war.md
+│   └── gambar/
+│       ├── poster.webp
+│       ├── screenshot-1.webp
+│       ├── screenshot-2.webp
+│       ├── screenshot-3.webp
+│       └── posterinformasipixelgalaxywar.webp
+├── Wiratama-Jawara Nusantara/
+│   ├── Informasi-WIratama.md
+│   ├── posterpameranwiratama.webp
+│   ├── Screenshot1.webp
+│   ├── Screenshot2.webp
+│   ├── Screenshot3.webp
+│   ├── Screenshot4.webp
+│   ├── Screenshot5.webp
+│   ├── Screenshot6.webp
+│   ├── Screenshot7.webp
+│   ├── Screenshot8.webp
+│   ├── Screenshot9.webp
+│   └── Screenshotmenu.webp
 ```
 
 ---
@@ -83,6 +97,7 @@ asset informasi karya pameran/
 | `kost-hunting/` | Kost Hunting (e-bisnis web pencari kos) | M. Wafiqul Huda, R. Wahyuning Utami, M. Fadlullah | 1 | 5 | Ya, `stan-05` |
 | `who-am-i-horror-quiz-game/` | WHO AM I? — Horror Quiz | Tim SiHitamGames studio | 0 | 6 | Ya, `stan-06` |
 | `CineExplora/` | CineExplora: Katalog Film & Pencarian Informasi | Moh Arif Kurnia Rahman | 1 | 3 | Ya, `stan-07` |
+| `Wiratama-Jawara Nusantara/` | WIRATAMA: Jawara Nusantara — 3D Martial Arts Action Game | Tim SiHitamGames Studio | 1 | 11 | Ya, `stan-08` |
 
 “Terdaftar di web” berarti karya sudah punya entri di `data/projects.json`
 sumber kebenaran ada di berkas tersebut, bukan di README ini).
@@ -228,6 +243,29 @@ Link studio: `https://lonux999-ping.github.io/SiHitamGames-Studio/`
 
 Link situs: `https://uas-pem-web-eight.vercel.app/` · Repositori: `https://github.com/KurniaRahman412/CineExplora`
 
+### 8. WIRATAMA: Jawara Nusantara — 3D Martial Arts Action Game
+
+- **Folder:** `Wiratama-Jawara Nusantara/`
+- **Tim:** Tim SiHitamGames Studio
+- **Ringkasan:** Game aksi bela diri side-view 3D sinematik berbasis web, terinspirasi ragam tradisi pencak silat dan seni bela diri Nusantara. Dukung kontrol keyboard, multi-touch, dan gamepad API.
+
+| Gambar arsip | Aset web |
+| --- | --- |
+| `posterpameranwiratama.webp` | `assets/img/wiratama-jawara-nusantara/poster.webp` |
+| `Screenshotmenu.webp` | `assets/img/wiratama-jawara-nusantara/menu.webp` |
+| `Screenshot1.webp` | `assets/img/wiratama-jawara-nusantara/1.webp` |
+| `Screenshot2.webp` | `assets/img/wiratama-jawara-nusantara/2.webp` |
+| `Screenshot3.webp` | `assets/img/wiratama-jawara-nusantara/3.webp` |
+| `Screenshot4.webp` | `assets/img/wiratama-jawara-nusantara/4.webp` |
+| `Screenshot5.webp` | `assets/img/wiratama-jawara-nusantara/5.webp` |
+| `Screenshot6.webp` | `assets/img/wiratama-jawara-nusantara/6.webp` |
+| `Screenshot7.webp` | `assets/img/wiratama-jawara-nusantara/7.webp` |
+| `Screenshot8.webp` | `assets/img/wiratama-jawara-nusantara/8.webp` |
+| `Screenshot9.webp` | `assets/img/wiratama-jawara-nusantara/9.webp` |
+
+Link game: `https://lonux999-ping.github.io/WIRATAMA-Jawara-Nusantara-3D-Martial-Arts-Action-Game/`
+Link studio: `https://lonux999-ping.github.io/SiHitamGames-Studio/`
+
 ---
 
 ## Logo acara
@@ -260,6 +298,7 @@ Status sinkronisasi aset:
 | Kost Hunting | `assets/img/kost-hunting/` | 2 poster & 3 screenshot sudah disalin (`stan-05`) |
 | WHO AM I? — Horror Quiz | `assets/img/who-am-i-horror-quiz-game/` | 5 screenshot + poster sudah disalin dan dikompresi (`stan-06`) |
 | CineExplora | `assets/img/cineexplora/` | poster & 2 screenshot sudah disalin dan dikompresi (`stan-07`) |
+| WIRATAMA: Jawara Nusantara | `assets/img/wiratama-jawara-nusantara/` | poster + 10 screenshot sudah disalin (`stan-08`) |
 
 ---
 

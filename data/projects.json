@@ -193,6 +193,40 @@
         { "label": "Repositori GitHub", "url": "https://github.com/KurniaRahman412/CineExplora" },
         { "label": "Email", "url": "mailto:kmoharif@gmail.com" }
       ]
+    },
+    {
+      "id": "stan-08",
+      "booth": "08",
+      "zone": "Ruang Pameran",
+      "title": "WIRATAMA: Jawara Nusantara — 3D Martial Arts Action Game",
+      "team": "Tim SiHitamGames Studio",
+      "members": [],
+      "category": "Game 3D / Aksi",
+      "tags": ["game", "aksi", "3d", "three.js", "pencak-silat", "martial-arts", "webgl", "pertengkaran"],
+      "summary": "Game aksi bela diri side-view 3D sinematik berbasis web, terinspirasi ragam tradisi pencak silat dan seni bela diri Nusantara. Dukung kontrol keyboard, multi-touch, dan gamepad.",
+      "description": [
+        "WIRATAMA: Jawara Nusantara adalah game aksi bela diri 3D sinematik yang dikembangkan oleh Tim SiHitamGames Studio. Pemain berperan sebagai pendekar muda yang menaklukan 8 stage dengan sistem pertarungan taktis (parry, knockdown, combo scaling), 9 arena 3D, audio gamelan prosedural, dan dialog sinematik. Game berjalan sepenuhnya di browser tanpa backend.",
+        "Dilengkapi pilihan senjata pusaka (Keris atau Karambit), mini-boss Jagabaya, dan final boss Kala Wisesa. Dukung kontrol keyboard, multi-touch pada smartphone, dan gamepad API. Dapat diakses melalui tautan studio di bawah ini."
+      ],
+      "cover": "assets/img/wiratama-jawara-nusantara/poster.webp",
+      "poster": "assets/img/wiratama-jawara-nusantara/poster.webp",
+      "images": [
+        { "src": "assets/img/wiratama-jawara-nusantara/poster.webp", "alt": "Poster WIRATAMA Jawara Nusantara" },
+        { "src": "assets/img/wiratama-jawara-nusantara/menu.webp", "alt": "Tampilan menu WIRATAMA" },
+        { "src": "assets/img/wiratama-jawara-nusantara/1.webp", "alt": "Gameplay WIRATAMA stage 1" },
+        { "src": "assets/img/wiratama-jawara-nusantara/2.webp", "alt": "Gameplay WIRATAMA stage 2" },
+        { "src": "assets/img/wiratama-jawara-nusantara/3.webp", "alt": "Gameplay WIRATAMA stage 3" },
+        { "src": "assets/img/wiratama-jawara-nusantara/4.webp", "alt": "Gameplay WIRATAMA stage 4" },
+        { "src": "assets/img/wiratama-jawara-nusantara/5.webp", "alt": "Gameplay WIRATAMA stage 5" },
+        { "src": "assets/img/wiratama-jawara-nusantara/6.webp", "alt": "Gameplay WIRATAMA stage 6" },
+        { "src": "assets/img/wiratama-jawara-nusantara/7.webp", "alt": "Gameplay WIRATAMA stage 7" },
+        { "src": "assets/img/wiratama-jawara-nusantara/8.webp", "alt": "Gameplay WIRATAMA stage 8" },
+        { "src": "assets/img/wiratama-jawara-nusantara/9.webp", "alt": "Gameplay WIRATAMA stage 9" }
+      ],
+      "links": [
+        { "label": "Mainkan WIRATAMA (Situs Resmi)", "url": "https://lonux999-ping.github.io/WIRATAMA-Jawara-Nusantara-3D-Martial-Arts-Action-Game/" },
+        { "label": "Situs Tim SiHitamGames Studio", "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/" }
+      ]
     }
   ]
 }
