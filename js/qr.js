@@ -108,6 +108,15 @@
   }
 
   function bindEvents() {
+    var themeToggleEl = document.getElementById('theme-toggle');
+    if (themeToggleEl) {
+      themeToggleEl.addEventListener('click', function () {
+        var htmlEl = document.documentElement;
+        var next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        utils.setTheme(next);
+      });
+    }
+
     applyUrlBtn.addEventListener('click', renderAllQR);
     baseUrlInput.addEventListener('keydown', function (e) {
       if (e.key === 'Enter') {

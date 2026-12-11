@@ -171,6 +171,15 @@
   }
 
   function bindEvents() {
+    var themeToggleEl = document.getElementById('theme-toggle');
+    if (themeToggleEl) {
+      themeToggleEl.addEventListener('click', function () {
+        var htmlEl = document.documentElement;
+        var next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+        utils.setTheme(next);
+      });
+    }
+
     searchInputEl.addEventListener('input', function (e) {
       searchQuery = e.target.value || '';
       if (searchTimer) clearTimeout(searchTimer);

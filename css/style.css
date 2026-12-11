@@ -30,8 +30,28 @@
   --max-width: 1200px;
 }
 
+[data-theme="dark"] {
+  --color-primary: #22d3ee;
+  --color-primary-hover: #06b6d4;
+  --color-primary-soft: rgba(34, 211, 238, 0.14);
+  --color-accent: #f472b6;
+  --color-bg: #090714;
+  --color-surface: #131024;
+  --color-surface-alt: #1d1836;
+  --color-text: #f8fafc;
+  --color-text-muted: #cbd5e1;
+  --color-border: #2b244d;
+  --color-badge-bg: #164e63;
+  --color-badge-text: #a5f3fc;
+  --color-zone-bg: #500724;
+  --color-zone-text: #fbcfe8;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.45);
+  --shadow-md: 0 12px 30px -12px rgba(0, 0, 0, 0.6), 0 4px 10px rgba(0, 0, 0, 0.35);
+  --shadow-lg: 0 28px 60px -18px rgba(0, 0, 0, 0.7), 0 8px 20px rgba(0, 0, 0, 0.4);
+}
+
 @media (prefers-color-scheme: dark) {
-  :root {
+  :root:not([data-theme="light"]) {
     --color-primary: #22d3ee;
     --color-primary-hover: #06b6d4;
     --color-primary-soft: rgba(34, 211, 238, 0.14);
@@ -279,6 +299,54 @@ a:hover {
   min-height: 40px;
   padding: 6px 14px;
   font-size: 0.875rem;
+}
+
+/* ---------- Tombol Toggle Tema (Terang / Gelap) ---------- */
+.theme-toggle {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-surface);
+  color: var(--color-text);
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease, transform 0.1s ease;
+  margin-left: 8px;
+}
+
+.theme-toggle:hover {
+  background-color: var(--color-surface-alt);
+  border-color: var(--color-primary);
+}
+
+.theme-toggle:active {
+  transform: scale(0.95);
+}
+
+.theme-toggle svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--color-text);
+  stroke-width: 2.2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.theme-toggle .icon-sun,
+.theme-toggle .icon-moon {
+  display: none;
+}
+
+[data-theme="light"] .theme-toggle .icon-moon {
+  display: block;
+}
+
+[data-theme="dark"] .theme-toggle .icon-sun {
+  display: block;
 }
 
 /* ---------- Main Layout ---------- */
@@ -1167,6 +1235,205 @@ main {
 }
 
 /* ---------- Responsive & Motion Refinements ---------- */
+@media (max-width: 640px) {
+  .header-inner {
+    flex-direction: column;
+    align-items: stretch;
+    gap: 10px;
+    padding: 0 4px;
+  }
+
+  .brand {
+    flex-direction: row;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+    text-align: center;
+  }
+
+  .brand-title {
+    font-size: 1.15rem;
+  }
+
+  .brand-tagline {
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .header-actions {
+    flex-direction: row;
+    justify-content: center;
+    gap: 6px;
+    width: 100%;
+    flex-wrap: wrap;
+  }
+
+  .header-actions .btn,
+  .header-actions .btn-outline {
+    width: auto;
+    flex: 1 1 45%;
+    text-align: center;
+  }
+
+  .theme-toggle {
+    margin-left: 0;
+    order: 3;
+  }
+
+  .event-meta-bar {
+    justify-content: center;
+    gap: 6px;
+  }
+
+  .event-pill {
+    font-size: 0.7rem;
+    padding: 4px 10px;
+  }
+
+  .controls-bar {
+    padding: 12px;
+    gap: 12px;
+  }
+
+  .search-input {
+    padding: 10px 14px 10px 40px;
+    font-size: 0.95rem;
+  }
+
+  .search-icon {
+    width: 17px;
+    height: 17px;
+    left: 12px;
+  }
+
+  .filter-chips {
+    gap: 6px;
+    overflow-x: auto;
+    justify-content: flex-start;
+    padding-bottom: 4px;
+    scrollbar-width: none;
+  }
+
+  .filter-chips::-webkit-scrollbar {
+    display: none;
+  }
+
+  .chip {
+    font-size: 0.8rem;
+    padding: 5px 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
+  }
+
+  .project-grid {
+    gap: 14px;
+  }
+
+  .project-card {
+    border-radius: var(--radius-md);
+  }
+
+  .card-thumb-wrap {
+    aspect-ratio: 16 / 10;
+  }
+
+  .card-title {
+    font-size: 1.05rem;
+  }
+
+  .card-summary {
+    font-size: 0.9rem;
+  }
+
+  .results-meta {
+    font-size: 0.8rem;
+    text-align: center;
+  }
+
+  .state-box {
+    padding: 30px 16px;
+    margin: 12px 0;
+  }
+
+  .detail-card {
+    padding: 18px;
+    margin: 0 8px;
+  }
+
+  .detail-title {
+    font-size: 1.5rem;
+  }
+
+  .detail-section {
+    margin-top: 24px;
+  }
+
+  .poster-frame {
+    max-width: 100%;
+    aspect-ratio: 724 / 1024;
+  }
+
+  .detail-footer-actions {
+    flex-direction: column;
+  }
+
+  .detail-footer-actions .btn,
+  .detail-footer-actions .btn-outline {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item {
+    aspect-ratio: 16 / 9;
+  }
+
+  .lightbox {
+    padding: 12px;
+  }
+
+  .lightbox-img {
+    max-width: 90vw;
+    max-height: 75vh;
+  }
+
+  .qr-toolbar {
+    padding: 16px;
+  }
+
+  .qr-toolbar-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .qr-toolbar-row .btn {
+    width: 100%;
+    justify-content: center;
+  }
+
+  .qr-grid {
+    grid-template-columns: 1fr;
+    gap: 14px;
+  }
+
+  .qr-card {
+    padding: 16px;
+  }
+
+  .footer-inner {
+    gap: 12px;
+    padding: 0 12px;
+  }
+
+  .footer-social-link {
+    padding: 6px 12px;
+    font-size: 0.85rem;
+  }
+}
+
 @media (max-width: 480px) {
   .brand-logo {
     width: 56px;
@@ -1181,8 +1448,9 @@ main {
     font-size: 0.78rem;
   }
 
-  .header-actions .btn {
-    width: 100%;
+  .header-actions .btn,
+  .header-actions .btn-outline {
+    flex: 1 1 100%;
   }
 
   .event-pill {

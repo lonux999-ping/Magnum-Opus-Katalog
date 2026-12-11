@@ -23,6 +23,15 @@
 
   var toastTimer = null;
 
+  var themeToggleEl = document.getElementById('theme-toggle');
+  if (themeToggleEl) {
+    themeToggleEl.addEventListener('click', function () {
+      var htmlEl = document.documentElement;
+      var next = htmlEl.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
+      utils.setTheme(next);
+    });
+  }
+
   function showToast(message) {
     toastEl.textContent = message;
     toastEl.hidden = false;

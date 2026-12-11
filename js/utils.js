@@ -51,6 +51,32 @@
   }
 
   /**
+   * Menginisialisasi tema (terang/gelap) dari localStorage atau preferensi sistem.
+   * Menetapkan atribut data-theme pada elemen html.
+   */
+  function initTheme() {
+    var stored = localStorage.getItem('catalog-theme');
+    var htmlEl = document.documentElement;
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+
+    if (stored === 'dark' || (!stored && prefersDark)) {
+      htmlEl.setAttribute('data-theme', 'dark');
+    } else {
+      htmlEl.setAttribute('data-theme', 'light');
+    }
+  }
+
+  /**
+   * Memaksa tema tertentu dan menyimpan ke localStorage.
+   * @param {'light'|'dark'} theme
+   */
+  function setTheme(theme) {
+    var htmlEl = document.documentElement;
+    htmlEl.setAttribute('data-theme', theme);
+    localStorage.setItem('catalog-theme', theme);
+  }
+
+  /**
    * Mengambil nilai query parameter dari URL saat ini.
    * @param {string} name
    * @returns {string|null}
@@ -128,6 +154,10 @@
     sanitizeUrl: sanitizeUrl,
     getQueryParam: getQueryParam,
     renderEventMeta: renderEventMeta,
-    renderFooter: renderFooter
+    renderFooter: renderFooter,
+    initTheme: initTheme,
+    setTheme: setTheme
   };
+
+  initTheme();
 })(window);
