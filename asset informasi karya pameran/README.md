@@ -77,9 +77,9 @@ asset informasi karya pameran/
 | Folder | Karya | Penulis / tim | Dokumen | Gambar | Terdaftar di web? |
 | --- | --- | --- | --- | --- | --- |
 | `beach-rash-quiz-kart/` | Beach Rash Quiz Kart | Alamsyah Putra | 1 | 4 | Ya, `stan-01` |
-| `pixel-galaxy-war/` | Pixel Galaxy War | Ahmad Irsyad | 1 | 4 | Ya, `stan-02` |
+| `pixel-galaxy-war/` | Pixel Galaxy War | Ahmad Irsyad | 1 | 5 | Ya, `stan-02` |
 | `permainan-suit-gestur-tangan/` | Permainan Suit Jepang (gestur tangan) | Muhammad Wafiqul Huda | 2 | 1 | Ya, `stan-03` |
-| `e-lawhub/` | E-LAWHUB (dokumen hukum pemilu Bawaslu Kendal) | M. Andhika Tegar Firmansyah | 2 | 2 | Ya, `stan-04` |
+| `e-lawhub/` | E-LAWHUB (dokumen hukum pemilu Bawaslu Kendal) | M. Andhika Tegar Firmansyah | 2 | 8 | Ya, `stan-04` |
 | `kost-hunting/` | Kost Hunting (e-bisnis web pencari kos) | M. Wafiqul Huda, R. Wahyuning Utami, M. Fadlullah | 1 | 5 | Ya, `stan-05` |
 | `who-am-i-horror-quiz-game/` | WHO AM I? — Horror Quiz | Tim SiHitamGames studio | 0 | 6 | Ya, `stan-06` |
 | `CineExplora/` | CineExplora: Katalog Film & Pencarian Informasi | Moh Arif Kurnia Rahman | 1 | 3 | Ya, `stan-07` |
@@ -126,6 +126,7 @@ sumber kebenaran ada di berkas tersebut, bukan di README ini).
 | `gambar/screenshot-1.webp` | `pixel-galaxy war screenshot 1.jpg` | 1600×1000 | `assets/img/pixel-galaxy-war/1.webp` |
 | `gambar/screenshot-2.webp` | `pixel-galaxy war screenshot 2.jpg` | 1600×1000 | `assets/img/pixel-galaxy-war/2.webp` |
 | `gambar/screenshot-3.webp` | `pixel-galaxy war screenshot 3.jpg` | 1600×1000 | `assets/img/pixel-galaxy-war/3.webp` |
+| `gambar/posterinformasipixelgalaxywar.webp` | `poster informasi pixel galaxy war` | 1024×1536 | `assets/img/pixel-galaxy-war/poster-info.webp` |
 
 > Cover yang dipakai web (`assets/img/pixel-galaxy-war/cover.svg`) dibuat
 > terpisah dan tidak berasal dari dokumen sumber.
@@ -164,10 +165,16 @@ sumber kebenaran ada di berkas tersebut, bukan di README ini).
   - `dokumen/e-lawhub-sistem-pusat-integrasi-dokumen-hukum-pemilu.md` —
     penjelasan sistem.
 
-| Gambar arsip | Nama asli | Dimensi | Aset web |
-| --- | --- | --- | --- |
-| `gambar/poster.webp` | `IMG-20261210-WA0002.jpg` | 1200×1600 | `assets/img/e-lawhub/poster.webp` |
-| `gambar/poster-alternatif.webp` | `Elawsuitposter.webp` | 1080×1350 | `assets/img/e-lawhub/poster-alternatif.webp` |
+| Gambar arsip | Aset web |
+| --- | --- |
+| `gambar/poster.webp` | `assets/img/e-lawhub/poster.webp` |
+| `gambar/poster-alternatif.webp` | `assets/img/e-lawhub/poster-alternatif.webp` |
+| `gambar/hero.webp` | `assets/img/e-lawhub/hero.webp` |
+| `gambar/informasi.webp` | `assets/img/e-lawhub/informasi.webp` |
+| `gambar/kontak.webp` | `assets/img/e-lawhub/kontak.webp` |
+| `gambar/profil.webp` | `assets/img/e-lawhub/profil.webp` |
+| `gambar/survey.webp` | `assets/img/e-lawhub/survey.webp` |
+| `gambar/tahapan.webp` | `assets/img/e-lawhub/tahapan.webp` |
 
 ### 5. Kost Hunting
 
@@ -247,9 +254,9 @@ Status sinkronisasi aset:
 | Karya | Aset web | Keterangan |
 | --- | --- | --- |
 | Beach Rash Quiz Kart | `assets/img/beach-rash-quiz-kart/` | 4 gambar sudah disalin dan di-*rename* (`stan-01`) |
-| Pixel Galaxy War | `assets/img/pixel-galaxy-war/` | cover SVG + poster & 3 screenshot sudah disalin (`stan-02`) |
+| Pixel Galaxy War | `assets/img/pixel-galaxy-war/` | cover SVG + poster & 3 screenshot + 1 poster informasi sudah disalin (`stan-02`) |
 | Permainan Suit Gestur Tangan | `assets/img/permainan-suit-gestur-tangan/` | poster sudah disalin (`stan-03`) |
-| E-LAWHUB | `assets/img/e-lawhub/` | 2 poster sudah disalin (`stan-04`) |
+| E-LAWHUB | `assets/img/e-lawhub/` | 2 poster + 6 layar (hero, informasi, kontak, profil, survey, tahapan) sudah disalin (`stan-04`) |
 | Kost Hunting | `assets/img/kost-hunting/` | 2 poster & 3 screenshot sudah disalin (`stan-05`) |
 | WHO AM I? — Horror Quiz | `assets/img/who-am-i-horror-quiz-game/` | 5 screenshot + poster sudah disalin dan dikompresi (`stan-06`) |
 | CineExplora | `assets/img/cineexplora/` | poster & 2 screenshot sudah disalin dan dikompresi (`stan-07`) |

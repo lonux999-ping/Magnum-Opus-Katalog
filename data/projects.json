@@ -3,8 +3,8 @@
     "name": "Magnum Opus",
     "tagline": "UNFILTERED: Reality of Tech and Design",
     "organizer": "BEM Fakultas Komputer dan Desain, Universitas Selamat Sri (UNISS) Kendal",
-    "date": "2026-12-13",
-    "dateRange": "13 – 14 Desember 2026 (08.00 – 16.00 WIB)",
+    "date": "2026-12-19",
+    "dateRange": "19 – 20 Desember 2026 (08.00 – 16.00 WIB)",
     "location": "Ruang Pameran & Ruang Bioskop, FKD UNISS Kendal",
     "social": {
       "instagram": {
@@ -22,7 +22,7 @@
       "title": "Beach Rash Quiz Kart",
       "team": "Alamsyah Putra",
       "members": ["Alamsyah Putra"],
-      "category": "Game",
+      "category": "Game Edukasi",
       "tags": ["game", "edutainment", "kuis", "kart", "gamifikasi"],
       "summary": "Game balap kart berlatar pantai yang dipadukan dengan kuis interaktif sebagai media edutainment.",
       "description": [
@@ -49,7 +49,7 @@
       "title": "Pixel Galaxy War",
       "team": "Ahmad Irsyad",
       "members": ["Ahmad Irsyad"],
-      "category": "Game",
+      "category": "Game Arcade",
       "tags": ["game", "arcade", "pygame", "python", "2d"],
       "summary": "Game arcade tembak-menembak 2D bertema luar angkasa dengan kontrol mouse dan keyboard.",
       "description": [
@@ -62,7 +62,8 @@
       "images": [
         { "src": "assets/img/pixel-galaxy-war/1.webp", "alt": "Tampilan permainan Pixel Galaxy War" },
         { "src": "assets/img/pixel-galaxy-war/2.webp", "alt": "Pertempuran melawan pesawat musuh di luar angkasa" },
-        { "src": "assets/img/pixel-galaxy-war/3.webp", "alt": "Aksi tembak-menembak dan efek ledakan Pixel Galaxy War" }
+        { "src": "assets/img/pixel-galaxy-war/3.webp", "alt": "Aksi tembak-menembak dan efek ledakan Pixel Galaxy War" },
+        { "src": "assets/img/pixel-galaxy-war/poster-info.webp", "alt": "Poster informasi Pixel Galaxy War" }
       ]
     },
     {
@@ -102,7 +103,13 @@
       "cover": "assets/img/e-lawhub/poster-alternatif.webp",
       "poster": "assets/img/e-lawhub/poster.webp",
       "images": [
-        { "src": "assets/img/e-lawhub/poster-alternatif.webp", "alt": "Poster alternatif E-LAWHUB" }
+        { "src": "assets/img/e-lawhub/poster-alternatif.webp", "alt": "Poster alternatif E-LAWHUB" },
+        { "src": "assets/img/e-lawhub/hero.webp", "alt": "Tampilan beranda E-LAWHUB" },
+        { "src": "assets/img/e-lawhub/informasi.webp", "alt": "Halaman informasi dokumen hukum E-LAWHUB" },
+        { "src": "assets/img/e-lawhub/kontak.webp", "alt": "Halaman kontak E-LAWHUB" },
+        { "src": "assets/img/e-lawhub/profil.webp", "alt": "Halaman profil E-LAWHUB" },
+        { "src": "assets/img/e-lawhub/survey.webp", "alt": "Halaman survei layanan E-LAWHUB" },
+        { "src": "assets/img/e-lawhub/tahapan.webp", "alt": "Tahapan Pemilu dan Pemilihan E-LAWHUB" }
       ],
       "links": [
         { "label": "Akses Situs E-LAWHUB", "url": "https://e-lawhub.site.je" },
@@ -140,7 +147,7 @@
       "title": "WHO AM I? — Horror Quiz",
       "team": "Tim SiHitamGames studio",
       "members": [],
-      "category": "Game 3D",
+      "category": "Game 3D / Horor",
       "tags": ["game", "horror", "quiz", "3d", "three.js", "survival", "webgl"],
       "summary": "Game horor survival quiz 3D first-person berbasis browser. Temukan 10 kertas soal di dalam rumah tua, jawab semua dengan benar, dan buka pintu keluar sebelum hantu pocong menangkapmu.",
       "description": [
