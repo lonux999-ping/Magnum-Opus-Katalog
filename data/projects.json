@@ -38,6 +38,7 @@
         { "src": "assets/img/beach-rash-quiz-kart/3.webp", "alt": "Antarmuka dan skor permainan" }
       ],
       "links": [
+        { "label": "Mainkan Game Beach Rush Quiz Kart", "url": "https://lonux999-ping.github.io/Beach-Rush-Quiz-Kart/" },
         { "label": "Instagram", "url": "https://www.instagram.com/syahalam335/" },
         { "label": "Email", "url": "mailto:alamsyahp551@gmail.com" }
       ]
