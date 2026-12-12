@@ -1234,255 +1234,251 @@ main {
   color: var(--color-text-muted);
 }
 
-/* ---------- Company Profile Banner (Modern Dark/Light Mode) ---------- */
-.company-profile {
-  position: relative;
-  background: linear-gradient(135deg, var(--color-hero-start) 0%, var(--color-hero-end) 100%);
-  color: #ffffff;
-  padding: 56px 0 40px;
-  border-bottom: 1px solid rgba(255, 255, 255, 0.12);
-  margin-bottom: 48px;
-  overflow: hidden;
-}
-
-.company-profile::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background-image: radial-gradient(circle at 20% 30%, rgba(57, 132, 232, 0.15), transparent 40%),
-                    radial-gradient(circle at 80% 70%, rgba(236, 72, 153, 0.1), transparent 40%);
-  pointer-events: none;
-}
-
-[data-theme="light"] .company-profile {
-  background: linear-gradient(135deg, #f8fafc 0%, #e2e8f0 100%);
-  color: var(--color-text);
-  border-bottom-color: var(--color-border);
-}
-
-[data-theme="light"] .company-profile::before {
-  background-image: radial-gradient(circle at 20% 30%, rgba(57, 132, 232, 0.08), transparent 40%),
-                    radial-gradient(circle at 80% 70%, rgba(236, 72, 153, 0.06), transparent 40%);
-}
-
-[data-theme="light"] .profile-badge {
-  background-color: rgba(57, 132, 232, 0.12);
-  border-color: rgba(57, 132, 232, 0.35);
-  color: var(--color-primary);
-}
-
-[data-theme="light"] .profile-title,
-[data-theme="light"] .profile-desc,
-[data-theme="light"] .stat-number,
-[data-theme="light"] .stat-item,
-[data-theme="light"] .banner-title {
-  color: var(--color-text);
-}
-
-[data-theme="light"] .stat-item {
-  color: var(--color-text-secondary);
-}
-
-[data-theme="light"] .banner-item {
-  background-color: var(--color-surface);
-  border-color: var(--color-border);
-}
-
-[data-theme="light"] .banner-item img {
-  filter: grayscale(0%);
-}
-
-[data-theme="light"] .banner-title {
-  background: linear-gradient(transparent, rgba(0, 0, 0, 0.6));
-}
-
-.profile-container {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 0 var(--container-padding);
-  position: relative;
-  z-index: 1;
-}
-
-.profile-content {
-  max-width: 720px;
-  margin: 0 auto 36px;
-  text-align: center;
-}
-
-.profile-badge {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 7px 16px;
-  background-color: rgba(255, 255, 255, 0.12);
-  border: 1px solid rgba(255, 255, 255, 0.18);
-  border-radius: var(--radius-lg);
-  font-size: 0.72rem;
-  font-weight: 800;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  margin-bottom: 18px;
-  backdrop-filter: blur(8px);
-}
-
-.profile-title {
-  margin: 0 0 14px;
-  font-size: clamp(2rem, 5vw, 3rem);
-  font-weight: 800;
-  line-height: 1.15;
-  letter-spacing: -0.02em;
-}
-
-.profile-desc {
-  margin: 0 0 32px;
-  font-size: 1.05rem;
-  color: rgba(255, 255, 255, 0.92);
-  line-height: 1.7;
-}
-
-[data-theme="light"] .profile-desc {
-  color: var(--color-text);
-}
-
-.profile-stats {
-  display: flex;
-  justify-content: center;
-  gap: 32px;
-  flex-wrap: wrap;
-  margin-bottom: 0;
-}
-
-.stat-item {
-  display: flex;
-  align-items: center;
-  gap: 8px;
-  font-size: 0.9rem;
-  color: rgba(255, 255, 255, 0.85);
-}
-
-.stat-number {
-  font-size: 1.5rem;
-  font-weight: 800;
-  color: #ffffff;
-  font-variant-numeric: tabular-nums;
-}
-
-[data-theme="light"] .stat-number {
-  color: var(--color-primary);
-}
-
-[data-theme="light"] .stat-item {
-  color: var(--color-text-secondary);
-}
-
-.stat-divider {
-  color: rgba(255, 255, 255, 0.25);
-}
-
-.profile-banner {
-  background-color: rgba(255, 255, 255, 0.06);
-  border-radius: var(--radius-xl);
-  padding: 28px;
-  border: 1px solid rgba(255, 255, 255, 0.12);
-  backdrop-filter: blur(12px);
-}
-
-[data-theme="light"] .profile-banner {
-  background-color: var(--color-surface);
-  border-color: var(--color-border);
-}
-
-.banner-grid {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 18px;
-  justify-content: center;
-  align-items: flex-start;
-}
-
-.banner-item {
-  position: relative;
-  width: 150px;
-  height: 220px;
-  border-radius: var(--radius-lg);
-  overflow: hidden;
-  border: 1px solid rgba(255, 255, 255, 0.15);
-  background-color: rgba(0, 0, 0, 0.25);
+/* ---------- Feed Sosial Media (Instagram-like) ---------- */
+.ig-feed {
   display: flex;
   flex-direction: column;
-  text-decoration: none;
-  transition: all 0.3s cubic-bezier(0.25, 0.8, 0.25, 1);
+  gap: 24px;
 }
 
-.banner-item:hover {
-  transform: translateY(-8px) scale(1.02);
+.ig-post {
+  background-color: var(--color-card);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: box-shadow 0.2s ease, border-color 0.2s ease;
+}
+
+.ig-post:hover {
+  box-shadow: var(--shadow-md);
   border-color: var(--color-primary);
-  box-shadow: var(--shadow-lg);
 }
 
-.banner-item img {
+.ig-header {
+  display: flex;
+  align-items: center;
+  padding: 14px 16px;
+  gap: 12px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ig-avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  overflow: hidden;
+  background-color: var(--color-surface-alt);
+  flex-shrink: 0;
+}
+
+.ig-avatar img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.ig-user-info {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  flex: 1;
+}
+
+.ig-username {
+  font-weight: 700;
+  font-size: 0.9rem;
+  color: var(--color-text);
+}
+
+.ig-stan-badge {
+  font-size: 0.75rem;
+  color: var(--color-primary);
+  font-weight: 600;
+}
+
+.ig-more {
+  background: none;
+  border: none;
+  color: var(--color-text-muted);
+  font-size: 1.2rem;
+  cursor: pointer;
+  padding: 4px;
+}
+
+.ig-media-wrap {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  background-color: var(--color-surface-alt);
+  overflow: hidden;
+  cursor: pointer;
+}
+
+.ig-post-link {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.ig-image {
   width: 100%;
   height: 100%;
   object-fit: cover;
   display: block;
-  transition: transform 0.4s ease;
+  transition: transform 0.3s ease;
 }
 
-.banner-item:hover img {
-  transform: scale(1.05);
+.ig-post:hover .ig-image {
+  transform: scale(1.02);
 }
 
-.banner-title {
+.ig-overlay {
   position: absolute;
-  bottom: 0;
-  left: 0;
-  right: 0;
-  padding: 10px 8px;
-  font-size: 0.78rem;
-  font-weight: 800;
-  color: #ffffff;
-  background: linear-gradient(to top, rgba(0, 0, 0, 0.85), transparent);
-  text-align: center;
-  white-space: nowrap;
-  overflow: hidden;
-  text-overflow: ellipsis;
-  letter-spacing: 0.01em;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  opacity: 0;
+  transition: opacity 0.2s ease;
 }
 
-.profile-container {
-  max-width: var(--max-width);
-  margin: 0 auto;
-  padding: 0 var(--container-padding);
-  position: relative;
-  z-index: 1;
+.ig-media-wrap:hover .ig-overlay {
+  opacity: 1;
 }
 
-.badge-dot {
-  display: inline-block;
-  width: 6px;
-  height: 6px;
+.ig-overlay-btn {
+  width: 44px;
+  height: 44px;
   border-radius: 50%;
-  background-color: var(--color-primary);
-  margin-right: 8px;
-  box-shadow: 0 0 8px var(--color-primary);
+  border: none;
+  background: rgba(255, 255, 255, 0.9);
+  color: var(--color-text);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: transform 0.2s ease;
 }
 
-[data-theme="light"] .badge-dot {
-  box-shadow: 0 0 8px rgba(57, 132, 232, 0.4);
+.ig-overlay-btn:hover {
+  transform: scale(1.1);
+  background: #ffffff;
 }
 
-.profile-subtitle {
-  margin: 0 0 14px;
-  font-size: 1rem;
+.ig-overlay-btn svg {
+  width: 24px;
+  height: 24px;
+  fill: none;
+  stroke: var(--color-text);
+  stroke-width: 2;
+}
+
+.ig-actions {
+  display: flex;
+  gap: 16px;
+  padding: 12px 16px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.ig-action-btn {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  background: none;
+  border: none;
+  color: var(--color-text);
+  font-size: 0.85rem;
   font-weight: 600;
-  color: var(--color-accent);
-  text-transform: uppercase;
-  letter-spacing: 0.1em;
+  cursor: pointer;
+  padding: 6px;
+  transition: color 0.2s ease;
 }
 
-[data-theme="light"] .profile-subtitle {
+.ig-action-btn:hover {
   color: var(--color-accent);
+}
+
+.ig-action-btn.liked {
+  color: var(--color-danger);
+}
+
+.ig-action-btn svg {
+  width: 20px;
+  height: 20px;
+  fill: none;
+  stroke: var(--color-text);
+  stroke-width: 2;
+}
+
+.ig-heart.liked svg {
+  stroke: var(--color-danger);
+}
+
+.ig-caption-wrap {
+  padding: 12px 16px 16px;
+}
+
+.ig-caption-header {
+  display: flex;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.ig-caption-user {
+  font-weight: 800;
+  font-size: 0.9rem;
+  color: var(--color-text);
+}
+
+.ig-caption-text {
+  font-size: 0.9rem;
+  color: var(--color-text-secondary);
+  line-height: 1.5;
+}
+
+.ig-meta {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 8px;
+}
+
+.ig-meta-item {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.ig-meta-divider {
+  font-size: 0.8rem;
+  color: var(--color-text-muted);
+}
+
+/* Responsive adjustments for ig-feed */
+@media (max-width: 640px) {
+  .ig-media-wrap {
+    height: 320px;
+  }
+  .ig-actions {
+    gap: 12px;
+    padding: 10px 16px;
+  }
+  .ig-action-btn {
+    font-size: 0.8rem;
+    gap: 4px;
+  }
+}
+
+@media (max-width: 480px) {
+  .ig-media-wrap {
+    height: 280px;
+  }
 }
 
 /* ---------- Responsive & Motion Refinements ---------- */
@@ -1674,19 +1670,6 @@ main {
     padding: 16px;
   }
 
-  .company-profile {
-    padding: 32px 0 24px;
-  }
-
-  .company-profile .profile-content {
-    max-width: 100%;
-  }
-
-  .banner-item {
-    width: 110px;
-    height: 160px;
-  }
-
   .footer-inner {
     gap: 12px;
     padding: 0 12px;
@@ -1727,45 +1710,6 @@ main {
 
   .detail-footer-actions .btn {
     flex: 1 1 100%;
-  }
-
-  .company-profile {
-    padding: 32px 0 24px;
-  }
-
-  .profile-title {
-    font-size: 1.75rem;
-  }
-
-  .profile-subtitle {
-    font-size: 0.9rem;
-  }
-
-  .profile-desc {
-    font-size: 0.95rem;
-    margin-bottom: 24px;
-  }
-
-  .profile-stats {
-    gap: 20px;
-  }
-
-  .stat-number {
-    font-size: 1.25rem;
-  }
-
-  .profile-banner {
-    padding: 20px;
-  }
-
-  .banner-item {
-    width: 120px;
-    height: 180px;
-  }
-
-  .banner-title {
-    font-size: 0.72rem;
-    padding: 8px 6px;
   }
 }
 
