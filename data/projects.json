@@ -229,6 +229,71 @@
         { "label": "Mainkan WIRATAMA (Situs Resmi)", "url": "https://lonux999-ping.github.io/WIRATAMA-Jawara-Nusantara-3D-Martial-Arts-Action-Game/" },
         { "label": "Situs Tim SiHitamGames Studio", "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/" }
       ]
+    },
+    {
+      "id": "stan-09",
+      "booth": "09",
+      "zone": "Ruang Pameran",
+      "title": "LAST LIGHT: THE ROAD TO SHELTER — 3D Zombie Survival Game",
+      "team": "Tim SiHitamGames Studio",
+      "members": [],
+      "category": "Game 3D / Survival",
+      "tags": ["game", "survival", "zombie", "3d", "three.js", "webgl", "action"],
+      "summary": "Game survival zombie 3D gaya low-poly/voxel berbasis browser. Jelajahi kota Arunika yang telah jatuh karena wabah The Greyfall, cari perlengkapan, hadapi Hollow, dan mencapai Shelter Nusa di ujung utara.",
+      "description": [
+        "LAST LIGHT: THE ROAD TO SHELTER adalah game survival zombie 3D yang dibangun dengan Three.js + Vite + TypeScript. Pemain berperan sebagai penyintas yang terpisah dari kelompok evakuasi dan harus menyusuri kota, mencari perlengkapan, menghadapi Hollow, membantu atau menolak penyintas lain, dan mencapai Shelter Nusa.",
+        "Sistem survival mencakup health, hunger, thirst, stamina, fatigue, infection, bleeding, dan stress. AI Hollow menggunakan state machine dengan pathfinding A*. Terdapat crafting, inventory berbasis grid, save/load 3 slot, dan cerita 5 chapter dengan akhir Act I di Shelter Nusa."
+      ],
+      "cover": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/last_light_poster_v2.webp",
+      "poster": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/last_light_poster_v2.webp",
+      "images": [
+        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/last_light_poster_v2.webp", "alt": "Poster LAST LIGHT The Road to Shelter" },
+        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/01_last_light_23-42-20.webp", "alt": "Gameplay LAST LIGHT scene 1" },
+        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/02_last_light_23-43-34.webp", "alt": "Gameplay LAST LIGHT scene 2" },
+        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/03_last_light_23-43-43.webp", "alt": "Gameplay LAST LIGHT scene 3" },
+        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/04_last_light_23-44-19.webp", "alt": "Gameplay LAST LIGHT scene 4" },
+        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/05_last_light_23-44-37.webp", "alt": "Gameplay LAST LIGHT scene 5" },
+        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/06_last_light_23-44-47.webp", "alt": "Gameplay LAST LIGHT scene 6" },
+        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/07_last_light_23-45-05.webp", "alt": "Gameplay LAST LIGHT scene 7" },
+        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/08_last_light_23-45-50.webp", "alt": "Gameplay LAST LIGHT scene 8" },
+        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/09_last_light_23-48-04.webp", "alt": "Gameplay LAST LIGHT scene 9" }
+      ],
+      "links": [
+        { "label": "Mainkan LAST LIGHT (Situs Resmi)", "url": "https://lonux999-ping.github.io/LAST-LIGHT-THE-ROAD-TO-SHELTER/" },
+        { "label": "Situs Tim SiHitamGames Studio", "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/" }
+      ]
+    },
+    {
+      "id": "stan-10",
+      "booth": "10",
+      "zone": "Ruang Pameran",
+      "title": "VOXEL PITCH FC — 3D Web Football Game",
+      "team": "Tim SiHitamGames Studio",
+      "members": [],
+      "category": "Game 3D / Olahraga",
+      "tags": ["game", "sepak-bola", "3d", "three.js", "webgl", "olahraga", "voxel"],
+      "summary": "Game sepak bola 3D berbasis web dengan gaya voxel/blocky dan kamera pertandingan horizontal broadcast. Tersedia manajemen skuad, koleksi pemain, misi, dan Scout Crate (gacha).",
+      "description": [
+        "VOXEL PITCH FC adalah game sepak bola 3D 7v7 yang dibangun dengan Three.js, HTML5, CSS3, dan JavaScript ES Modules. Game memadukan visual karakter stylized voxel dengan kamera pertandingan horizontal ala PES/eFootball dan EA Sports FC.",
+        "Terdapat fisika bola realistis (efek Magnus/curl), kolisi tiang & mistar, set-piece lengkap (kickoff, throw-in, goal kick, corner kick, free kick), 4 sudut kamera, stadion 3D dengan lebih dari 1.200 penonton voxel, dan sistem manajemen skuad serta gacha Scout Crate. Semua berjalan 100% di sisi klien tanpa backend."
+      ],
+      "cover": "assets/img/VOXEL_PITCH_FC/voxel_pitch_fc_poster.webp",
+      "poster": "assets/img/VOXEL_PITCH_FC/voxel_pitch_fc_poster.webp",
+      "images": [
+        { "src": "assets/img/VOXEL_PITCH_FC/voxel_pitch_fc_poster.webp", "alt": "Poster VOXEL PITCH FC" },
+        { "src": "assets/img/VOXEL_PITCH_FC/01_voxel_pitch_menu.webp", "alt": "Tampilan menu VOXEL PITCH FC" },
+        { "src": "assets/img/VOXEL_PITCH_FC/02_voxel_pitch_player_cards.webp", "alt": "Kartu pemain VOXEL PITCH FC" },
+        { "src": "assets/img/VOXEL_PITCH_FC/03_voxel_pitch_player_inspect.webp", "alt": "Inspeksi pemain VOXEL PITCH FC" },
+        { "src": "assets/img/VOXEL_PITCH_FC/04_voxel_pitch_squad_tactics.webp", "alt": "Taktis skuad VOXEL PITCH FC" },
+        { "src": "assets/img/VOXEL_PITCH_FC/05_voxel_pitch_gameplay_1.webp", "alt": "Gameplay VOXEL PITCH FC 1" },
+        { "src": "assets/img/VOXEL_PITCH_FC/06_voxel_pitch_gameplay_2.webp", "alt": "Gameplay VOXEL PITCH FC 2" },
+        { "src": "assets/img/VOXEL_PITCH_FC/07_voxel_pitch_gameplay_3.webp", "alt": "Gameplay VOXEL PITCH FC 3" },
+        { "src": "assets/img/VOXEL_PITCH_FC/08_voxel_pitch_halftime.webp", "alt": "Halftime VOXEL PITCH FC" }
+      ],
+      "links": [
+        { "label": "Mainkan VOXEL PITCH FC (Situs Resmi)", "url": "https://lonux999-ping.github.io/VOXEL-PITCH-FC---3D-Web-Football-Game/" },
+        { "label": "Situs Tim SiHitamGames Studio", "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/" }
+      ]
     }
   ]
 }

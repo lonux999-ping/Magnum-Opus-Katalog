@@ -1,7 +1,7 @@
 # Aset Informasi Karya Pameran
 
 Arsip sumber karya Pameran **Magnum Opus** (FKD UNISS Kendal): dokumen Markdown,
-poster, dan tangkapan layar dari delapan karya mahasiswa, ditambah logo acara.
+poster, dan tangkapan layar dari sepuluh karya mahasiswa, ditambah logo acara.
 
 README ini adalah **peta folder** untuk manusia maupun AI lain. Jika isi folder
 berubah, perbarui README ini pada bagian yang terkait.
@@ -67,6 +67,32 @@ asset informasi karya pameran/
 │   ├── Screenshot8.webp
 │   ├── Screenshot9.webp
 │   └── Screenshotmenu.webp
+├── LAST_LIGHT_THE_ROAD_TO_SHELTER/
+│   ├── README.md
+│   ├── last_light_poster.png
+│   ├── last_light_poster_v2.png
+│   ├── last_light_poster_v2.webp
+│   ├── 01_last_light_23-42-20.webp
+│   ├── 02_last_light_23-43-34.webp
+│   ├── 03_last_light_23-43-43.webp
+│   ├── 04_last_light_23-44-19.webp
+│   ├── 05_last_light_23-44-37.webp
+│   ├── 06_last_light_23-44-47.webp
+│   ├── 07_last_light_23-45-05.webp
+│   ├── 08_last_light_23-45-50.webp
+│   └── 09_last_light_23-48-04.webp
+├── VOXEL_PITCH_FC/
+│   ├── readme_panduan_proyek_voxel_pitch_fc.md
+│   ├── voxel_pitch_fc_poster.png
+│   ├── voxel_pitch_fc_poster.webp
+│   ├── 01_voxel_pitch_menu.webp
+│   ├── 02_voxel_pitch_player_cards.webp
+│   ├── 03_voxel_pitch_player_inspect.webp
+│   ├── 04_voxel_pitch_squad_tactics.webp
+│   ├── 05_voxel_pitch_gameplay_1.webp
+│   ├── 06_voxel_pitch_gameplay_2.webp
+│   ├── 07_voxel_pitch_gameplay_3.webp
+│   └── 08_voxel_pitch_halftime.webp
 ```
 
 ---
@@ -98,6 +124,8 @@ asset informasi karya pameran/
 | `who-am-i-horror-quiz-game/` | WHO AM I? — Horror Quiz | Tim SiHitamGames studio | 0 | 6 | Ya, `stan-06` |
 | `CineExplora/` | CineExplora: Katalog Film & Pencarian Informasi | Moh Arif Kurnia Rahman | 1 | 3 | Ya, `stan-07` |
 | `Wiratama-Jawara Nusantara/` | WIRATAMA: Jawara Nusantara — 3D Martial Arts Action Game | Tim SiHitamGames Studio | 1 | 11 | Ya, `stan-08` |
+| `LAST_LIGHT_THE_ROAD_TO_SHELTER/` | LAST LIGHT: THE ROAD TO SHELTER — 3D Zombie Survival Game | Tim SiHitamGames Studio | 1 | 10 | Ya, `stan-09` |
+| `VOXEL_PITCH_FC/` | VOXEL PITCH FC — 3D Web Football Game | Tim SiHitamGames Studio | 1 | 9 | Ya, `stan-10` |
 
 “Terdaftar di web” berarti karya sudah punya entri di `data/projects.json`
 sumber kebenaran ada di berkas tersebut, bukan di README ini).
@@ -266,6 +294,49 @@ Link situs: `https://uas-pem-web-eight.vercel.app/` · Repositori: `https://gith
 Link game: `https://lonux999-ping.github.io/WIRATAMA-Jawara-Nusantara-3D-Martial-Arts-Action-Game/`
 Link studio: `https://lonux999-ping.github.io/SiHitamGames-Studio/`
 
+### 9. LAST LIGHT: THE ROAD TO SHELTER — 3D Zombie Survival Game
+
+- **Folder:** `LAST_LIGHT_THE_ROAD_TO_SHELTER/`
+- **Tim:** Tim SiHitamGames Studio
+- **Ringkasan:** Game survival zombie 3D gaya low-poly/voxel berbasis browser (Three.js + Vite + TypeScript). Jelajahi kota Arunika, cari perlengkapan, hadapi Hollow, dan mencapai Shelter Nusa.
+
+| Gambar arsip | Aset web |
+| --- | --- |
+| `last_light_poster_v2.webp` | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/last_light_poster_v2.webp` |
+| `01_last_light_23-42-20.webp` | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/01_last_light_23-42-20.webp` |
+| `02_last_light_23-43-34.webp` | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/02_last_light_23-43-34.webp` |
+| `03_last_light_23-43-43.webp` | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/03_last_light_23-43-43.webp` |
+| `04_last_light_23-44-19.webp` | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/04_last_light_23-44-19.webp` |
+| `05_last_light_23-44-37.webp` | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/05_last_light_23-44-37.webp` |
+| `06_last_light_23-44-47.webp` | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/06_last_light_23-44-47.webp` |
+| `07_last_light_23-45-05.webp` | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/07_last_light_23-45-05.webp` |
+| `08_last_light_23-45-50.webp` | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/08_last_light_23-45-50.webp` |
+| `09_last_light_23-48-04.webp` | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/09_last_light_23-48-04.webp` |
+
+Link game: `https://lonux999-ping.github.io/LAST-LIGHT-THE-ROAD-TO-SHELTER/`
+Link studio: `https://lonux999-ping.github.io/SiHitamGames-Studio/`
+
+### 10. VOXEL PITCH FC — 3D Web Football Game
+
+- **Folder:** `VOXEL_PITCH_FC/`
+- **Tim:** Tim SiHitamGames Studio
+- **Ringkasan:** Game sepak bola 3D 7v7 berbasis browser dengan gaya voxel/blocky dan kamera pertandingan horizontal broadcast. Tersedia manajemen skuad, koleksi pemain, misi, dan Scout Crate (gacha).
+
+| Gambar arsip | Aset web |
+| --- | --- |
+| `voxel_pitch_fc_poster.webp` | `assets/img/VOXEL_PITCH_FC/voxel_pitch_fc_poster.webp` |
+| `01_voxel_pitch_menu.webp` | `assets/img/VOXEL_PITCH_FC/01_voxel_pitch_menu.webp` |
+| `02_voxel_pitch_player_cards.webp` | `assets/img/VOXEL_PITCH_FC/02_voxel_pitch_player_cards.webp` |
+| `03_voxel_pitch_player_inspect.webp` | `assets/img/VOXEL_PITCH_FC/03_voxel_pitch_player_inspect.webp` |
+| `04_voxel_pitch_squad_tactics.webp` | `assets/img/VOXEL_PITCH_FC/04_voxel_pitch_squad_tactics.webp` |
+| `05_voxel_pitch_gameplay_1.webp` | `assets/img/VOXEL_PITCH_FC/05_voxel_pitch_gameplay_1.webp` |
+| `06_voxel_pitch_gameplay_2.webp` | `assets/img/VOXEL_PITCH_FC/06_voxel_pitch_gameplay_2.webp` |
+| `07_voxel_pitch_gameplay_3.webp` | `assets/img/VOXEL_PITCH_FC/07_voxel_pitch_gameplay_3.webp` |
+| `08_voxel_pitch_halftime.webp` | `assets/img/VOXEL_PITCH_FC/08_voxel_pitch_halftime.webp` |
+
+Link game: `https://lonux999-ping.github.io/VOXEL-PITCH-FC---3D-Web-Football-Game/`
+Link studio: `https://lonux999-ping.github.io/SiHitamGames-Studio/`
+
 ---
 
 ## Logo acara
@@ -299,6 +370,8 @@ Status sinkronisasi aset:
 | WHO AM I? — Horror Quiz | `assets/img/who-am-i-horror-quiz-game/` | 5 screenshot + poster sudah disalin dan dikompresi (`stan-06`) |
 | CineExplora | `assets/img/cineexplora/` | poster & 2 screenshot sudah disalin dan dikompresi (`stan-07`) |
 | WIRATAMA: Jawara Nusantara | `assets/img/wiratama-jawara-nusantara/` | poster + 10 screenshot sudah disalin (`stan-08`) |
+| LAST LIGHT: THE ROAD TO SHELTER | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/` | poster + 9 screenshot sudah disalin (`stan-09`) |
+| VOXEL PITCH FC | `assets/img/VOXEL_PITCH_FC/` | poster + 8 screenshot sudah disalin (`stan-10`) |
 
 ---
 
