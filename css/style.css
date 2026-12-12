@@ -1271,6 +1271,11 @@ main {
   overflow: hidden;
   background-color: var(--color-surface-alt);
   flex-shrink: 0;
+  display: block;
+}
+
+.ig-avatar:hover {
+  opacity: 0.85;
 }
 
 .ig-avatar img {
@@ -1290,6 +1295,11 @@ main {
   font-weight: 700;
   font-size: 0.9rem;
   color: var(--color-text);
+  text-decoration: none;
+}
+
+.ig-username:hover {
+  color: var(--color-primary);
 }
 
 .ig-stan-badge {
@@ -1396,6 +1406,11 @@ main {
   cursor: pointer;
   padding: 6px;
   transition: color 0.2s ease;
+  text-decoration: none;
+}
+
+.ig-action-btn:hover {
+  text-decoration: none;
 }
 
 .ig-action-btn:hover {

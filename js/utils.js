@@ -50,6 +50,36 @@
     return trimmed;
   }
 
+  // ---------- Favorit (LocalStorage) ----------
+  var FAVORITES_KEY = 'catalog-favorites';
+
+  function getFavorites() {
+    try {
+      var raw = localStorage.getItem(FAVORITES_KEY);
+      if (!raw) return [];
+      var arr = JSON.parse(raw);
+      return Array.isArray(arr) ? arr : [];
+    } catch (err) {
+      return [];
+    }
+  }
+
+  function isFavorite(projectId) {
+    return getFavorites().indexOf(projectId) !== -1;
+  }
+
+  function toggleFavorite(projectId) {
+    var favs = getFavorites();
+    var idx = favs.indexOf(projectId);
+    if (idx !== -1) {
+      favs.splice(idx, 1);
+    } else {
+      favs.push(projectId);
+    }
+    localStorage.setItem(FAVORITES_KEY, JSON.stringify(favs));
+    return favs.indexOf(projectId) !== -1;
+  }
+
   /**
    * Menginisialisasi tema (terang/gelap) dari localStorage atau preferensi sistem.
    * Menetapkan atribut data-theme pada elemen html.
@@ -156,7 +186,10 @@
     renderEventMeta: renderEventMeta,
     renderFooter: renderFooter,
     initTheme: initTheme,
-    setTheme: setTheme
+    setTheme: setTheme,
+    getFavorites: getFavorites,
+    isFavorite: isFavorite,
+    toggleFavorite: toggleFavorite
   };
 
   initTheme();

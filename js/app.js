@@ -115,14 +115,13 @@
     return (
       '<article class="ig-post" data-id="' + utils.escapeHTML(item.id) + '">' +
         '<div class="ig-header">' +
-          '<div class="ig-avatar">' +
-            '<img src="./assets/logo/magnum-opus.webp" alt="avatar" loading="lazy" decoding="async">' +
-          '</div>' +
+          '<a class="ig-avatar" href="' + href + '" aria-label="Buka karya ' + utils.escapeHTML(item.title) + '">' +
+            '<img src="./assets/logo/magnum-opus.webp" alt="Logo Magnum Opus" loading="lazy" decoding="async">' +
+          '</a>' +
           '<div class="ig-user-info">' +
-            '<div class="ig-username">' + utils.escapeHTML(item.team) + '</div>' +
+            '<a class="ig-username" href="' + href + '">' + utils.escapeHTML(item.team) + '</a>' +
             '<div class="ig-stan-badge">' + stanBadge + '</div>' +
           '</div>' +
-          '<button class="ig-more" aria-label="Opsi lainnya">•••</button>' +
         '</div>' +
         '<div class="ig-media-wrap">' +
           '<a class="ig-post-link" href="' + href + '">' +
@@ -130,30 +129,26 @@
             ' alt="' + utils.escapeHTML(item.title) + '" class="ig-image" loading="lazy" decoding="async">' +
           '</a>' +
           '<div class="ig-overlay">' +
-            '<button class="ig-overlay-btn ig-btn-heart" aria-label="Suka">' +
+            '<button type="button" class="ig-overlay-btn ig-heart ' + (isFav ? 'liked' : '') + '" data-id="' + utils.escapeHTML(item.id) + '" aria-label="' + (isFav ? 'Batal suka' : 'Suka') + '">' +
               '<svg class="heart-svg" viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41 0.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg>' +
             '</button>' +
-            '<button class="ig-overlay-btn ig-btn-share" aria-label="Bagikan">' +
-              '<svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.71s-.04-.47-.09-.7l7.05-4.11c0.54-.5 1.25-.81 2.04-.81 1.66 0 3 1.34 3 3s-1.34 3-3 3c-.78 0-1.53-.31-2.04-.81L13.54 8.8c-.05-.03-.11-.05-.17-.07l-2.31-.78c-.72-.37-1.58-.37-2.31 0l-2.31.78c-.06.02-.12.04-.17.07L7.11 8.4c-.51.3-.82.81-.82 1.41 0 1.24 1.05 2.27 2.34 2.57c-.23.16-.45.36-.64.61l-2.13 1.41c-.54.35-.84.87-.84 1.47 0 1.61 1.31 2.92 2.92 2.92 1.13 0 2.1-.62 2.59-1.49l2.74 1.6c.54.32 1.25.51 2.04.51 1.66 0 3-1.34 3-3s-1.34-3-3-3c-1.11 0-2.06-.7-2.59-1.49l2.74-1.6c.49-.29.99-.78 1.47-1.31 0.49 0.29 1.02 0.57 1.58 0.74 0.76 0.23 1.54 0.23 2.3 0 1.31-0.47 2.08-1.36 2.08-2.38 0-1.1-0.62-2.06-1.58-2.58l2.72-1.58c0.77-0.45 1.25-1.19 1.25-2.05 0-1.61-1.31-2.92-2.92-2.92-1.61 0-2.92 1.31-2.92 2.92 0 1.61 1.31 2.92 2.92 2.92"/></svg>' +
+            '<button type="button" class="ig-overlay-btn ig-share-post" data-id="' + utils.escapeHTML(item.id) + '" data-title="' + utils.escapeHTML(item.title) + '" aria-label="Bagikan">' +
+              '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.5" x2="15.4" y2="6.5"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/></svg>' +
             '</button>' +
           '</div>' +
         '</div>' +
         '<div class="ig-actions">' +
-          '<button class="ig-action-btn ig-heart ' + (isFav ? 'liked' : '') + '" data-id="' + utils.escapeHTML(item.id) + '" aria-label="' + (isFav ? 'Batal suka' : 'Suka') + '">' +
+          '<button type="button" class="ig-action-btn ig-heart ' + (isFav ? 'liked' : '') + '" data-id="' + utils.escapeHTML(item.id) + '" aria-label="' + (isFav ? 'Batal suka' : 'Suka') + '">' +
             '<span class="heart-symbol">' + heartSymbol + '</span>' +
-            '<span class="heart-text">Suka</span>' +
+            '<span class="heart-text">' + (isFav ? 'Disukai' : 'Suka') + '</span>' +
           '</button>' +
-          '<button class="ig-action-btn ig-comment" aria-label="Komentar">' +
-            '<svg viewBox="0 0 24 24"><path d="M22 6c0-1.1-.9-2-2-2H4c-1.1 0-2 .9-2 2v12c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6zm-2 0l-4 4-4-4V2h16v4z"/></svg>' +
-            'Komentar' +
-          '</button>' +
-          '<button class="ig-action-btn ig-share-post" aria-label="Bagikan">' +
-            '<svg viewBox="0 0 24 24"><path d="M18 16.08c-.76 0-1.44.3-1.96.77L8.91 12.7c.05-.23.09-.46.09-.71s-.04-.47-.09-.7l7.05-4.11c0.54-.5 1.25-.81 2.04-.81 1.66 0 3 1.34 3 3s-1.34 3-3 3c-.78 0-1.53-.31-2.04-.81L13.54 8.8c-.05-.03-.11-.05-.17-.07l-2.31-.78c-.72-.37-1.58-.37-2.31 0l-2.31.78c-.06.02-.12.04-.17.07L7.11 8.4c-.51.3-.82.81-.82 1.41 0 1.24 1.05 2.27 2.34 2.57c-.23.16-.45.36-.64.61l-2.13 1.41c-.54.35-.84.87-.84 1.47 0 1.61 1.31 2.92 2.92 2.92 1.13 0 2.1-.62 2.59-1.49l2.74 1.6c.54.32 1.25.51 2.04.51 1.66 0 3-1.34 3-3s-1.34-3-3-3c-1.11 0-2.06-.7-2.59-1.49l2.74-1.6c.49-.29.99-.78 1.47-1.31 0.49 0.29 1.02 0.57 1.58 0.74 0.76 0.23 1.54 0.23 2.3 0 1.31-0.47 2.08-1.36 2.08-2.38 0-1.1-0.62-2.06-1.58-2.58l2.72-1.58c0.77-0.45 1.25-1.19 1.25-2.05 0-1.61-1.31-2.92-2.92-2.92-1.61 0-2.92 1.31-2.92 2.92 0 1.61 1.31 2.92 2.92 2.92"/></svg>' +
+          '<a class="ig-action-btn ig-comment" href="' + href + '" aria-label="Lihat detail karya">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>' +
+            'Detail' +
+          '</a>' +
+          '<button type="button" class="ig-action-btn ig-share-post" data-id="' + utils.escapeHTML(item.id) + '" data-title="' + utils.escapeHTML(item.title) + '" aria-label="Bagikan">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.5" x2="15.4" y2="6.5"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/></svg>' +
             'Bagikan' +
-          '</button>' +
-          '<button class="ig-action-btn ig-save" aria-label="Simpan">' +
-            '<svg viewBox="0 0 24 24"><path d="M17 3H5c-1.1 0-2 .9-2 2v14l4-4h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-1 15H6v-6h10v6z"/></svg>' +
-            'Simpan' +
           '</button>' +
         '</div>' +
         '<div class="ig-caption-wrap">' +
@@ -189,29 +184,63 @@
 
     emptyStateEl.hidden = true;
     gridEl.innerHTML = filtered.map(createCardHTML).join('');
+  }
 
-    // Kaitkan event like pada setiap postingan
-    filtered.forEach(function (proj) {
-      var btn = gridEl.querySelector('.ig-heart[data-id="' + utils.escapeHTML(proj.id) + '"]');
-      if (btn) {
-        btn.addEventListener('click', function (e) {
-          e.preventDefault();
-          e.stopPropagation();
-          var isFav = utils.toggleFavorite(proj.id);
-          var heartEl = btn.querySelector('.heart-symbol');
-          var heartText = btn.querySelector('.heart-text');
-          if (isFav) {
-            btn.classList.add('liked');
-            heartEl.textContent = '❤️';
-            heartText.textContent = 'Disukai';
-          } else {
-            btn.classList.remove('liked');
-            heartEl.textContent = '🤍';
-            heartText.textContent = 'Suka';
-          }
-        });
-      }
+  /**
+   * Memperbarui tampilan semua tombol like milik satu postingan.
+   * @param {string} projectId
+   * @param {boolean} isFav
+   */
+  function updateLikeUI(projectId, isFav) {
+    var sel = '[data-id="' + utils.escapeHTML(projectId) + '"]';
+    var post = gridEl.querySelector('.ig-post' + sel);
+    if (!post) return;
+    post.querySelectorAll('.ig-heart').forEach(function (btn) {
+      btn.classList.toggle('liked', isFav);
+      btn.setAttribute('aria-label', isFav ? 'Batal suka' : 'Suka');
     });
+    var heartEl = post.querySelector('.heart-symbol');
+    var heartText = post.querySelector('.heart-text');
+    if (heartEl) heartEl.textContent = isFav ? '❤️' : '🤍';
+    if (heartText) heartText.textContent = isFav ? 'Disukai' : 'Suka';
+  }
+
+  /**
+   * Membagikan tautan karya (Web Share API, lalu clipboard).
+   * @param {string} projectId
+   * @param {string} title
+   * @param {HTMLElement} btn
+   */
+  async function shareProject(projectId, title, btn) {
+    var url = window.location.origin + window.location.pathname.replace(/[^/]*$/, '') + 'stan.html?id=' + encodeURIComponent(projectId);
+    var original = btn ? btn.textContent : '';
+    try {
+      if (navigator.share) {
+        await navigator.share({ title: title || 'Karya Magnum Opus', url: url });
+        return;
+      }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        await navigator.clipboard.writeText(url);
+      } else if (typeof document.execCommand === 'function') {
+        var temp = document.createElement('textarea');
+        temp.value = url;
+        temp.setAttribute('readonly', '');
+        temp.style.position = 'absolute';
+        temp.style.left = '-9999px';
+        document.body.appendChild(temp);
+        temp.select();
+        document.execCommand('copy');
+        document.body.removeChild(temp);
+      } else {
+        throw new Error('Browser tidak mendukung berbagi atau clipboard.');
+      }
+      if (btn) {
+        btn.textContent = 'Tersalin!';
+        setTimeout(function () { btn.textContent = original; }, 1600);
+      }
+    } catch (err) {
+      if (err && err.name !== 'AbortError') console.warn('Gagal membagikan', err);
+    }
   }
 
   function bindEvents() {
@@ -245,6 +274,25 @@
       renderCategoryChips(allProjects);
       renderGrid();
       searchInputEl.focus();
+    });
+
+    // Event delegation untuk tombol pada feed karya
+    gridEl.addEventListener('click', function (e) {
+      var likeBtn = e.target.closest('.ig-heart');
+      if (likeBtn) {
+        e.preventDefault();
+        var likeId = likeBtn.getAttribute('data-id');
+        if (!likeId) return;
+        var isFav = utils.toggleFavorite(likeId);
+        updateLikeUI(likeId, isFav);
+        return;
+      }
+
+      var shareBtn = e.target.closest('.ig-share-post');
+      if (shareBtn) {
+        e.preventDefault();
+        shareProject(shareBtn.getAttribute('data-id'), shareBtn.getAttribute('data-title'), shareBtn);
+      }
     });
   }
 
