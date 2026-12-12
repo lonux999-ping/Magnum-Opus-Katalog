@@ -29,6 +29,12 @@
   var statCategoriesEl = document.getElementById('stat-categories');
   var statBoothsEl = document.getElementById('stat-booths');
 
+  // Company profile elements from proposal
+  var profileBadgeEl = document.querySelector('.profile-badge');
+  var profileTitleEl = document.getElementById('company-heading');
+  var profileSubtitleEl = document.getElementById('company-subtitle');
+  var profileDescEl = document.querySelector('.profile-desc');
+
   /**
    * Memperbarui judul halaman dan header sesuai data event.
    * @param {Object} event
@@ -203,6 +209,143 @@
   }
 
   /**
+   * Mengambil dan mengurai berkas proposal Markdown.
+   * Mengembalikan objek informasi pameran yang relevan untuk web.
+   * @returns {Promise<Object|null>}
+   */
+  async function loadProposalInfo() {
+    try {
+      var response = await fetch('./proposal_kegiatan_pameran_magnum_opus.md', {
+        cache: 'default'
+      });
+      if (!response.ok) {
+        console.warn('Proposal file tidak tersedia, menggunakan default.');
+        return null;
+      }
+      var text = await response.text();
+      return parseProposalMarkdown(text);
+    } catch (err) {
+      console.warn('Gagal membaca proposal:', err);
+      return null;
+    }
+  }
+
+  /**
+   * Mengurai isi Markdown proposal dan mengekstrak informasi pameran.
+   * Hanya mengambil informasi publik (nama, tema, penyelenggara, waktu, lokasi,
+   * deskripsi, bentuk kegiatan, audiens target). Tidak mengambil budget atau
+   * detail sensitif lainnya.
+   * @param {string} markdown
+   * @returns {Object}
+   */
+  function parseProposalMarkdown(markdown) {
+    var info = {
+      eventName: 'Magnum Opus',
+      eventTagline: 'UNFILTERED: Reality of Tech and Design',
+      organizer: 'BEM Fakultas Komputer dan Desain, Universitas Selamat Sri (UNISS) Kendal',
+      date: '13 – 14 Desember 2026',
+      location: 'Ruang Pameran & Ruang Bioskop, FKD UNISS Kendal',
+      description: '',
+      activities: '',
+      audience: ''
+    };
+
+    // Ekstrak nama kegiatan
+    var namaMatch = markdown.match(/\*\*Nama Kegiatan:\*\*\s*(.+)/);
+    if (namaMatch) info.eventName = namaMatch[1].trim();
+
+    // Ekstrak tema
+    var temaMatch = markdown.match(/\*\*Tema:\*\*\s*"?([^"]+)"?/);
+    if (temaMatch) info.eventTagline = temaMatch[1].trim();
+
+    // Ekstrak penyelenggara
+    var penyelenggaraMatch = markdown.match(/\*\*Penyelenggara:\*\*\s*(.+)/);
+    if (penyelenggaraMatch) info.organizer = penyelenggaraMatch[1].trim();
+
+    // Ekstrak waktu
+    var waktuMatch = markdown.match(/\*\*Waktu & Durasi:\*\*\s*(.+)/);
+    if (waktuMatch) info.date = waktuMatch[1].trim();
+
+    // Ekstrak lokasi
+    var lokasiMatch = markdown.match(/\*\*Lokasi:\*\*\s*(.+)/);
+    if (lokasiMatch) info.location = lokasiMatch[1].trim();
+
+    // Ekstrak latar belakang (paragraf pertama setelah LATAR BELAKANG)
+    var latarMatch = markdown.match(/## I\. LATAR BELAKANG\n\n(.+?)(?=\n\n---|\n\n##)/s);
+    if (latarMatch) {
+      var latarText = latarMatch[1].trim();
+      // Ambil kalimat pertama atau dua kalimat pertama
+      var sentences = latarText.split(/(?<=[.!?])\s+/);
+      info.description = sentences.slice(0, 2).join(' ').trim();
+    }
+
+    // Ekstrak bentuk kegiatan
+    var bentukSection = markdown.match(/## VI\. BENTUK KEGIATAN\n\n(.+?)(?=\n\n---|\n\n##)/s);
+    if (bentukSection) {
+      var bentukText = bentukSection[1].trim();
+      var items = bentukText.match(/\d+\.\*\*(.+?)\*\*/g);
+      if (items) {
+        info.activities = items.map(function (i) {
+          return i.replace(/^\d+\.\*\*/, '').replace(/\*\*$/, '').trim();
+        }).join(', ');
+      }
+    }
+
+    // Ekstrak audiens target
+    var audiensMatch = markdown.match(/## IV\. SASARAN AUDIENS\n\n(.+?)(?=\n\n---|\n\n##)/s);
+    if (audiensMatch) {
+      var audiensText = audiensMatch[1].trim();
+      var targetMatch = audiensText.match(/\*\*Target Utama:\*\*\s*(.+)/);
+      if (targetMatch) info.audience = targetMatch[1].trim();
+    }
+
+    return info;
+  }
+
+  /**
+   * Mengisi elemen profil perusahaan dari data proposal.
+   * @param {Object} info
+   */
+  function renderCompanyProfile(info) {
+    if (!info) return;
+
+    if (profileBadgeEl) {
+      profileBadgeEl.innerHTML =
+        '<span class="badge-dot" aria-hidden="true"></span>' +
+        utils.escapeHTML(info.organizer);
+    }
+
+    if (profileTitleEl) {
+      profileTitleEl.textContent = info.eventName;
+    }
+
+    if (profileSubtitleEl) {
+      profileSubtitleEl.textContent = '"' + info.eventTagline + '"';
+    }
+
+    if (profileDescEl) {
+      var desc = info.description || info.organizer;
+      if (info.activities) {
+        desc += ' Kegiatan mencakup ' + info.activities + '.';
+      }
+      profileDescEl.textContent = desc;
+    }
+
+    // Update event meta bar with date and location
+    var metaEl = document.getElementById('event-meta');
+    if (metaEl) {
+      var pills = [];
+      if (info.date) {
+        pills.push('<span class="event-pill">' + utils.escapeHTML(info.date) + '</span>');
+      }
+      if (info.location) {
+        pills.push('<span class="event-pill">' + utils.escapeHTML(info.location) + '</span>');
+      }
+      metaEl.innerHTML = pills.join('');
+    }
+  }
+
+  /**
    * Merender daftar karya hasil filter ke grid.
    */
   function renderGrid() {
@@ -257,10 +400,17 @@
   async function init() {
     bindEvents();
     try {
-      var data = await utils.loadProjectsData();
+      var [data, proposal] = await Promise.all([
+        utils.loadProjectsData(),
+        loadProposalInfo()
+      ]);
+
       allProjects = data.projects;
       renderEventHeader(data.event);
       utils.renderFooter(data.event);
+
+      // Render company profile from proposal data
+      renderCompanyProfile(proposal);
 
       // Render company profile banner & stats
       renderCompanyBanner();
