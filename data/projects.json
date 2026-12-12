@@ -21,9 +21,16 @@
       "zone": "Ruang Pameran",
       "title": "Beach Rash Quiz Kart",
       "team": "Alamsyah Putra",
-      "members": ["Alamsyah Putra"],
-      "category": "Game Edukasi",
-      "tags": ["game", "edutainment", "kuis", "kart", "gamifikasi"],
+      "members": [
+        "Alamsyah Putra"
+      ],
+      "category": "Game",
+      "tags": [
+        "game",
+        "edutainment",
+        "kuis",
+        "kart"
+      ],
       "summary": "Game balap kart berlatar pantai yang dipadukan dengan kuis interaktif sebagai media edutainment.",
       "description": [
         "Beach Rash Quiz Kart menggabungkan mekanisme balap kart berlatar pantai dengan tantangan kuis interaktif. Kecepatan, strategi berkendara, dan ketepatan menjawab pertanyaan dipadukan agar proses evaluasi pengetahuan terasa seperti bermain gim, bukan ujian formal.",
@@ -33,14 +40,32 @@
       "cover": "assets/img/beach-rash-quiz-kart/1.webp",
       "poster": "assets/img/beach-rash-quiz-kart/poster.webp",
       "images": [
-        { "src": "assets/img/beach-rash-quiz-kart/1.webp", "alt": "Tampilan permainan Beach Rash Quiz Kart" },
-        { "src": "assets/img/beach-rash-quiz-kart/2.webp", "alt": "Sesi kuis di tengah balapan" },
-        { "src": "assets/img/beach-rash-quiz-kart/3.webp", "alt": "Antarmuka dan skor permainan" }
+        {
+          "src": "assets/img/beach-rash-quiz-kart/1.webp",
+          "alt": "Tampilan permainan Beach Rash Quiz Kart"
+        },
+        {
+          "src": "assets/img/beach-rash-quiz-kart/2.webp",
+          "alt": "Sesi kuis di tengah balapan"
+        },
+        {
+          "src": "assets/img/beach-rash-quiz-kart/3.webp",
+          "alt": "Antarmuka dan skor permainan"
+        }
       ],
       "links": [
-        { "label": "Mainkan Game Beach Rush Quiz Kart", "url": "https://lonux999-ping.github.io/Beach-Rush-Quiz-Kart/" },
-        { "label": "Instagram", "url": "https://www.instagram.com/syahalam335/" },
-        { "label": "Email", "url": "mailto:alamsyahp551@gmail.com" }
+        {
+          "label": "Mainkan Game Beach Rush Quiz Kart",
+          "url": "https://lonux999-ping.github.io/Beach-Rush-Quiz-Kart/"
+        },
+        {
+          "label": "Instagram",
+          "url": "https://www.instagram.com/syahalam335/"
+        },
+        {
+          "label": "Email",
+          "url": "mailto:alamsyahp551@gmail.com"
+        }
       ]
     },
     {
@@ -49,9 +74,16 @@
       "zone": "Ruang Pameran",
       "title": "Pixel Galaxy War",
       "team": "Ahmad Irsyad",
-      "members": ["Ahmad Irsyad"],
-      "category": "Game Arcade",
-      "tags": ["game", "arcade", "pygame", "python", "2d"],
+      "members": [
+        "Ahmad Irsyad"
+      ],
+      "category": "Game",
+      "tags": [
+        "game",
+        "arcade",
+        "python",
+        "2d"
+      ],
       "summary": "Game arcade tembak-menembak 2D bertema luar angkasa dengan kontrol mouse dan keyboard.",
       "description": [
         "Pixel Galaxy War adalah game arcade tembak-menembak 2D bertema luar angkasa. Pemain mengendalikan pesawat untuk menghindari pesawat musuh, UFO, dan proyektil sambil menembak untuk memperoleh skor.",
@@ -61,10 +93,22 @@
       "cover": "assets/img/pixel-galaxy-war/cover.svg",
       "poster": "assets/img/pixel-galaxy-war/poster.webp",
       "images": [
-        { "src": "assets/img/pixel-galaxy-war/1.webp", "alt": "Tampilan permainan Pixel Galaxy War" },
-        { "src": "assets/img/pixel-galaxy-war/2.webp", "alt": "Pertempuran melawan pesawat musuh di luar angkasa" },
-        { "src": "assets/img/pixel-galaxy-war/3.webp", "alt": "Aksi tembak-menembak dan efek ledakan Pixel Galaxy War" },
-        { "src": "assets/img/pixel-galaxy-war/poster-info.webp", "alt": "Poster informasi Pixel Galaxy War" }
+        {
+          "src": "assets/img/pixel-galaxy-war/1.webp",
+          "alt": "Tampilan permainan Pixel Galaxy War"
+        },
+        {
+          "src": "assets/img/pixel-galaxy-war/2.webp",
+          "alt": "Pertempuran melawan pesawat musuh di luar angkasa"
+        },
+        {
+          "src": "assets/img/pixel-galaxy-war/3.webp",
+          "alt": "Aksi tembak-menembak dan efek ledakan Pixel Galaxy War"
+        },
+        {
+          "src": "assets/img/pixel-galaxy-war/poster-info.webp",
+          "alt": "Poster informasi Pixel Galaxy War"
+        }
       ]
     },
     {
@@ -73,9 +117,15 @@
       "zone": "Ruang Pameran",
       "title": "Permainan Suit Jepang (Gestur Tangan)",
       "team": "Muhammad Wafiqul Huda",
-      "members": ["Muhammad Wafiqul Huda"],
+      "members": [
+        "Muhammad Wafiqul Huda"
+      ],
       "category": "AI & Computer Vision",
-      "tags": ["computer-vision", "mediapipe", "opencv", "python", "gestur-tangan", "touchless"],
+      "tags": [
+        "computer-vision",
+        "python",
+        "gestur-tangan"
+      ],
       "summary": "Permainan suit Jepang (batu-gunting-kertas) dua pemain tanpa sentuhan secara real-time menggunakan Python, OpenCV, dan MediaPipe Hands.",
       "description": [
         "Sistem ini menghadirkan permainan suit Jepang (batu–gunting–kertas) dua pemain tanpa sentuhan (touchless) secara real-time menggunakan kamera biasa, Python, OpenCV, dan MediaPipe Hands yang mendeteksi 21 titik landmark pada tiap tangan.",
@@ -92,9 +142,16 @@
       "zone": "Ruang Pameran",
       "title": "E-LAWHUB: Pusat Integrasi Dokumen Hukum Pemilu",
       "team": "M. Andhika Tegar Firmansyah",
-      "members": ["M. Andhika Tegar Firmansyah"],
+      "members": [
+        "M. Andhika Tegar Firmansyah"
+      ],
       "category": "Aplikasi Web",
-      "tags": ["aplikasi-web", "php", "mysql", "bawaslu", "hukum-pemilu", "bootstrap"],
+      "tags": [
+        "aplikasi-web",
+        "php",
+        "mysql",
+        "bootstrap"
+      ],
       "summary": "Aplikasi web pusat referensi dokumen hukum kepemiluan Bawaslu Kabupaten Kendal yang mengelompokkan 146 dokumen ke dalam 17 tahapan Pemilu dan 13 tahapan Pemilihan.",
       "description": [
         "E-LAWHUB adalah pusat referensi digital dokumen hukum kepemiluan pada Bawaslu Kabupaten Kendal untuk mendukung keterbukaan informasi publik sesuai Undang-Undang Nomor 14 Tahun 2008.",
@@ -104,17 +161,44 @@
       "cover": "assets/img/e-lawhub/poster-alternatif.webp",
       "poster": "assets/img/e-lawhub/poster.webp",
       "images": [
-        { "src": "assets/img/e-lawhub/poster-alternatif.webp", "alt": "Poster alternatif E-LAWHUB" },
-        { "src": "assets/img/e-lawhub/hero.webp", "alt": "Tampilan beranda E-LAWHUB" },
-        { "src": "assets/img/e-lawhub/informasi.webp", "alt": "Halaman informasi dokumen hukum E-LAWHUB" },
-        { "src": "assets/img/e-lawhub/kontak.webp", "alt": "Halaman kontak E-LAWHUB" },
-        { "src": "assets/img/e-lawhub/profil.webp", "alt": "Halaman profil E-LAWHUB" },
-        { "src": "assets/img/e-lawhub/survey.webp", "alt": "Halaman survei layanan E-LAWHUB" },
-        { "src": "assets/img/e-lawhub/tahapan.webp", "alt": "Tahapan Pemilu dan Pemilihan E-LAWHUB" }
+        {
+          "src": "assets/img/e-lawhub/poster-alternatif.webp",
+          "alt": "Poster alternatif E-LAWHUB"
+        },
+        {
+          "src": "assets/img/e-lawhub/hero.webp",
+          "alt": "Tampilan beranda E-LAWHUB"
+        },
+        {
+          "src": "assets/img/e-lawhub/informasi.webp",
+          "alt": "Halaman informasi dokumen hukum E-LAWHUB"
+        },
+        {
+          "src": "assets/img/e-lawhub/kontak.webp",
+          "alt": "Halaman kontak E-LAWHUB"
+        },
+        {
+          "src": "assets/img/e-lawhub/profil.webp",
+          "alt": "Halaman profil E-LAWHUB"
+        },
+        {
+          "src": "assets/img/e-lawhub/survey.webp",
+          "alt": "Halaman survei layanan E-LAWHUB"
+        },
+        {
+          "src": "assets/img/e-lawhub/tahapan.webp",
+          "alt": "Tahapan Pemilu dan Pemilihan E-LAWHUB"
+        }
       ],
       "links": [
-        { "label": "Akses Situs E-LAWHUB", "url": "https://e-lawhub.site.je" },
-        { "label": "Email", "url": "mailto:maspineapple2@gmail.com" }
+        {
+          "label": "Akses Situs E-LAWHUB",
+          "url": "https://e-lawhub.site.je"
+        },
+        {
+          "label": "Email",
+          "url": "mailto:maspineapple2@gmail.com"
+        }
       ]
     },
     {
@@ -123,9 +207,18 @@
       "zone": "Ruang Pameran",
       "title": "Kost Hunting: Aplikasi E-Bisnis Pencari Kos",
       "team": "Tim Kost Hunting",
-      "members": ["Muhammad Wafiqul Huda", "Restu Wahyuning Utami", "Muhammad Fadlullah"],
+      "members": [
+        "Muhammad Wafiqul Huda",
+        "Restu Wahyuning Utami",
+        "Muhammad Fadlullah"
+      ],
       "category": "Aplikasi Web",
-      "tags": ["e-bisnis", "web", "pencari-kos", "peta-interaktif", "responsif"],
+      "tags": [
+        "e-bisnis",
+        "web",
+        "pencari-kos",
+        "responsif"
+      ],
       "summary": "Platform e-bisnis web responsif untuk mencari dan menyewa kos maupun penginapan harian dengan pencarian autocomplete, peta interaktif, dan pembayaran terintegrasi.",
       "description": [
         "Kost Hunting adalah platform daring berbasis web untuk mencari dan menyewa tempat tinggal sementara maupun penginapan harian bagi mahasiswa, pekerja, dan perantau.",
@@ -135,10 +228,22 @@
       "cover": "assets/img/kost-hunting/1.webp",
       "poster": "assets/img/kost-hunting/poster.webp",
       "images": [
-        { "src": "assets/img/kost-hunting/1.webp", "alt": "Tampilan beranda dan pencarian Kost Hunting" },
-        { "src": "assets/img/kost-hunting/2.webp", "alt": "Daftar pilihan kos dan fasilitas pada Kost Hunting" },
-        { "src": "assets/img/kost-hunting/3.webp", "alt": "Antarmuka informasi dan pemesanan kos Kost Hunting" },
-        { "src": "assets/img/kost-hunting/poster-alt.webp", "alt": "Poster alternatif Kost Hunting" }
+        {
+          "src": "assets/img/kost-hunting/1.webp",
+          "alt": "Tampilan beranda dan pencarian Kost Hunting"
+        },
+        {
+          "src": "assets/img/kost-hunting/2.webp",
+          "alt": "Daftar pilihan kos dan fasilitas pada Kost Hunting"
+        },
+        {
+          "src": "assets/img/kost-hunting/3.webp",
+          "alt": "Antarmuka informasi dan pemesanan kos Kost Hunting"
+        },
+        {
+          "src": "assets/img/kost-hunting/poster-alt.webp",
+          "alt": "Poster alternatif Kost Hunting"
+        }
       ]
     },
     {
@@ -148,8 +253,13 @@
       "title": "WHO AM I? — Horror Quiz",
       "team": "Tim SiHitamGames studio",
       "members": [],
-      "category": "Game 3D / Horor",
-      "tags": ["game", "horror", "quiz", "3d", "three.js", "survival", "webgl"],
+      "category": "Game",
+      "tags": [
+        "game",
+        "horror",
+        "quiz",
+        "3d"
+      ],
       "summary": "Game horor survival quiz 3D first-person berbasis browser. Temukan 10 kertas soal di dalam rumah tua, jawab semua dengan benar, dan buka pintu keluar sebelum hantu pocong menangkapmu.",
       "description": [
         "WHO AM I? adalah game horor survival quiz 3D first-person yang berjalan sepenuhnya di browser (HTML5, Three.js, Web Audio API) tanpa backend. Pemain terbangun di sebuah rumah tua angker dan harus mencari 10 lembar kertas soal pengetahuan umum yang tersembunyi di berbagai ruangan, menjawabnya dengan benar untuk mengaktifkan gembok pintu keluar, dan bertahan dari perburuan hantu pocong.",
@@ -158,15 +268,36 @@
       "cover": "assets/img/who-am-i-horror-quiz-game/poster.webp",
       "poster": "assets/img/who-am-i-horror-quiz-game/poster.webp",
       "images": [
-        { "src": "assets/img/who-am-i-horror-quiz-game/whoami.webp", "alt": "Tampilan permainan WHO AM I Horror Quiz" },
-        { "src": "assets/img/who-am-i-horror-quiz-game/ruangtengah.webp", "alt": "Ruang tengah rumah tua dalam permainan" },
-        { "src": "assets/img/who-am-i-horror-quiz-game/soal.webp", "alt": "Panel soal pengetahuan umum" },
-        { "src": "assets/img/who-am-i-horror-quiz-game/lorong.webp", "alt": "Lorong rumah tua yang gelap" },
-        { "src": "assets/img/who-am-i-horror-quiz-game/wclorong.webp", "alt": "Sudut koridor rumah tua" }
+        {
+          "src": "assets/img/who-am-i-horror-quiz-game/whoami.webp",
+          "alt": "Tampilan permainan WHO AM I Horror Quiz"
+        },
+        {
+          "src": "assets/img/who-am-i-horror-quiz-game/ruangtengah.webp",
+          "alt": "Ruang tengah rumah tua dalam permainan"
+        },
+        {
+          "src": "assets/img/who-am-i-horror-quiz-game/soal.webp",
+          "alt": "Panel soal pengetahuan umum"
+        },
+        {
+          "src": "assets/img/who-am-i-horror-quiz-game/lorong.webp",
+          "alt": "Lorong rumah tua yang gelap"
+        },
+        {
+          "src": "assets/img/who-am-i-horror-quiz-game/wclorong.webp",
+          "alt": "Sudut koridor rumah tua"
+        }
       ],
       "links": [
-        { "label": "Mainkan WHO AM I? Horror Quiz", "url": "https://lonux999-ping.github.io/WHO-AM-I-Horror-Quiz/" },
-        { "label": "Situs Tim SiHitamGames Studio", "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/" }
+        {
+          "label": "Mainkan WHO AM I? Horror Quiz",
+          "url": "https://lonux999-ping.github.io/WHO-AM-I-Horror-Quiz/"
+        },
+        {
+          "label": "Situs Tim SiHitamGames Studio",
+          "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/"
+        }
       ]
     },
     {
@@ -175,9 +306,16 @@
       "zone": "Ruang Pameran",
       "title": "CineExplora: Katalog Film & Pencarian Informasi",
       "team": "Moh Arif Kurnia Rahman",
-      "members": ["Moh Arif Kurnia Rahman"],
+      "members": [
+        "Moh Arif Kurnia Rahman"
+      ],
       "category": "Aplikasi Web",
-      "tags": ["aplikasi-web", "film", "tmdb-api", "express-js", "katalog-film", "pencarian-film"],
+      "tags": [
+        "aplikasi-web",
+        "film",
+        "tmdb-api",
+        "katalog-film"
+      ],
       "summary": "Platform informasi dan pencarian katalog film berbasis web yang terintegrasi dengan TMDB API. Cari judul film, lihat detail lengkap dengan sinopsis bahasa Indonesia, rating, genre, serta pemutar trailer resmi, tanpa perlu registrasi.",
       "description": [
         "CineExplora adalah sistem informasi katalog film berbasis web yang dibangun dengan frontend HTML, CSS, JavaScript dan backend Express.js yang terintegrasi ke The Movie Database (TMDB) API v3. Pengguna dapat menjelajahi film berdasarkan kategori Populer, Terbaru, dan Rating Tertinggi, mencari judul film secara real-time, serta membuka halaman detail yang menampilkan sinopsis bahasa Indonesia, skor rating, genre, budget produksi, status rilis, dan pemutar trailer YouTube resmi.",
@@ -186,14 +324,32 @@
       "cover": "assets/img/cineexplora/poster.webp",
       "poster": "assets/img/cineexplora/poster.webp",
       "images": [
-        { "src": "assets/img/cineexplora/poster.webp", "alt": "Tampilan beranda CineExplora katalog film" },
-        { "src": "assets/img/cineexplora/1.webp", "alt": "Halaman detail film dengan sinopsis dan metadata" },
-        { "src": "assets/img/cineexplora/2.webp", "alt": "Pemutar trailer resmi film di CineExplora" }
+        {
+          "src": "assets/img/cineexplora/poster.webp",
+          "alt": "Tampilan beranda CineExplora katalog film"
+        },
+        {
+          "src": "assets/img/cineexplora/1.webp",
+          "alt": "Halaman detail film dengan sinopsis dan metadata"
+        },
+        {
+          "src": "assets/img/cineexplora/2.webp",
+          "alt": "Pemutar trailer resmi film di CineExplora"
+        }
       ],
       "links": [
-        { "label": "Buka Situs CineExplora", "url": "https://uas-pem-web-eight.vercel.app/" },
-        { "label": "Repositori GitHub", "url": "https://github.com/KurniaRahman412/CineExplora" },
-        { "label": "Email", "url": "mailto:kmoharif@gmail.com" }
+        {
+          "label": "Buka Situs CineExplora",
+          "url": "https://uas-pem-web-eight.vercel.app/"
+        },
+        {
+          "label": "Repositori GitHub",
+          "url": "https://github.com/KurniaRahman412/CineExplora"
+        },
+        {
+          "label": "Email",
+          "url": "mailto:kmoharif@gmail.com"
+        }
       ]
     },
     {
@@ -203,8 +359,13 @@
       "title": "WIRATAMA: Jawara Nusantara — 3D Martial Arts Action Game",
       "team": "Tim SiHitamGames Studio",
       "members": [],
-      "category": "Game 3D / Aksi",
-      "tags": ["game", "aksi", "3d", "three.js", "pencak-silat", "martial-arts", "webgl", "pertengkaran"],
+      "category": "Game",
+      "tags": [
+        "game",
+        "aksi",
+        "3d",
+        "pencak-silat"
+      ],
       "summary": "Game aksi bela diri side-view 3D sinematik berbasis web, terinspirasi ragam tradisi pencak silat dan seni bela diri Nusantara. Dukung kontrol keyboard, multi-touch, dan gamepad.",
       "description": [
         "WIRATAMA: Jawara Nusantara adalah game aksi bela diri 3D sinematik yang dikembangkan oleh Tim SiHitamGames Studio. Pemain berperan sebagai pendekar muda yang menaklukan 8 stage dengan sistem pertarungan taktis (parry, knockdown, combo scaling), 9 arena 3D, audio gamelan prosedural, dan dialog sinematik. Game berjalan sepenuhnya di browser tanpa backend.",
@@ -213,21 +374,60 @@
       "cover": "assets/img/wiratama-jawara-nusantara/poster.webp",
       "poster": "assets/img/wiratama-jawara-nusantara/poster.webp",
       "images": [
-        { "src": "assets/img/wiratama-jawara-nusantara/poster.webp", "alt": "Poster WIRATAMA Jawara Nusantara" },
-        { "src": "assets/img/wiratama-jawara-nusantara/menu.webp", "alt": "Tampilan menu WIRATAMA" },
-        { "src": "assets/img/wiratama-jawara-nusantara/1.webp", "alt": "Gameplay WIRATAMA stage 1" },
-        { "src": "assets/img/wiratama-jawara-nusantara/2.webp", "alt": "Gameplay WIRATAMA stage 2" },
-        { "src": "assets/img/wiratama-jawara-nusantara/3.webp", "alt": "Gameplay WIRATAMA stage 3" },
-        { "src": "assets/img/wiratama-jawara-nusantara/4.webp", "alt": "Gameplay WIRATAMA stage 4" },
-        { "src": "assets/img/wiratama-jawara-nusantara/5.webp", "alt": "Gameplay WIRATAMA stage 5" },
-        { "src": "assets/img/wiratama-jawara-nusantara/6.webp", "alt": "Gameplay WIRATAMA stage 6" },
-        { "src": "assets/img/wiratama-jawara-nusantara/7.webp", "alt": "Gameplay WIRATAMA stage 7" },
-        { "src": "assets/img/wiratama-jawara-nusantara/8.webp", "alt": "Gameplay WIRATAMA stage 8" },
-        { "src": "assets/img/wiratama-jawara-nusantara/9.webp", "alt": "Gameplay WIRATAMA stage 9" }
+        {
+          "src": "assets/img/wiratama-jawara-nusantara/poster.webp",
+          "alt": "Poster WIRATAMA Jawara Nusantara"
+        },
+        {
+          "src": "assets/img/wiratama-jawara-nusantara/menu.webp",
+          "alt": "Tampilan menu WIRATAMA"
+        },
+        {
+          "src": "assets/img/wiratama-jawara-nusantara/1.webp",
+          "alt": "Gameplay WIRATAMA stage 1"
+        },
+        {
+          "src": "assets/img/wiratama-jawara-nusantara/2.webp",
+          "alt": "Gameplay WIRATAMA stage 2"
+        },
+        {
+          "src": "assets/img/wiratama-jawara-nusantara/3.webp",
+          "alt": "Gameplay WIRATAMA stage 3"
+        },
+        {
+          "src": "assets/img/wiratama-jawara-nusantara/4.webp",
+          "alt": "Gameplay WIRATAMA stage 4"
+        },
+        {
+          "src": "assets/img/wiratama-jawara-nusantara/5.webp",
+          "alt": "Gameplay WIRATAMA stage 5"
+        },
+        {
+          "src": "assets/img/wiratama-jawara-nusantara/6.webp",
+          "alt": "Gameplay WIRATAMA stage 6"
+        },
+        {
+          "src": "assets/img/wiratama-jawara-nusantara/7.webp",
+          "alt": "Gameplay WIRATAMA stage 7"
+        },
+        {
+          "src": "assets/img/wiratama-jawara-nusantara/8.webp",
+          "alt": "Gameplay WIRATAMA stage 8"
+        },
+        {
+          "src": "assets/img/wiratama-jawara-nusantara/9.webp",
+          "alt": "Gameplay WIRATAMA stage 9"
+        }
       ],
       "links": [
-        { "label": "Mainkan WIRATAMA (Situs Resmi)", "url": "https://lonux999-ping.github.io/WIRATAMA-Jawara-Nusantara-3D-Martial-Arts-Action-Game/" },
-        { "label": "Situs Tim SiHitamGames Studio", "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/" }
+        {
+          "label": "Mainkan WIRATAMA (Situs Resmi)",
+          "url": "https://lonux999-ping.github.io/WIRATAMA-Jawara-Nusantara-3D-Martial-Arts-Action-Game/"
+        },
+        {
+          "label": "Situs Tim SiHitamGames Studio",
+          "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/"
+        }
       ]
     },
     {
@@ -237,8 +437,13 @@
       "title": "LAST LIGHT: THE ROAD TO SHELTER — 3D Zombie Survival Game",
       "team": "Tim SiHitamGames Studio",
       "members": [],
-      "category": "Game 3D / Survival",
-      "tags": ["game", "survival", "zombie", "3d", "three.js", "webgl", "action"],
+      "category": "Game",
+      "tags": [
+        "game",
+        "survival",
+        "zombie",
+        "3d"
+      ],
       "summary": "Game survival zombie 3D gaya low-poly/voxel berbasis browser. Jelajahi kota Arunika yang telah jatuh karena wabah The Greyfall, cari perlengkapan, hadapi Hollow, dan mencapai Shelter Nusa di ujung utara.",
       "description": [
         "LAST LIGHT: THE ROAD TO SHELTER adalah game survival zombie 3D yang dibangun dengan Three.js + Vite + TypeScript. Pemain berperan sebagai penyintas yang terpisah dari kelompok evakuasi dan harus menyusuri kota, mencari perlengkapan, menghadapi Hollow, membantu atau menolak penyintas lain, dan mencapai Shelter Nusa.",
@@ -247,20 +452,56 @@
       "cover": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/last_light_poster_v2.webp",
       "poster": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/last_light_poster_v2.webp",
       "images": [
-        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/last_light_poster_v2.webp", "alt": "Poster LAST LIGHT The Road to Shelter" },
-        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/01_last_light_23-42-20.webp", "alt": "Gameplay LAST LIGHT scene 1" },
-        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/02_last_light_23-43-34.webp", "alt": "Gameplay LAST LIGHT scene 2" },
-        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/03_last_light_23-43-43.webp", "alt": "Gameplay LAST LIGHT scene 3" },
-        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/04_last_light_23-44-19.webp", "alt": "Gameplay LAST LIGHT scene 4" },
-        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/05_last_light_23-44-37.webp", "alt": "Gameplay LAST LIGHT scene 5" },
-        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/06_last_light_23-44-47.webp", "alt": "Gameplay LAST LIGHT scene 6" },
-        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/07_last_light_23-45-05.webp", "alt": "Gameplay LAST LIGHT scene 7" },
-        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/08_last_light_23-45-50.webp", "alt": "Gameplay LAST LIGHT scene 8" },
-        { "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/09_last_light_23-48-04.webp", "alt": "Gameplay LAST LIGHT scene 9" }
+        {
+          "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/last_light_poster_v2.webp",
+          "alt": "Poster LAST LIGHT The Road to Shelter"
+        },
+        {
+          "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/01_last_light_23-42-20.webp",
+          "alt": "Gameplay LAST LIGHT scene 1"
+        },
+        {
+          "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/02_last_light_23-43-34.webp",
+          "alt": "Gameplay LAST LIGHT scene 2"
+        },
+        {
+          "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/03_last_light_23-43-43.webp",
+          "alt": "Gameplay LAST LIGHT scene 3"
+        },
+        {
+          "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/04_last_light_23-44-19.webp",
+          "alt": "Gameplay LAST LIGHT scene 4"
+        },
+        {
+          "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/05_last_light_23-44-37.webp",
+          "alt": "Gameplay LAST LIGHT scene 5"
+        },
+        {
+          "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/06_last_light_23-44-47.webp",
+          "alt": "Gameplay LAST LIGHT scene 6"
+        },
+        {
+          "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/07_last_light_23-45-05.webp",
+          "alt": "Gameplay LAST LIGHT scene 7"
+        },
+        {
+          "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/08_last_light_23-45-50.webp",
+          "alt": "Gameplay LAST LIGHT scene 8"
+        },
+        {
+          "src": "assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/09_last_light_23-48-04.webp",
+          "alt": "Gameplay LAST LIGHT scene 9"
+        }
       ],
       "links": [
-        { "label": "Mainkan LAST LIGHT (Situs Resmi)", "url": "https://lonux999-ping.github.io/LAST-LIGHT-THE-ROAD-TO-SHELTER/" },
-        { "label": "Situs Tim SiHitamGames Studio", "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/" }
+        {
+          "label": "Mainkan LAST LIGHT (Situs Resmi)",
+          "url": "https://lonux999-ping.github.io/LAST-LIGHT-THE-ROAD-TO-SHELTER/"
+        },
+        {
+          "label": "Situs Tim SiHitamGames Studio",
+          "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/"
+        }
       ]
     },
     {
@@ -270,8 +511,14 @@
       "title": "VOXEL PITCH FC — 3D Web Football Game",
       "team": "Tim SiHitamGames Studio",
       "members": [],
-      "category": "Game 3D / Olahraga",
-      "tags": ["game", "sepak-bola", "3d", "three.js", "webgl", "olahraga", "voxel"],
+      "category": "Game",
+      "tags": [
+        "game",
+        "sepak-bola",
+        "3d",
+        "olahraga",
+        "voxel"
+      ],
       "summary": "Game sepak bola 3D berbasis web dengan gaya voxel/blocky dan kamera pertandingan horizontal broadcast. Tersedia manajemen skuad, koleksi pemain, misi, dan Scout Crate (gacha).",
       "description": [
         "VOXEL PITCH FC adalah game sepak bola 3D 7v7 yang dibangun dengan Three.js, HTML5, CSS3, dan JavaScript ES Modules. Game memadukan visual karakter stylized voxel dengan kamera pertandingan horizontal ala PES/eFootball dan EA Sports FC.",
@@ -280,19 +527,52 @@
       "cover": "assets/img/VOXEL_PITCH_FC/voxel_pitch_fc_poster.webp",
       "poster": "assets/img/VOXEL_PITCH_FC/voxel_pitch_fc_poster.webp",
       "images": [
-        { "src": "assets/img/VOXEL_PITCH_FC/voxel_pitch_fc_poster.webp", "alt": "Poster VOXEL PITCH FC" },
-        { "src": "assets/img/VOXEL_PITCH_FC/01_voxel_pitch_menu.webp", "alt": "Tampilan menu VOXEL PITCH FC" },
-        { "src": "assets/img/VOXEL_PITCH_FC/02_voxel_pitch_player_cards.webp", "alt": "Kartu pemain VOXEL PITCH FC" },
-        { "src": "assets/img/VOXEL_PITCH_FC/03_voxel_pitch_player_inspect.webp", "alt": "Inspeksi pemain VOXEL PITCH FC" },
-        { "src": "assets/img/VOXEL_PITCH_FC/04_voxel_pitch_squad_tactics.webp", "alt": "Taktis skuad VOXEL PITCH FC" },
-        { "src": "assets/img/VOXEL_PITCH_FC/05_voxel_pitch_gameplay_1.webp", "alt": "Gameplay VOXEL PITCH FC 1" },
-        { "src": "assets/img/VOXEL_PITCH_FC/06_voxel_pitch_gameplay_2.webp", "alt": "Gameplay VOXEL PITCH FC 2" },
-        { "src": "assets/img/VOXEL_PITCH_FC/07_voxel_pitch_gameplay_3.webp", "alt": "Gameplay VOXEL PITCH FC 3" },
-        { "src": "assets/img/VOXEL_PITCH_FC/08_voxel_pitch_halftime.webp", "alt": "Halftime VOXEL PITCH FC" }
+        {
+          "src": "assets/img/VOXEL_PITCH_FC/voxel_pitch_fc_poster.webp",
+          "alt": "Poster VOXEL PITCH FC"
+        },
+        {
+          "src": "assets/img/VOXEL_PITCH_FC/01_voxel_pitch_menu.webp",
+          "alt": "Tampilan menu VOXEL PITCH FC"
+        },
+        {
+          "src": "assets/img/VOXEL_PITCH_FC/02_voxel_pitch_player_cards.webp",
+          "alt": "Kartu pemain VOXEL PITCH FC"
+        },
+        {
+          "src": "assets/img/VOXEL_PITCH_FC/03_voxel_pitch_player_inspect.webp",
+          "alt": "Inspeksi pemain VOXEL PITCH FC"
+        },
+        {
+          "src": "assets/img/VOXEL_PITCH_FC/04_voxel_pitch_squad_tactics.webp",
+          "alt": "Taktis skuad VOXEL PITCH FC"
+        },
+        {
+          "src": "assets/img/VOXEL_PITCH_FC/05_voxel_pitch_gameplay_1.webp",
+          "alt": "Gameplay VOXEL PITCH FC 1"
+        },
+        {
+          "src": "assets/img/VOXEL_PITCH_FC/06_voxel_pitch_gameplay_2.webp",
+          "alt": "Gameplay VOXEL PITCH FC 2"
+        },
+        {
+          "src": "assets/img/VOXEL_PITCH_FC/07_voxel_pitch_gameplay_3.webp",
+          "alt": "Gameplay VOXEL PITCH FC 3"
+        },
+        {
+          "src": "assets/img/VOXEL_PITCH_FC/08_voxel_pitch_halftime.webp",
+          "alt": "Halftime VOXEL PITCH FC"
+        }
       ],
       "links": [
-        { "label": "Mainkan VOXEL PITCH FC (Situs Resmi)", "url": "https://lonux999-ping.github.io/VOXEL-PITCH-FC---3D-Web-Football-Game/" },
-        { "label": "Situs Tim SiHitamGames Studio", "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/" }
+        {
+          "label": "Mainkan VOXEL PITCH FC (Situs Resmi)",
+          "url": "https://lonux999-ping.github.io/VOXEL-PITCH-FC---3D-Web-Football-Game/"
+        },
+        {
+          "label": "Situs Tim SiHitamGames Studio",
+          "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/"
+        }
       ]
     }
   ]

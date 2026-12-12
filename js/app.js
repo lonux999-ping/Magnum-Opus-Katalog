@@ -1,7 +1,7 @@
 /**
  * app.js - Logika halaman katalog (index.html).
  * Memuat data dari data/projects.json, merender kartu karya,
- * serta menangani pencarian dan filter kategori.
+ * banner profil perusahaan, dan menangani pencarian serta filter kategori.
  */
 (function () {
   'use strict';
@@ -22,6 +22,12 @@
   var errorStateEl = document.getElementById('error-state');
   var errorMessageEl = document.getElementById('error-message');
   var resetFilterBtn = document.getElementById('reset-filter-btn');
+
+  // Banner & stats elements
+  var bannerGridEl = document.getElementById('banner-grid');
+  var statProjectsEl = document.getElementById('stat-projects');
+  var statCategoriesEl = document.getElementById('stat-categories');
+  var statBoothsEl = document.getElementById('stat-booths');
 
   /**
    * Memperbarui judul halaman dan header sesuai data event.
@@ -153,6 +159,50 @@
   }
 
   /**
+   * Membuat markup HTML satu item banner profil perusahaan.
+   * @param {Object} item
+   * @returns {string}
+   */
+  function createBannerItemHTML(item) {
+    var href = './stan.html?id=' + encodeURIComponent(item.id);
+    var coverSrc = utils.sanitizeUrl(item.cover || item.poster || './assets/logo/magnum-opus.webp');
+
+    return (
+      '<a class="banner-item" href="' + href + '">' +
+        '<img src="' + utils.escapeHTML(coverSrc) + '"' +
+        ' alt="Poster ' + utils.escapeHTML(item.title) + '" loading="lazy" decoding="async">' +
+        '<span class="banner-title">' + utils.escapeHTML(item.title) + '</span>' +
+        '</a>'
+    );
+  }
+
+  /**
+   * Merender banner profil perusahaan dengan poster tiap karya.
+   */
+  function renderCompanyBanner() {
+    if (!bannerGridEl) return;
+
+    bannerGridEl.innerHTML = allProjects.map(createBannerItemHTML).join('');
+  }
+
+  /**
+   * Merender statistik profil perusahaan.
+   */
+  function renderCompanyStats() {
+    var uniqueCategories = new Set();
+    var totalBooths = 0;
+
+    allProjects.forEach(function (item) {
+      if (item.category) uniqueCategories.add(item.category);
+      if (item.booth) totalBooths++;
+    });
+
+    if (statProjectsEl) statProjectsEl.textContent = allProjects.length;
+    if (statCategoriesEl) statCategoriesEl.textContent = uniqueCategories.size;
+    if (statBoothsEl) statBoothsEl.textContent = totalBooths;
+  }
+
+  /**
    * Merender daftar karya hasil filter ke grid.
    */
   function renderGrid() {
@@ -211,6 +261,11 @@
       allProjects = data.projects;
       renderEventHeader(data.event);
       utils.renderFooter(data.event);
+
+      // Render company profile banner & stats
+      renderCompanyBanner();
+      renderCompanyStats();
+
       renderCategoryChips(allProjects);
       renderGrid();
     } catch (err) {
