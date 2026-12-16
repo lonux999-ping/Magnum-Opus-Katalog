@@ -14,7 +14,7 @@
   var searchTimer = null;
 
   var eventNameEl = document.getElementById('event-name');
-  var eventHandleEl = document.getElementById('event-handle');
+  var eventHandleTextEl = document.getElementById('event-handle-text');
   var eventTaglineEl = document.getElementById('event-tagline');
   var profileStatsEl = document.getElementById('profile-stats');
   var profileIgBtnEl = document.getElementById('profile-ig-btn');
@@ -44,9 +44,8 @@
     }
     if (event.social && event.social.instagram) {
       var ig = event.social.instagram;
-      if (ig.handle && eventHandleEl) {
-        var cleanHandle = ig.handle.replace(/^@/, '');
-        eventHandleEl.childNodes[0].nodeValue = cleanHandle + ' ';
+      if (ig.handle && eventHandleTextEl) {
+        eventHandleTextEl.textContent = ig.handle.replace(/^@/, '');
       }
       if (ig.url && profileIgBtnEl) {
         profileIgBtnEl.href = utils.sanitizeUrl(ig.url);
@@ -424,7 +423,8 @@
       resultsMetaEl.textContent = '';
       gridEl.innerHTML = '';
       errorMessageEl.textContent =
-        'Pastikan situs dibuka melalui server web (bukan file://) dan file data/projects.json tersedia.';
+        'Pastikan situs dibuka melalui server web / GitHub Pages (bukan file://) dan file data/projects.json tersedia.' +
+        (err && err.message ? ' (' + err.message + ')' : '');
       errorStateEl.hidden = false;
     }
   }

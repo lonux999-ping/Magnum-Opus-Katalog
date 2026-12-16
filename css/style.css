@@ -2462,18 +2462,38 @@ main {
 }
 
 @media (max-width: 680px) {
+  .site-header.ig-topbar .brand-logo {
+    width: 34px;
+    height: 34px;
+    max-height: 34px;
+  }
+
+  .site-header.ig-topbar .brand-title {
+    font-size: 1rem;
+  }
+
   .ig-profile-header {
-    padding: 18px 0 12px;
+    padding: 16px 0 12px;
   }
 
   .ig-profile-top {
-    grid-template-columns: 86px 1fr;
-    gap: 16px;
+    grid-template-columns: 82px 1fr;
+    gap: 14px 16px;
+    align-items: center;
+  }
+
+  .ig-profile-info {
+    display: contents;
+  }
+
+  .ig-avatar-col {
+    grid-column: 1;
+    grid-row: 1;
   }
 
   .ig-avatar-ring {
-    width: 84px;
-    height: 84px;
+    width: 80px;
+    height: 80px;
     padding: 3px;
   }
 
@@ -2482,28 +2502,59 @@ main {
   }
 
   .ig-avatar-img {
-    padding: 6px;
-  }
-
-  .ig-profile-row-title {
-    margin-bottom: 10px;
-    gap: 8px;
-  }
-
-  .ig-profile-handle {
-    font-size: 1.12rem;
+    padding: 4px;
   }
 
   .ig-profile-stats {
-    gap: 16px;
-    margin-bottom: 10px;
+    grid-column: 2;
+    grid-row: 1;
+    justify-content: space-around;
+    gap: 8px;
+    margin-bottom: 0;
   }
 
   .ig-stat {
     flex-direction: column;
-    align-items: flex-start;
-    gap: 0;
+    align-items: center;
+    text-align: center;
+    gap: 1px;
     font-size: 0.82rem;
+  }
+
+  .ig-stat-value {
+    font-size: 1rem;
+  }
+
+  .ig-profile-bio {
+    grid-column: 1 / -1;
+    grid-row: 2;
+  }
+
+  .ig-profile-row-title {
+    grid-column: 1 / -1;
+    grid-row: 3;
+    margin-bottom: 0;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 8px;
+  }
+
+  .ig-profile-handle {
+    font-size: 1.08rem;
+  }
+
+  .ig-profile-actions {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 8px;
+    width: 100%;
+  }
+
+  .ig-btn-follow,
+  .ig-btn-secondary {
+    justify-content: center;
+    width: 100%;
+    padding: 8px 12px;
   }
 
   .ig-highlights {

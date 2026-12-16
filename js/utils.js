@@ -12,15 +12,24 @@
    * @returns {Promise<{event: Object, projects: Array}>}
    */
   async function loadProjectsData() {
-    var response = await fetch(DATA_URL, { cache: 'default' });
-    if (!response.ok) {
-      throw new Error('Gagal memuat data karya (HTTP ' + response.status + ')');
+    var urls = [DATA_URL, 'data/projects.json'];
+    var lastError = null;
+    for (var i = 0; i < urls.length; i++) {
+      try {
+        var response = await fetch(urls[i], { cache: 'no-cache' });
+        if (!response.ok) {
+          throw new Error('Gagal memuat data karya (HTTP ' + response.status + ')');
+        }
+        var data = await response.json();
+        return {
+          event: data.event || {},
+          projects: Array.isArray(data.projects) ? data.projects : []
+        };
+      } catch (err) {
+        lastError = err;
+      }
     }
-    var data = await response.json();
-    return {
-      event: data.event || {},
-      projects: Array.isArray(data.projects) ? data.projects : []
-    };
+    throw lastError || new Error('Gagal memuat data karya.');
   }
 
   /**
