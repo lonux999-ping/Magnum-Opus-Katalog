@@ -1,7 +1,7 @@
 # Aset Informasi Karya Pameran
 
 Arsip sumber karya Pameran **Magnum Opus** (FKD UNISS Kendal): dokumen Markdown,
-poster, dan tangkapan layar dari sepuluh karya mahasiswa, ditambah logo acara.
+poster, dan tangkapan layar dari dua belas karya mahasiswa, ditambah logo acara.
 
 README ini adalah **peta folder** untuk manusia maupun AI lain. Jika isi folder
 berubah, perbarui README ini pada bagian yang terkait.
@@ -126,6 +126,8 @@ asset informasi karya pameran/
 | `Wiratama-Jawara Nusantara/` | WIRATAMA: Jawara Nusantara — 3D Martial Arts Action Game | Tim SiHitamGames Studio | 1 | 11 | Ya, `stan-08` |
 | `LAST_LIGHT_THE_ROAD_TO_SHELTER/` | LAST LIGHT: THE ROAD TO SHELTER — 3D Zombie Survival Game | Tim SiHitamGames Studio | 1 | 10 | Ya, `stan-09` |
 | `VOXEL_PITCH_FC/` | VOXEL PITCH FC — 3D Web Football Game | Tim SiHitamGames Studio | 1 | 9 | Ya, `stan-10` |
+| `Membership_IKAFIKKES/` | Sistem Informasi Membership IKA FIKKES UNIMUS | Mussalimun | 1 | 1 | Ya, `stan-11` |
+| `Photobooth/` | MAGNUM OPUS Photobooth | Ahmad Irsyad Syahid, Neza Aghistna | 1 | 5 | Ya, `stan-12` |
 
 “Terdaftar di web” berarti karya sudah punya entri di `data/projects.json`
 sumber kebenaran ada di berkas tersebut, bukan di README ini).
@@ -337,6 +339,34 @@ Link studio: `https://lonux999-ping.github.io/SiHitamGames-Studio/`
 Link game: `https://lonux999-ping.github.io/VOXEL-PITCH-FC---3D-Web-Football-Game/`
 Link studio: `https://lonux999-ping.github.io/SiHitamGames-Studio/`
 
+### 11. Sistem Informasi Membership Ikatan Alumni FIKKES UNIMUS
+
+- **Folder:** `Membership_IKAFIKKES/`
+- **Penulis:** Mussalimun (NIM 201224020)
+- **Ringkasan:** Aplikasi web sistem informasi membership dan keanggotaan alumni IKA FIKKES Universitas Muhammadiyah Semarang. Fitur: manajemen member alumni, registrasi & verifikasi alumni, direktori alumni, manajemen kegiatan & agenda, berita dan informasi, laporan & statistik alumni. Dibangun dengan PHP 8.2, HTML/CSS/JS Vanilla, dan SQLite 3 via PDO.
+
+| Gambar arsip | Aset web |
+| --- | --- |
+| `IMG-20261215-WA0011.jpg` | `assets/img/membership-ikafikkes/poster.webp` |
+
+Link situs: `https://ikafikkes.or.id`
+
+### 12. MAGNUM OPUS Photobooth
+
+- **Folder:** `Photobooth/`
+- **Tim:** Ahmad Irsyad Syahid (20123003), Neza Aghistna (20225006)
+- **Ringkasan:** Website photobooth berbasis web: ambil empat foto lewat kamera perangkat dengan hitung mundur, pilih satu dari lima template (Blue, Pink, Cyber, Yellow, Ribbons), susun foto pada slot, pratinjau, lalu generate gambar PNG akhir. Halaman hasil menampilkan QR code, tombol unduh, dan foto ulang.
+
+| Gambar arsip | Aset web |
+| --- | --- |
+| `magnum-opus-photobooth (1).webp` | `assets/img/photobooth/poster.webp` |
+| `Infografik Promosi Magnum Opus Photobooth.webp` | `assets/img/photobooth/infografik.webp` |
+| `Screenshot 2026-12-15 130948.webp` | `assets/img/photobooth/1.webp` |
+| `Screenshot 2026-12-15 131134.webp` | `assets/img/photobooth/2.webp` |
+| `Screenshot 2026-12-15 131315.webp` | `assets/img/photobooth/3.webp` |
+
+Link game: `https://photoboothv2-psi.vercel.app`
+
 ---
 
 ## Logo acara
@@ -372,6 +402,8 @@ Status sinkronisasi aset:
 | WIRATAMA: Jawara Nusantara | `assets/img/wiratama-jawara-nusantara/` | poster + 10 screenshot sudah disalin (`stan-08`) |
 | LAST LIGHT: THE ROAD TO SHELTER | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/` | poster + 9 screenshot sudah disalin (`stan-09`) |
 | VOXEL PITCH FC | `assets/img/VOXEL_PITCH_FC/` | poster + 8 screenshot sudah disalin (`stan-10`) |
+| Membership IKA FIKKES | `assets/img/membership-ikafikkes/` | poster dikompresi ke webp (`stan-11`) |
+| MAGNUM OPUS Photobooth | `assets/img/photobooth/` | poster + infografik + 3 screenshot sudah disalin (`stan-12`) |
 
 ---
 

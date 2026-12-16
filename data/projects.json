@@ -574,6 +574,97 @@
           "url": "https://lonux999-ping.github.io/SiHitamGames-Studio/"
         }
       ]
+    },
+    {
+      "id": "stan-11",
+      "booth": "11",
+      "zone": "Ruang Pameran",
+      "title": "Sistem Informasi Membership Ikatan Alumni FIKKES UNIMUS",
+      "team": "Mussalimun",
+      "members": [
+        "Mussalimun"
+      ],
+      "category": "Aplikasi Web",
+      "tags": [
+        "aplikasi-web",
+        "alumni",
+        "php",
+        "sqlite",
+        "membership"
+      ],
+      "summary": "Aplikasi web sistem informasi membership untuk Ikatan Alumni FIKKES Universitas Muhammadiyah Semarang: pengelolaan data keanggotaan alumni, registrasi dan verifikasi anggota, direktori alumni, agenda kegiatan, berita, serta laporan dan statistik.",
+      "description": [
+        "Sistem Informasi Membership Ikatan Alumni FIKKES UNIMUS adalah platform digital yang menjadi pusat informasi sekaligus sarana interaksi bagi para alumni. Aplikasi ini mengintegrasikan pengelolaan data dan keanggotaan alumni, mempermudah registrasi serta verifikasi anggota, menyediakan direktori untuk menemukan rekan sejawat, dan menjadi media publikasi berita, agenda, serta kegiatan organisasi.",
+        "Dibangun dengan PHP 8.2 untuk logika server, antarmuka HTML, CSS, dan JavaScript Vanilla, serta basis data SQLite 3 melalui PDO. Aplikasi dirancang responsif untuk desktop maupun telepon pintar, dan tersedia secara daring di https://ikafikkes.or.id."
+      ],
+      "cover": "assets/img/membership-ikafikkes/poster.webp",
+      "poster": "assets/img/membership-ikafikkes/poster.webp",
+      "images": [
+        {
+          "src": "assets/img/membership-ikafikkes/poster.webp",
+          "alt": "Poster Sistem Informasi Membership IKA FIKKES UNIMUS"
+        }
+      ],
+      "links": [
+        {
+          "label": "Buka Situs IKA FIKKES",
+          "url": "https://ikafikkes.or.id"
+        }
+      ]
+    },
+    {
+      "id": "stan-12",
+      "booth": "12",
+      "zone": "Ruang Pameran",
+      "title": "MAGNUM OPUS Photobooth",
+      "team": "Ahmad Irsyad Syahid & Neza Aghistna",
+      "members": [
+        "Ahmad Irsyad Syahid",
+        "Neza Aghistna"
+      ],
+      "category": "Aplikasi Web",
+      "tags": [
+        "aplikasi-web",
+        "photobooth",
+        "kamera",
+        "canvas",
+        "qr-code"
+      ],
+      "summary": "Website photobooth berbasis web: ambil foto lewat kamera perangkat, pilih template, susun foto, lalu hasilkan gambar akhir yang dapat diunduh atau dibagikan lewat QR code.",
+      "description": [
+        "MAGNUM OPUS Photobooth adalah website photobooth berbasis web yang memungkinkan pengunjung mengambil foto melalui kamera perangkat, memilih template, menyusun foto, lalu menghasilkan gambar akhir yang dapat diunduh. Pengunjung mengambil empat foto dengan hitung mundur, memilih satu dari lima template (Blue, Pink, Cyber, Yellow, Ribbons), mengatur foto pada slot template, melihat pratinjau, lalu menekan Generate Foto.",
+        "Halaman hasil menampilkan foto akhir, status unggah, QR code menuju tautan hasil, tombol unduh, dan tombol foto ulang. Dibangun dengan HTML, CSS, JavaScript, Canvas API, MediaDevices getUserMedia, QRCode.js, serta endpoint unggah Vercel yang meneruskan gambar ke layanan penyimpanan."
+      ],
+      "cover": "assets/img/photobooth/poster.webp",
+      "poster": "assets/img/photobooth/poster.webp",
+      "images": [
+        {
+          "src": "assets/img/photobooth/poster.webp",
+          "alt": "Poster MAGNUM OPUS Photobooth"
+        },
+        {
+          "src": "assets/img/photobooth/infografik.webp",
+          "alt": "Infografik promosi MAGNUM OPUS Photobooth"
+        },
+        {
+          "src": "assets/img/photobooth/1.webp",
+          "alt": "Tampilan awal sesi photobooth"
+        },
+        {
+          "src": "assets/img/photobooth/2.webp",
+          "alt": "Pemilihan template photobooth"
+        },
+        {
+          "src": "assets/img/photobooth/3.webp",
+          "alt": "Pratinjau dan hasil foto photobooth"
+        }
+      ],
+      "links": [
+        {
+          "label": "Buka Web Photobooth",
+          "url": "https://photoboothv2-psi.vercel.app"
+        }
+      ]
     }
   ]
 }
