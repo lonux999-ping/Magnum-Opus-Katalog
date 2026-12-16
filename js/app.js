@@ -10,10 +10,15 @@
   var allProjects = [];
   var activeCategory = 'Semua';
   var searchQuery = '';
+  var viewMode = 'grid';
   var searchTimer = null;
 
   var eventNameEl = document.getElementById('event-name');
+  var eventHandleEl = document.getElementById('event-handle');
   var eventTaglineEl = document.getElementById('event-tagline');
+  var profileStatsEl = document.getElementById('profile-stats');
+  var profileIgBtnEl = document.getElementById('profile-ig-btn');
+  var viewTabsEl = document.getElementById('view-tabs');
   var searchInputEl = document.getElementById('search-input');
   var categoryFiltersEl = document.getElementById('category-filters');
   var resultsMetaEl = document.getElementById('results-meta');
@@ -37,29 +42,79 @@
     } else {
       eventTaglineEl.textContent = '';
     }
+    if (event.social && event.social.instagram) {
+      var ig = event.social.instagram;
+      if (ig.handle && eventHandleEl) {
+        var cleanHandle = ig.handle.replace(/^@/, '');
+        eventHandleEl.childNodes[0].nodeValue = cleanHandle + ' ';
+      }
+      if (ig.url && profileIgBtnEl) {
+        profileIgBtnEl.href = utils.sanitizeUrl(ig.url);
+      }
+    }
     utils.renderEventMeta(event);
   }
 
   /**
-   * Membangun tombol filter kategori dari daftar karya.
+   * Merender statistik profil pameran (jumlah karya, stan unik, zona unik).
+   * @param {Array} projects
+   */
+  function renderProfileStats(projects) {
+    if (!profileStatsEl) return;
+    var boothSet = {};
+    var zoneSet = {};
+    projects.forEach(function (item) {
+      if (item.booth) boothSet[String(item.booth)] = true;
+      if (item.zone) zoneSet[String(item.zone)] = true;
+    });
+    var stats = [
+      { value: projects.length, label: 'karya' },
+      { value: Object.keys(boothSet).length || projects.length, label: 'stan' },
+      { value: Object.keys(zoneSet).length || 1, label: 'zona' }
+    ];
+    profileStatsEl.innerHTML = stats
+      .map(function (st) {
+        return (
+          '<div class="ig-stat">' +
+            '<span class="ig-stat-value">' + utils.escapeHTML(st.value) + '</span>' +
+            '<span class="ig-stat-label">' + utils.escapeHTML(st.label) + '</span>' +
+          '</div>'
+        );
+      })
+      .join('');
+  }
+
+  /**
+   * Membangun tombol filter kategori bergaya Story Highlights dari daftar karya.
    * @param {Array} projects
    */
   function renderCategoryChips(projects) {
     var categories = ['Semua'];
+    var categoryThumb = {};
     projects.forEach(function (item) {
       if (item.category && categories.indexOf(item.category) === -1) {
         categories.push(item.category);
+        categoryThumb[item.category] = item.cover || item.poster || './assets/logo/magnum-opus.webp';
       }
     });
 
     categoryFiltersEl.innerHTML = categories
       .map(function (cat) {
         var isActive = cat === activeCategory;
+        var isAll = cat === 'Semua';
+        var thumbSrc = isAll
+          ? './assets/logo/magnum-opus.webp'
+          : utils.sanitizeUrl(categoryThumb[cat]);
         return (
-          '<button type="button" class="chip' + (isActive ? ' is-active' : '') + '"' +
+          '<button type="button" class="ig-highlight-item' + (isActive ? ' is-active' : '') + '"' +
           ' data-category="' + utils.escapeHTML(cat) + '"' +
           ' aria-pressed="' + (isActive ? 'true' : 'false') + '">' +
-          utils.escapeHTML(cat) +
+            '<span class="ig-highlight-ring">' +
+              '<span class="ig-highlight-thumb-wrap">' +
+                '<img src="' + utils.escapeHTML(thumbSrc) + '" alt="" class="ig-highlight-thumb' + (isAll ? ' is-logo' : '') + '" loading="lazy" decoding="async">' +
+              '</span>' +
+            '</span>' +
+            '<span class="ig-highlight-label">' + utils.escapeHTML(cat) + '</span>' +
           '</button>'
         );
       })
@@ -169,12 +224,49 @@
   }
 
   /**
-   * Merender daftar karya hasil filter ke grid.
+   * Membuat markup HTML satu kotak karya untuk tampilan Grid 3 kolom ala profil Instagram.
+   * @param {Object} item
+   * @returns {string}
+   */
+  function createGridTileHTML(item) {
+    var href = './stan.html?id=' + encodeURIComponent(item.id);
+    var coverSrc = utils.sanitizeUrl(item.cover || item.poster || './assets/logo/magnum-opus.webp');
+    var isFav = utils.isFavorite(item.id);
+    var stanBadge = item.booth ? 'Stan ' + utils.escapeHTML(item.booth) : '';
+    var hasMulti = (Array.isArray(item.images) && item.images.length > 1) || Boolean(item.poster);
+    var hasVideo = Boolean(item.video && (item.video.id || item.video.src));
+
+    var indicators = '';
+    if (hasVideo) {
+      indicators += '<svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><polygon points="6,4 20,12 6,20"/></svg>';
+    } else if (hasMulti) {
+      indicators += '<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="7" y="7" width="13" height="13" rx="2"/><path d="M4 17V5a2 2 0 0 1 2-2h12"/></svg>';
+    }
+
+    return (
+      '<a class="ig-grid-tile" href="' + href + '" aria-label="' + utils.escapeHTML(item.title) + ' - ' + stanBadge + '">' +
+        '<img src="' + utils.escapeHTML(coverSrc) + '" alt="' + utils.escapeHTML(item.title) + '" class="ig-grid-thumb" loading="lazy" decoding="async">' +
+        (stanBadge ? '<span class="ig-grid-badge">' + stanBadge + '</span>' : '') +
+        (indicators ? '<span class="ig-grid-indicators" aria-hidden="true">' + indicators + '</span>' : '') +
+        '<div class="ig-grid-hover">' +
+          '<span class="ig-grid-hover-title">' + utils.escapeHTML(item.title) + '</span>' +
+          '<span class="ig-grid-hover-team">' + utils.escapeHTML(item.team) + '</span>' +
+          (isFav ? '<span class="ig-grid-hover-fav">❤️ Disukai</span>' : '') +
+        '</div>' +
+      '</a>'
+    );
+  }
+
+  /**
+   * Merender daftar karya hasil filter ke grid atau feed.
    */
   function renderGrid() {
     var filtered = getFilteredProjects();
     resultsMetaEl.textContent =
       'Menampilkan ' + filtered.length + ' dari ' + allProjects.length + ' karya';
+
+    gridEl.classList.toggle('is-grid', viewMode === 'grid');
+    gridEl.classList.toggle('is-feed', viewMode === 'feed');
 
     if (filtered.length === 0) {
       gridEl.innerHTML = '';
@@ -183,7 +275,11 @@
     }
 
     emptyStateEl.hidden = true;
-    gridEl.innerHTML = filtered.map(createCardHTML).join('');
+    if (viewMode === 'feed') {
+      gridEl.innerHTML = filtered.map(createCardHTML).join('');
+    } else {
+      gridEl.innerHTML = filtered.map(createGridTileHTML).join('');
+    }
   }
 
   /**
@@ -267,6 +363,22 @@
       renderGrid();
     });
 
+    if (viewTabsEl) {
+      viewTabsEl.addEventListener('click', function (e) {
+        var tab = e.target.closest('button[data-view]');
+        if (!tab) return;
+        var nextMode = tab.getAttribute('data-view');
+        if (!nextMode || nextMode === viewMode) return;
+        viewMode = nextMode;
+        viewTabsEl.querySelectorAll('button[data-view]').forEach(function (el) {
+          var active = el.getAttribute('data-view') === viewMode;
+          el.classList.toggle('is-active', active);
+          el.setAttribute('aria-selected', active ? 'true' : 'false');
+        });
+        renderGrid();
+      });
+    }
+
     resetFilterBtn.addEventListener('click', function () {
       searchQuery = '';
       activeCategory = 'Semua';
@@ -302,6 +414,7 @@
       var data = await utils.loadProjectsData();
       allProjects = data.projects;
       renderEventHeader(data.event);
+      renderProfileStats(allProjects);
       utils.renderFooter(data.event);
 
       renderCategoryChips(allProjects);

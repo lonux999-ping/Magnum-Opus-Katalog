@@ -238,6 +238,15 @@
       ? '<span class="card-zone">' + utils.escapeHTML(project.zone) + '</span>'
       : '';
 
+    var subMetaParts = [];
+    if (project.booth) subMetaParts.push('Stan ' + project.booth);
+    if (project.zone) subMetaParts.push(project.zone);
+
+    var primarySrc = utils.sanitizeUrl(project.cover || project.poster || './assets/logo/magnum-opus.webp');
+    var primaryAlt = 'Sampul ' + project.title;
+    var isFav = utils.isFavorite(project.id);
+    var heartSymbol = isFav ? '❤️' : '🤍';
+
     var teamParts = [];
     if (project.team) teamParts.push(project.team);
     if (Array.isArray(project.members) && project.members.length > 0) {
@@ -257,19 +266,56 @@
         '</div>'
       : '';
 
+    var videoSectionHTML = (project.video && (project.video.id || project.video.src))
+      ? buildMediaHTML(project)
+      : '';
+
     detailEl.innerHTML =
-      '<div class="detail-badges">' + boothBadge + categoryBadge + zoneBadge + '</div>' +
-      '<h1 class="detail-title">' + utils.escapeHTML(project.title) + '</h1>' +
-      teamHTML +
-      tagsHTML +
-      buildMediaHTML(project) +
-      buildDescriptionHTML(project) +
-      buildPosterHTML(project) +
-      buildGalleryHTML(project) +
-      buildLinksHTML(project) +
-      '<div class="detail-footer-actions">' +
-        '<a href="./index.html" class="btn btn-outline">&larr; Kembali ke Katalog</a>' +
-        '<button type="button" class="btn btn-primary js-share-trigger">Bagikan Karya</button>' +
+      '<div class="ig-detail-header">' +
+        '<div class="ig-detail-author">' +
+          '<div class="ig-detail-avatar">' +
+            '<img src="./assets/logo/magnum-opus.webp" alt="Logo Magnum Opus" loading="lazy" decoding="async">' +
+          '</div>' +
+          '<div class="ig-detail-author-text">' +
+            '<p class="ig-detail-team-name">' + utils.escapeHTML(project.team || 'Peserta Pameran') + '</p>' +
+            (subMetaParts.length ? '<p class="ig-detail-submeta">' + utils.escapeHTML(subMetaParts.join(' • ')) + '</p>' : '') +
+          '</div>' +
+        '</div>' +
+        '<div class="detail-badges">' + boothBadge + categoryBadge + zoneBadge + '</div>' +
+      '</div>' +
+      '<div class="ig-detail-media-wrap">' +
+        '<button type="button" class="ig-detail-media-btn js-lightbox-trigger"' +
+        ' data-src="' + utils.escapeHTML(primarySrc) + '"' +
+        ' data-alt="' + utils.escapeHTML(primaryAlt) + '"' +
+        ' aria-label="Perbesar ' + utils.escapeHTML(primaryAlt) + '">' +
+          '<img class="ig-detail-media-img" src="' + utils.escapeHTML(primarySrc) + '" alt="' + utils.escapeHTML(primaryAlt) + '" decoding="async">' +
+        '</button>' +
+      '</div>' +
+      '<div class="ig-detail-actions">' +
+        '<div class="ig-detail-actions-left">' +
+          '<button type="button" class="ig-action-btn ig-heart ' + (isFav ? 'liked' : '') + '" data-id="' + utils.escapeHTML(project.id) + '" aria-label="' + (isFav ? 'Batal suka' : 'Suka') + '">' +
+            '<span class="heart-symbol">' + heartSymbol + '</span>' +
+            '<span class="heart-text">' + (isFav ? 'Disukai' : 'Suka') + '</span>' +
+          '</button>' +
+          '<button type="button" class="ig-action-btn js-share-trigger" aria-label="Bagikan karya">' +
+            '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><line x1="8.6" y1="10.5" x2="15.4" y2="6.5"/><line x1="8.6" y1="13.5" x2="15.4" y2="17.5"/></svg>' +
+            'Bagikan' +
+          '</button>' +
+        '</div>' +
+      '</div>' +
+      '<div class="ig-detail-body">' +
+        '<h1 class="detail-title">' + utils.escapeHTML(project.title) + '</h1>' +
+        teamHTML +
+        tagsHTML +
+        buildDescriptionHTML(project) +
+        videoSectionHTML +
+        buildPosterHTML(project) +
+        buildGalleryHTML(project) +
+        buildLinksHTML(project) +
+        '<div class="detail-footer-actions">' +
+          '<a href="./index.html" class="btn btn-outline">&larr; Kembali ke Profil</a>' +
+          '<button type="button" class="btn btn-primary js-share-trigger">Bagikan Karya</button>' +
+        '</div>' +
       '</div>';
 
     detailEl.hidden = false;
@@ -387,6 +433,19 @@
       var zoomBtn = e.target.closest('.js-lightbox-trigger');
       if (zoomBtn) {
         openLightbox(zoomBtn);
+        return;
+      }
+
+      // Tombol suka (favorit)
+      var likeBtn = e.target.closest('.ig-heart');
+      if (likeBtn) {
+        var nowFav = utils.toggleFavorite(project.id);
+        likeBtn.classList.toggle('liked', nowFav);
+        likeBtn.setAttribute('aria-label', nowFav ? 'Batal suka' : 'Suka');
+        var heartSym = likeBtn.querySelector('.heart-symbol');
+        var heartTxt = likeBtn.querySelector('.heart-text');
+        if (heartSym) heartSym.textContent = nowFav ? '❤️' : '🤍';
+        if (heartTxt) heartTxt.textContent = nowFav ? 'Disukai' : 'Suka';
         return;
       }
 

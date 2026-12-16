@@ -13,22 +13,16 @@
   <link rel="stylesheet" href="./css/style.css">
 </head>
 <body>
-  <header class="site-header">
+  <header class="site-header ig-topbar">
     <div class="container header-inner">
       <a href="./index.html" class="brand">
-        <img src="./assets/logo/magnum-opus.webp" alt="Logo Magnum Opus" class="brand-logo" width="76" height="68">
+        <img src="./assets/logo/magnum-opus.webp" alt="Logo Magnum Opus" class="brand-logo" width="34" height="34">
         <div>
           <p id="event-name" class="brand-title">Magnum Opus</p>
           <p id="event-tagline" class="brand-tagline">UNFILTERED: Reality of Tech and Design</p>
         </div>
       </a>
-    </div>
-  </header>
-
-  <main>
-    <div class="container detail-container">
-      <div class="detail-topbar">
-        <a href="./index.html" class="btn btn-outline">&larr; Kembali ke Katalog</a>
+      <div class="header-actions">
         <button type="button" id="theme-toggle" class="theme-toggle" aria-label="Ganti mode terang/gelap" title="Ganti mode terang/gelap">
           <svg class="icon-sun" viewBox="0 0 24 24" aria-hidden="true">
             <circle cx="12" cy="12" r="5"></circle>
@@ -38,10 +32,18 @@
             <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79"></path>
           </svg>
         </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <div class="container detail-container">
+      <div class="detail-topbar">
+        <a href="./index.html" class="btn btn-outline">&larr; Kembali ke Profil</a>
         <button type="button" id="share-btn" class="btn btn-primary" hidden>Bagikan</button>
       </div>
 
-      <article id="project-detail" class="detail-card" hidden></article>
+      <article id="project-detail" class="detail-card ig-detail-post" hidden></article>
 
       <div id="not-found-state" class="state-box" hidden>
         <h1>Karya tidak ditemukan</h1>
