@@ -681,6 +681,63 @@
           "url": "https://photoboothv2-psi.vercel.app"
         }
       ]
+    },
+    {
+      "id": "stan-13",
+      "booth": "13",
+      "zone": "Ruang Pameran",
+      "title": "Buket Claudia: Website E-Commerce",
+      "team": "Ahmad Irsyad Syahid",
+      "members": [
+        "Ahmad Irsyad Syahid"
+      ],
+      "category": "Aplikasi Web",
+      "tags": [
+        "aplikasi-web",
+        "e-commerce",
+        "katalog",
+        "midtrans",
+        "php"
+      ],
+      "summary": "Website e-commerce untuk menampilkan dan menjual berbagai jenis buket (bunga, boneka, uang, kerudung, wisuda) lengkap dengan keranjang belanja, akun pelanggan, dan integrasi Midtrans.",
+      "description": [
+        "Buket Claudia merupakan website e-commerce untuk menampilkan dan menjual berbagai jenis buket, seperti buket bunga, buket boneka, buket uang, buket kerudung, hingga buket wisuda dan buket custom. Website ini dibuat sebagai media promosi sekaligus sarana pemesanan produk buket secara online.",
+        "Fitur utama mencakup halaman Beranda (Best Seller & Preview Product), halaman Tentang, halaman Produk dengan katalog harga dan panel keranjang belanja interaktif, formulir Checkout, serta manajemen akun pelanggan (daftar, login, profil, edit profil, dan logout).",
+        "Dikembangkan menggunakan HTML, CSS, JavaScript, Alpine.js untuk interaksi keranjang dan perhitungan total belanja, PHP serta MySQL/MySQLi untuk manajemen data akun dan transaksi, serta integrasi Snap.js Midtrans (mode Sandbox) untuk dukungan pembayaran online."
+      ],
+      "cover": "assets/img/buket-claudia/1.webp",
+      "images": [
+        {
+          "src": "assets/img/buket-claudia/1.webp",
+          "alt": "Tampilan beranda Website E-Commerce Buket Claudia"
+        },
+        {
+          "src": "assets/img/buket-claudia/2.webp",
+          "alt": "Katalog produk buket pada Website Buket Claudia"
+        },
+        {
+          "src": "assets/img/buket-claudia/3.webp",
+          "alt": "Fitur keranjang belanja dan detail produk Buket Claudia"
+        },
+        {
+          "src": "assets/img/buket-claudia/4.webp",
+          "alt": "Halaman informasi dan kontak Website Buket Claudia"
+        }
+      ],
+      "links": [
+        {
+          "label": "Buka Website Buket Claudia",
+          "url": "https://buketclaudia.lovestoblog.com"
+        },
+        {
+          "label": "GitHub (Irsyad93)",
+          "url": "https://github.com/Irsyad93"
+        },
+        {
+          "label": "Instagram (@irsyadahmad933)",
+          "url": "https://www.instagram.com/irsyadahmad933"
+        }
+      ]
     }
   ]
 }
