@@ -126,7 +126,7 @@ asset informasi karya pameran/
 | `Wiratama-Jawara Nusantara/` | WIRATAMA: Jawara Nusantara — 3D Martial Arts Action Game | Tim SiHitamGames Studio | 1 | 11 | Ya, `stan-08` |
 | `LAST_LIGHT_THE_ROAD_TO_SHELTER/` | LAST LIGHT: THE ROAD TO SHELTER — 3D Zombie Survival Game | Tim SiHitamGames Studio | 1 | 10 | Ya, `stan-09` |
 | `VOXEL_PITCH_FC/` | VOXEL PITCH FC — 3D Web Football Game | Tim SiHitamGames Studio | 1 | 9 | Ya, `stan-10` |
-| `Membership_IKAFIKKES/` | Sistem Informasi Membership IKA FIKKES UNIMUS | Mussalimun | 1 | 1 | Ya, `stan-11` |
+| `Membership_IKAFIKKES/` | Sistem Informasi Membership IKA FIKKES UNIMUS | Mussalimun | 1 | 5 | Ya, `stan-11` |
 | `Photobooth/` | MAGNUM OPUS Photobooth | Ahmad Irsyad Syahid, Neza Aghistna | 1 | 5 | Ya, `stan-12` |
 
 “Terdaftar di web” berarti karya sudah punya entri di `data/projects.json`
@@ -348,6 +348,10 @@ Link studio: `https://lonux999-ping.github.io/SiHitamGames-Studio/`
 | Gambar arsip | Aset web |
 | --- | --- |
 | `IMG-20261215-WA0011.jpg` | `assets/img/membership-ikafikkes/poster.webp` |
+| `Screenshot 2026-12-16 at 22-44-55 Beranda — IKAFIKKES Unimus.webp` | `assets/img/membership-ikafikkes/beranda-1.webp` |
+| `Screenshot 2026-12-16 at 22-45-23 Beranda — IKAFIKKES Unimus.webp` | `assets/img/membership-ikafikkes/beranda-2.webp` |
+| `Screenshot 2026-12-16 at 22-45-40 Beranda — IKAFIKKES Unimus.webp` | `assets/img/membership-ikafikkes/beranda-3.webp` |
+| `Screenshot 2026-12-16 at 22-45-53 Beranda — IKAFIKKES Unimus.webp` | `assets/img/membership-ikafikkes/beranda-4.webp` |
 
 Link situs: `https://ikafikkes.or.id`
 
@@ -402,7 +406,7 @@ Status sinkronisasi aset:
 | WIRATAMA: Jawara Nusantara | `assets/img/wiratama-jawara-nusantara/` | poster + 10 screenshot sudah disalin (`stan-08`) |
 | LAST LIGHT: THE ROAD TO SHELTER | `assets/img/LAST_LIGHT_THE_ROAD_TO_SHELTER/` | poster + 9 screenshot sudah disalin (`stan-09`) |
 | VOXEL PITCH FC | `assets/img/VOXEL_PITCH_FC/` | poster + 8 screenshot sudah disalin (`stan-10`) |
-| Membership IKA FIKKES | `assets/img/membership-ikafikkes/` | poster dikompresi ke webp (`stan-11`) |
+| Membership IKA FIKKES | `assets/img/membership-ikafikkes/` | poster dikompresi ke webp + 4 screenshot beranda (`stan-11`) |
 | MAGNUM OPUS Photobooth | `assets/img/photobooth/` | poster + infografik + 3 screenshot sudah disalin (`stan-12`) |
 
 ---
