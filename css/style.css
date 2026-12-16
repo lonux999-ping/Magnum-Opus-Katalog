@@ -964,6 +964,54 @@ main {
   text-align: center;
 }
 
+.lightbox-counter {
+  margin: 6px 0 0;
+  color: #94a3b8;
+  font-size: 0.85rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  font-variant-numeric: tabular-nums;
+}
+
+.lightbox-nav {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 48px;
+  padding: 0;
+  border-radius: 999px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  background: rgba(15, 23, 42, 0.85);
+  color: #ffffff;
+  font-size: 1.7rem;
+  line-height: 1;
+  cursor: pointer;
+  transition: background-color 0.15s ease, border-color 0.15s ease;
+}
+
+.lightbox-nav:hover,
+.lightbox-nav:focus-visible {
+  background: rgba(57, 132, 232, 0.9);
+  border-color: var(--color-primary);
+}
+
+.lightbox-nav[hidden] {
+  display: none;
+}
+
+.lightbox-prev {
+  left: 16px;
+}
+
+.lightbox-next {
+  right: 16px;
+}
+
 /* ---------- Links List ---------- */
 .links-list {
   display: flex;
@@ -1354,6 +1402,7 @@ main {
   gap: 12px;
   opacity: 0;
   transition: opacity 0.2s ease;
+  pointer-events: none;
 }
 
 .ig-media-wrap:hover .ig-overlay {
@@ -1372,6 +1421,7 @@ main {
   align-items: center;
   justify-content: center;
   transition: transform 0.2s ease;
+  pointer-events: auto;
 }
 
 .ig-overlay-btn:hover {
@@ -1659,7 +1709,21 @@ main {
 
   .lightbox-img {
     max-width: 90vw;
-    max-height: 75vh;
+    max-height: 72vh;
+  }
+
+  .lightbox-nav {
+    width: 44px;
+    height: 44px;
+    font-size: 1.5rem;
+  }
+
+  .lightbox-prev {
+    left: 8px;
+  }
+
+  .lightbox-next {
+    right: 8px;
   }
 
   .qr-toolbar {

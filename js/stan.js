@@ -20,6 +20,13 @@
   var lightboxImg = document.getElementById('lightbox-img');
   var lightboxCaption = document.getElementById('lightbox-caption');
   var lightboxCloseBtn = document.getElementById('lightbox-close');
+  var lightboxPrevBtn = document.getElementById('lightbox-prev');
+  var lightboxNextBtn = document.getElementById('lightbox-next');
+  var lightboxCounterEl = document.getElementById('lightbox-counter');
+
+  var lightboxItems = [];
+  var lightboxIndex = -1;
+  var touchStartX = null;
 
   var toastTimer = null;
 
@@ -269,17 +276,57 @@
     shareBtn.hidden = false;
   }
 
-  function openLightbox(src, alt) {
+  /**
+   * Menampilkan gambar pada indeks tertentu dari daftar lightbox.
+   * Indeks dibungkus (wrap) agar bisa berputar maju/mundur.
+   * @param {number} index
+   */
+  function showLightboxAt(index) {
+    if (!lightboxItems.length) return;
+    var len = lightboxItems.length;
+    lightboxIndex = ((index % len) + len) % len;
+
+    var trigger = lightboxItems[lightboxIndex];
+    var src = trigger.getAttribute('data-src');
+    var alt = trigger.getAttribute('data-alt') || '';
+
     lightboxImg.src = src;
     lightboxImg.alt = alt;
     lightboxCaption.textContent = alt;
+
+    var hasMany = len > 1;
+    if (lightboxPrevBtn) lightboxPrevBtn.hidden = !hasMany;
+    if (lightboxNextBtn) lightboxNextBtn.hidden = !hasMany;
+    if (lightboxCounterEl) {
+      lightboxCounterEl.textContent = hasMany ? (lightboxIndex + 1) + ' / ' + len : '';
+    }
+  }
+
+  /**
+   * Membuka lightbox dari elemen pemicu yang diklik.
+   * @param {HTMLElement} trigger
+   */
+  function openLightbox(trigger) {
+    lightboxItems = Array.prototype.slice.call(detailEl.querySelectorAll('.js-lightbox-trigger'));
+    var index = lightboxItems.indexOf(trigger);
     lightboxEl.hidden = false;
+    showLightboxAt(index === -1 ? 0 : index);
     lightboxCloseBtn.focus();
   }
 
   function closeLightbox() {
     lightboxEl.hidden = true;
     lightboxImg.src = '';
+    lightboxItems = [];
+    lightboxIndex = -1;
+  }
+
+  function showPrevImage() {
+    showLightboxAt(lightboxIndex - 1);
+  }
+
+  function showNextImage() {
+    showLightboxAt(lightboxIndex + 1);
   }
 
   async function handleShare(project) {
@@ -339,7 +386,7 @@
       // Lightbox poster & galeri
       var zoomBtn = e.target.closest('.js-lightbox-trigger');
       if (zoomBtn) {
-        openLightbox(zoomBtn.getAttribute('data-src'), zoomBtn.getAttribute('data-alt'));
+        openLightbox(zoomBtn);
         return;
       }
 
@@ -354,12 +401,38 @@
     });
 
     lightboxCloseBtn.addEventListener('click', closeLightbox);
+
+    if (lightboxPrevBtn) lightboxPrevBtn.addEventListener('click', showPrevImage);
+    if (lightboxNextBtn) lightboxNextBtn.addEventListener('click', showNextImage);
+
     lightboxEl.addEventListener('click', function (e) {
       if (e.target === lightboxEl) closeLightbox();
     });
+
+    // Navigasi geser (swipe) untuk perangkat sentuh
+    lightboxEl.addEventListener('touchstart', function (e) {
+      touchStartX = e.touches && e.touches.length ? e.touches[0].clientX : null;
+    }, { passive: true });
+
+    lightboxEl.addEventListener('touchend', function (e) {
+      if (touchStartX === null || !e.changedTouches || !e.changedTouches.length) return;
+      var deltaX = e.changedTouches[0].clientX - touchStartX;
+      touchStartX = null;
+      if (Math.abs(deltaX) < 40) return;
+      if (deltaX < 0) showNextImage();
+      else showPrevImage();
+    }, { passive: true });
+
     document.addEventListener('keydown', function (e) {
-      if (e.key === 'Escape' && !lightboxEl.hidden) {
+      if (lightboxEl.hidden) return;
+      if (e.key === 'Escape') {
         closeLightbox();
+      } else if (e.key === 'ArrowLeft') {
+        e.preventDefault();
+        showPrevImage();
+      } else if (e.key === 'ArrowRight') {
+        e.preventDefault();
+        showNextImage();
       }
     });
   }
